@@ -14,7 +14,8 @@ def main(argv=None):
     jobs = []
 
     for x_name, x_sequence in seqs.items():
-        job = dict(name=f"{x_name}",
+        x_name_esc = x_name.replace(".", "_")
+        job = dict(name=f"{x_name_esc}",
                    modelSeeds=[],
                    sequences=[dict(proteinChain=dict(sequence=x_sequence, count=1))],
                    dialect="alphafoldserver",
