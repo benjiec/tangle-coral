@@ -80,9 +80,6 @@ accession_id	protein_name
 NP_003291.2	TNF receptor-associated factor 3 isoform 1
 NP_004610.1	TNF receptor-associated factor 5 isoform b
 NP_004611.1	TNF receptor-associated factor 6
-NP_001241.1	tumor necrosis factor receptor superfamily member 5 isoform 1 precursor
-NP_001241.1	tumor necrosis factor receptor superfamily member 5 isoform 1 precursor
-NP_006776.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 isoform a
 XP_032221863.1	TNF receptor-associated factor 6 isoform X1
 XP_032235505.1	TNF receptor-associated factor 3 isoform X3
 XP_001627337.3	TNF receptor-associated factor 3
@@ -91,11 +88,16 @@ XP_001640457.1	TNF receptor-associated factor 5 isoform X1
 XP_001641608.2	TNF receptor-associated factor 5
 XP_032238393.1	TNF receptor-associated factor 6
 XP_001623790.1	TNF receptor-associated factor 6
+NP_001241.1	tumor necrosis factor receptor superfamily member 5 isoform 1 precursor
+NP_001241.1	tumor necrosis factor receptor superfamily member 5 isoform 1 precursor
+NP_006776.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 isoform a
 XP_032222159.1	myeloid differentiation primary response protein MyD88 isoform X1
 XP_032222159.1	myeloid differentiation primary response protein MyD88 isoform X1
 XP_032222159.1	myeloid differentiation primary response protein MyD88 isoform X1
 XP_001639077.1	sequestosome-1
+XP_001639077.1	sequestosome-1
 XP_048575654.1	serine/threonine-protein kinase BCK1/SLK1/SSP31 isoform X1
+XP_032218137.1	uncharacterized protein LOC5517722 isoform X1
 XP_032218137.1	uncharacterized protein LOC5517722 isoform X1
 XP_032218137.1	uncharacterized protein LOC5517722 isoform X1
 XP_032218137.1	uncharacterized protein LOC5517722 isoform X1
@@ -115,6 +117,11 @@ XP_001631692.2	caspase-7
 XP_048581338.1	tight junction protein ZO-1 isoform X1
 XP_032225984.1	uncharacterized protein LOC116608999
 XP_032232352.1	disks large homolog 5 isoform X1
+XP_001631379.1	uncharacterized protein LOC5510928
+XP_001623880.2	uncharacterized protein LOC5502719 isoform X1
+XP_032219877.2	uncharacterized protein LOC5519167 isoform X3
+XP_032219877.2	uncharacterized protein LOC5519167 isoform X3
+XP_032233355.1	uncharacterized protein LOC5508685 isoform X2
 accession_id	protein_name
 XP_032222159.1	myeloid differentiation primary response protein MyD88 isoform X1
 XP_032229189.1	uncharacterized protein LOC5504951
@@ -137,3 +144,12 @@ XP_032218341.1	protein toll-like
 XP_032221516.1	uncharacterized protein LOC5520491
 XP_032238030.1	uncharacterized protein LOC5512767
 XP_032238030.1	uncharacterized protein LOC5512767
+NP_003255.2	toll-like receptor 2 precursor
+NP_003257.1	toll-like receptor 4 isoform C
+NP_003259.2	toll-like receptor 5 precursor
+NP_003846.1	interleukin-18 receptor 1 isoform 1 precursor
+NP_057694.2	toll-like receptor 8 isoform 1
+NP_002459.3	myeloid differentiation primary response protein MyD88 isoform 2
+NP_683708.1	toll/interleukin-1 receptor domain-containing adapter protein isoform b
+NP_067681.1	TIR domain-containing adapter molecule 2
+NP_002173.1	interleukin-1 receptor accessory protein isoform 1 precursor
