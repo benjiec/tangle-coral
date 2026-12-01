@@ -1,0 +1,49 @@
+pull out just these
+
+fold_id
+sequence_id
+patch_id
+sequence_index
+chain
+sequence_name
+confidence
+chemical feasibility
+interface
+
+join with sequence_*.tsv to get protein accession, feature, domain type
+
+bin like these
+
+<bin default-name='false' value='&quot;Likely&quot;'>
+  <value>(&quot;High&quot;,true,&quot;Canonical&quot;)</value>
+  <value>(&quot;High&quot;,true,&quot;Variant&quot;)</value>
+</bin>
+<bin default-name='false' value='&quot;Maybe&quot;'>
+  <value>(&quot;High&quot;,false,&quot;Canonical&quot;)</value>
+  <value>(&quot;High&quot;,false,&quot;Variant&quot;)</value>
+  <value>(&quot;Medium&quot;,true,&quot;Canonical&quot;)</value>
+  <value>(&quot;Medium&quot;,true,&quot;Variant&quot;)</value>
+</bin>
+<bin default-name='false' value='&quot;Stretch&quot;'>
+  <value>(&quot;High&quot;,false,%null%)</value>
+  <value>(&quot;High&quot;,false,&quot;Atypical&quot;)</value>
+  <value>(&quot;High&quot;,true,%null%)</value>
+  <value>(&quot;High&quot;,true,&quot;Atypical&quot;)</value>
+  <value>(&quot;Low&quot;,true,%null%)</value>
+  <value>(&quot;Low&quot;,true,&quot;Canonical&quot;)</value>
+  <value>(&quot;Low&quot;,true,&quot;Variant&quot;)</value>
+  <value>(&quot;Medium&quot;,false,&quot;Canonical&quot;)</value>
+  <value>(&quot;Medium&quot;,false,&quot;Variant&quot;)</value>
+  <value>(&quot;Medium&quot;,true,%null%)</value>
+  <value>(&quot;Reject&quot;,true,&quot;Canonical&quot;)</value>
+</bin>
+
+filter by bin
+
+node = protein accession
+node have multiple I/O gates
+gates labeled with feature, domain type
+edges connect gates
+edges are labeled with fold_id, sequence_id, patch_id, sequence_index, chain, sequence_name, confidence, chemical feasibility, interface
+
+separate table of protein accession, pfam accession - filtered from pfam database to those protein accessions we have
