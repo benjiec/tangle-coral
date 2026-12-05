@@ -38,5 +38,5 @@ tangle-py summarize_interactome.py \
 
 # assumes column 10 is protein accession
 cut -f 10 interactome.tsv | tail -n +2 |\
-  tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ../dd/protein_pfam.tsv > interactome_pfam.tsv
+  tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ../dd/protein_pfam.tsv > protein_pfam_interactome.tsv
 

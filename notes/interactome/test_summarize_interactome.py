@@ -11,13 +11,13 @@ import unittest
 SCRIPT = Path(__file__).with_name("summarize_interactome.py")
 INTERACTION_HEADER = (
     "fold_id", "sequence_id", "patch_id", "sequence_index", "chain", "sequence name",
-    "confidence", "chemical feasibility", "interface",
+    "confidence", "chemical feasibility", "interface", "interface_family",
 )
 SEQUENCE_HEADER = ("Sequence Name", "Protein Accession", "Domain Type", "Domain Accession", "Feature")
 OUTPUT_HEADER = (
     "fold_id", "sequence_id", "patch_id", "sequence_index", "chain", "sequence_name",
     "confidence", "chemical feasibility", "interface", "protein accession", "feature",
-    "domain type", "composite_rank",
+    "domain type", "composite_rank", "interface_family",
 )
 RANK_RULES = {
     "Likely": {
@@ -77,7 +77,7 @@ class SummarizeInteractomeTest(unittest.TestCase):
             root = Path(directory)
             interactions = write_tsv(
                 root / "interactome.tsv", INTERACTION_HEADER,
-                [(str(i), "seq", "patch", "1", "A", "name", *values)
+                [(str(i), "seq", "patch", "1", "A", "name", *values, "family")
                  for i, values in enumerate(combinations)],
             )
             sequences = write_tsv(root / "sequence.tsv", SEQUENCE_HEADER, [("name", "acc", "type", "id", "feature")])
@@ -94,10 +94,12 @@ class SummarizeInteractomeTest(unittest.TestCase):
         unmatched = ("missing", "seq", "patch", "1", "A", "unmatched", "High", "false", "Canonical")
         with TemporaryDirectory() as directory:
             root = Path(directory)
-            first = write_tsv(root / "first.tsv", INTERACTION_HEADER, [repeated, single])
+            first = write_tsv(root / "first.tsv", INTERACTION_HEADER, [
+                (*repeated, "first family"), (*single, "single family"),
+            ])
             second = write_tsv(
                 root / "second.tsv", (*reversed(INTERACTION_HEADER), "ignored"),
-                [(*reversed(row), "ignored") for row in (repeated, unmatched)],
+                [(*reversed(row), "ignored") for row in ((*repeated, "second family"), (*unmatched, ""))],
             )
             sequences = write_tsv(root / "seq 1.tsv", SEQUENCE_HEADER, [
                 ("many", "acc1", "type1", "id1", "contains\ta tab"),
@@ -112,12 +114,12 @@ class SummarizeInteractomeTest(unittest.TestCase):
             rows = [tuple(row.values()) for row in reader]
 
         self.assertCountEqual(rows, [
-            (*repeated, "acc1", "contains\ta tab", "type1", "Likely"),
-            (*repeated, "acc2", "second", "type2", "Likely"),
-            (*repeated, "acc1", "contains\ta tab", "type1", "Likely"),
-            (*repeated, "acc2", "second", "type2", "Likely"),
-            (*single, "acc3", "", "type3", "Stretch"),
-            (*unmatched, "", "", "", "Maybe"),
+            (*repeated, "acc1", "contains\ta tab", "type1", "Likely", "first family"),
+            (*repeated, "acc2", "second", "type2", "Likely", "first family"),
+            (*repeated, "acc1", "contains\ta tab", "type1", "Likely", "second family"),
+            (*repeated, "acc2", "second", "type2", "Likely", "second family"),
+            (*single, "acc3", "", "type3", "Stretch", "single family"),
+            (*unmatched, "", "", "", "Maybe", ""),
         ])
 
 

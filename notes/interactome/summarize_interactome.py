@@ -12,7 +12,7 @@ WITH interactions AS (
     SELECT
         fold_id, sequence_id, patch_id, sequence_index, chain,
         "sequence name" AS sequence_name,
-        confidence, "chemical feasibility", interface,
+        confidence, "chemical feasibility", interface, interface_family,
         lower("chemical feasibility") AS feasibility
     FROM read_csv(?, delim = '\t', header = true, union_by_name = true, all_varchar = true)
 ), sequences AS (
@@ -43,7 +43,8 @@ SELECT
         WHEN i.confidence = 'Medium' AND i.feasibility = 'true'
             AND (i.interface IN ('Variant', 'Atypical') OR i.interface IS NULL) THEN 'Stretch'
         ELSE 'Other'
-    END AS composite_rank
+    END AS composite_rank,
+    i.interface_family
 FROM interactions AS i
 LEFT JOIN sequences AS s ON i.sequence_name = s."Sequence Name"
 """
