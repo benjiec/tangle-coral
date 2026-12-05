@@ -43,8 +43,14 @@
   small, .secondary { color: var(--muted); font-size: .875rem; }
   .file-controls { display: flex; gap: .7rem; align-items: center; flex-wrap: wrap; }
   .file-button { background: var(--mint); color: #09251e; border-color: transparent; font-weight: 700; }
-  #file { position: absolute; inline-size: 1px; block-size: 1px; opacity: 0; }
-  #file:focus-visible + .file-button { outline: 2px solid var(--match); outline-offset: 3px; }
+  .file-input { position: absolute; inline-size: 1px; block-size: 1px; opacity: 0; }
+  .file-input:focus-visible + label { outline: 2px solid var(--match); outline-offset: 3px; }
+  .file-input:disabled + label { opacity: .48; cursor: default; }
+  .annotation-control { position: relative; margin-top: .55rem; }
+  .annotation-control label { display: inline-block; cursor: pointer; border: 1px solid var(--line); border-radius: .4rem; }
+  .annotation-status, .annotation-error { display: block; overflow-wrap: anywhere; }
+  .annotation-error { color: var(--match); }
+  .annotation-status:empty, .annotation-error:empty { display: none; }
   .workspace { display: grid; grid-template-columns: minmax(14rem, 17rem) minmax(0, 1fr); min-height: calc(100dvh - 5.2rem); }
   aside { padding: 1.15rem; border-right: 1px solid var(--line); }
   aside section + section { border-top: 1px solid var(--line); margin-top: 1.1rem; padding-top: 1.1rem; }
@@ -94,9 +100,10 @@
   .dimmed { opacity: .14; }
   .dimmed:hover, .dimmed:focus { opacity: .9; }
   .tooltip { position: fixed; z-index: 3; pointer-events: none; width: max-content; max-width: min(23rem, calc(100vw - 1rem)); background: #151f31; border: 1px solid #52687e; border-radius: .5rem; padding: .65rem .8rem; box-shadow: 0 10px 28px #0007; font-size: .86rem; }
-  dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .18rem .65rem; margin: .3rem 0 0; }
-  dt { color: var(--muted); }
+  dl { display: grid; grid-template-columns: fit-content(42%) minmax(0, 1fr); gap: .18rem .65rem; margin: .3rem 0 0; }
+  dt { color: var(--muted); overflow-wrap: anywhere; }
   dd { margin: 0; overflow-wrap: anywhere; }
+  .annotation-heading { margin-top: .55rem; overflow-wrap: anywhere; }
   #inspector { position: absolute; right: .75rem; bottom: .75rem; width: min(24rem, calc(100% - 1.5rem)); max-height: 57%; overflow: auto; z-index: 2; background: var(--panel); border: 1px solid #52687e; border-radius: .55rem; box-shadow: 0 10px 28px #0006; padding: .8rem; }
   #inspector details { border-top: 1px solid var(--line); margin-top: .55rem; padding-top: .45rem; }
   summary { cursor: pointer; }
@@ -123,7 +130,7 @@
   <h1>Interactome viewer</h1>
   <div class="file-controls">
     <span id="filename" class="secondary"></span>
-    <input type="file" id="file" accept=".tsv,text/tab-separated-values,text/plain">
+    <input type="file" class="file-input" id="file" accept=".tsv,text/tab-separated-values,text/plain">
     <label class="file-button" for="file">Open TSV</label>
   </div>
 </header>
@@ -135,6 +142,21 @@
         <input type="search" id="search" placeholder="Try an accession or patch ID" autocomplete="off" disabled>
       </label>
       <small id="search-status" role="status"></small>
+    </section>
+    <section aria-label="Annotations">
+      <h2>Annotations</h2>
+      <div class="annotation-control">
+        <input type="file" class="file-input" id="protein-annotations" accept=".tsv,text/tab-separated-values,text/plain">
+        <label class="plain" for="protein-annotations">Load protein attributes</label>
+        <small id="protein-annotation-status" class="annotation-status" role="status"></small>
+        <small id="protein-annotation-error" class="annotation-error" role="alert"></small>
+      </div>
+      <div class="annotation-control">
+        <input type="file" class="file-input" id="fold-annotations" accept=".tsv,text/tab-separated-values,text/plain">
+        <label class="plain" for="fold-annotations">Load edge attributes</label>
+        <small id="fold-annotation-status" class="annotation-status" role="status"></small>
+        <small id="fold-annotation-error" class="annotation-error" role="alert"></small>
+      </div>
     </section>
     <section>
       <div class="section-head"><h2>Filters</h2><button class="plain" id="reset" disabled>Reset</button></div>
@@ -196,6 +218,12 @@ const filterFields = new Map([
   ["rank", "composite_rank"], ["family", "interface_family"], ["interface", "interface"],
   ["domain", "domain type"], ["feature", "feature"],
 ]);
+const annotationKeys = new Map([
+  ["protein", ["protein accession", "protein_accession", "accession_id", "accession"]],
+  ["fold", ["fold_id"]],
+]);
+const annotations = new Map();
+const annotationRequests = new Map();
 const byId = (id) => document.getElementById(id);
 const display = (value) => value || "(blank)";
 const makeKey = (...values) => JSON.stringify(values);
@@ -209,7 +237,7 @@ if (!window.d3) {
   const notice = byId("notice");
   notice.textContent = "D3 could not load. Connect to the internet and reload this page.";
   notice.hidden = false;
-  fileInput.disabled = true;
+  for (const input of document.querySelectorAll(".file-input")) input.disabled = true;
   throw new Error(notice.textContent);
 }
 const svg = d3.select("#graph");
@@ -231,10 +259,47 @@ let expanded = new Set();
 let selectedEdge = null;
 let loadNumber = 0;
 
-function parseInput(text) {
+function readTsv(text) {
   const [header, ...records] = d3.tsvParseRows(text.replace(/^\uFEFF/, ""));
-  if (!header) throw new Error("The file is empty.");
+  if (!header || header.every((field) => !field.trim())) throw new Error("The file is empty.");
   if (new Set(header).size !== header.length) throw new Error("The TSV contains duplicate column names.");
+  return { header, records };
+}
+
+function parseAnnotations(text, kind) {
+  const { header, records } = readTsv(text);
+  const candidates = annotationKeys.get(kind);
+  const keys = candidates.filter((field) => header.includes(field));
+  if (!keys.length) throw new Error(`Expected a key column named ${candidates.join(", ")}.`);
+  if (keys.length > 1) throw new Error(`Ambiguous join key: found ${keys.join(", ")}.`);
+  const keyIndex = header.indexOf(keys[0]);
+  const byKey = new Map();
+  let blankKeys = 0;
+  for (const [index, row] of records.entries()) {
+    if (row.every((value) => !value.trim())) continue;
+    if (row.length !== header.length) {
+      throw new Error(`Record ${index + 2}: expected ${header.length} fields, found ${row.length}.`);
+    }
+    const key = row[keyIndex];
+    if (!key.trim()) {
+      blankKeys++;
+      continue;
+    }
+    if (!byKey.has(key)) byKey.set(key, new Map());
+    const fields = byKey.get(key);
+    for (const [column, value] of row.entries()) {
+      if (column === keyIndex || !value.trim()) continue;
+      const field = header[column];
+      if (!fields.has(field)) fields.set(field, new Set());
+      fields.get(field).add(value);
+    }
+  }
+  const search = new Map([...byKey].map(([key, fields]) => [key, searchText([...fields.values()].flatMap((values) => [...values]))]));
+  return { byKey, search, blankKeys };
+}
+
+function parseInput(text) {
+  const { header, records } = readTsv(text);
   const missing = requiredFields.filter((field) => !header.includes(field));
   if (missing.length) throw new Error(`Missing columns: ${missing.join(", ")}.`);
 
@@ -491,11 +556,43 @@ function appendAttributes(parent, attributes) {
   parent.append(list);
 }
 
-function showTooltip(event, title, attributes) {
+function valueSummary(values, limit) {
+  const unique = [...new Set(values)];
+  const shown = unique.slice(0, limit).map(display).join(", ");
+  return unique.length > limit ? `${shown} (+${unique.length - limit} more)` : shown;
+}
+
+function annotationInfo(kind, keys, limit = Infinity) {
+  const source = annotations.get(kind);
+  if (!source) return;
+  const attributes = new Map();
+  for (const key of new Set(keys)) {
+    for (const [field, values] of source.byKey.get(key) ?? []) {
+      if (!attributes.has(field)) attributes.set(field, new Set());
+      for (const value of values) attributes.get(field).add(value);
+    }
+  }
+  if (attributes.size) {
+    return [source.name, [...attributes].map(([field, values]) => [field, valueSummary(values, limit)])];
+  }
+}
+
+function appendAnnotations(parent, annotation) {
+  if (!annotation) return;
+  const [filename, attributes] = annotation;
+  const heading = document.createElement("h3");
+  heading.className = "annotation-heading";
+  heading.textContent = filename;
+  parent.append(heading);
+  appendAttributes(parent, attributes);
+}
+
+function showTooltip(event, title, attributes, annotation) {
   const heading = document.createElement("h3");
   heading.textContent = title;
   tooltip.replaceChildren(heading);
   appendAttributes(tooltip, attributes);
+  appendAnnotations(tooltip, annotation);
   tooltip.hidden = false;
   moveTooltip(event);
 }
@@ -513,8 +610,7 @@ function hideTooltip() { tooltip.hidden = true; }
 
 function setTooltip(selection, information) {
   function open(event, datum) {
-    const [title, attributes] = information(datum);
-    showTooltip(event, title, attributes);
+    showTooltip(event, ...information(datum));
   }
   return selection.on("pointerenter", open).on("pointermove", moveTooltip)
     .on("pointerleave", hideTooltip).on("focus", open).on("blur", hideTooltip);
@@ -525,7 +621,7 @@ function proteinInfo(protein) {
   return [protein.id, [
     ["Protein accession", protein.id], ["Matching features", `${stats.features.size} of ${protein.features.length}`],
     ["Matching partners", stats.partners.size], ["Matching patches", stats.patches.size],
-  ]];
+  ], annotationInfo("protein", [protein.id])];
 }
 
 function featureLabel(feature) { return `${display(feature.label)} · ${display(feature.domain)}`; }
@@ -544,10 +640,15 @@ function endLabel(feature) {
 function edgeInfo(link) {
   const distribution = (field) => [...d3.rollup(link.patches, (group) => group.length, ({ rows }) => rows[0][field])]
     .map(([value, count]) => `${display(value)} (${count})`).join(", ");
+  const foldIds = link.patches.map(({ rows }) => rows[0].fold_id);
+  const sequences = link.patches.map(({ features, rows }) => features[0] === link.a ? rows : [rows[1], rows[0]]);
   return ["Interaction", [
     ["Feature A", endLabel(link.a)], ["Feature B", endLabel(link.b)], ["Matching patches", link.patches.length],
+    ["Fold IDs", valueSummary(foldIds, 2)],
+    ["Sequence IDs (A)", valueSummary(sequences.map(([row]) => row.sequence_id), 2)],
+    ["Sequence IDs (B)", valueSummary(sequences.map(([, row]) => row.sequence_id), 2)],
     ["Ranks", distribution("composite_rank")], ["Interface families", distribution("interface_family")],
-  ]];
+  ], annotationInfo("fold", foldIds, 2)];
 }
 
 function closeDetails() {
@@ -569,6 +670,7 @@ function showEdgeDetails(link) {
     summary.textContent = `${first.patch_id} · ${display(first.composite_rank)}`;
     disclosure.append(summary);
     appendAttributes(disclosure, [["fold_id", first.fold_id], ...sharedFields.map((field) => [field, first[field]])]);
+    appendAnnotations(disclosure, annotationInfo("fold", [first.fold_id]));
     for (const row of patch.rows) {
       const heading = document.createElement("h3");
       heading.textContent = `Sequence ${row.sequence_index}`;
@@ -686,10 +788,17 @@ function positionGraph() {
   });
 }
 
+function patchMatchesSearch(patch, query) {
+  const foldId = patch.rows[0].fold_id;
+  return patch.search.includes(query)
+    || Boolean(annotations.get("fold")?.search.get(foldId)?.includes(query))
+    || patch.features.some(({ protein }) => annotations.get("protein")?.search.get(protein.id)?.includes(query));
+}
+
 function highlightSearch() {
   if (!visible) return;
   const query = searchInput.value.trim().toLowerCase();
-  const matches = new Set(query ? visible.patches.filter((patch) => patch.search.includes(query)) : []);
+  const matches = new Set(query ? visible.patches.filter((patch) => patchMatchesSearch(patch, query)) : []);
   const containsMatch = (patches) => [...patches].some((patch) => matches.has(patch));
   const emphasize = (selection, predicate) => selection.classed("matched", (item) => matches.size > 0 && predicate(item))
     .classed("dimmed", (item) => matches.size > 0 && !predicate(item));
@@ -712,6 +821,44 @@ function showDiagnostics(data) {
     item.textContent = report;
     return item;
   }));
+}
+
+function showAnnotationStatus(kind) {
+  const source = annotations.get(kind);
+  if (!source) return;
+  const messages = [source.name];
+  if (dataset) {
+    const keys = kind === "protein"
+      ? new Set(dataset.proteins.map(({ id }) => id))
+      : new Set(dataset.patches.map(({ rows }) => rows[0].fold_id));
+    const matched = [...keys].filter((key) => source.byKey.has(key)).length;
+    messages.push(`${matched} of ${keys.size} ${kind === "protein" ? "proteins" : "folds"} matched`);
+  } else {
+    messages.push("load an interactome to see matches");
+  }
+  if (source.blankKeys) messages.push(`${source.blankKeys} blank keys skipped`);
+  byId(`${kind}-annotation-status`).textContent = messages.join(" · ");
+}
+
+async function loadAnnotations(kind, file) {
+  const request = (annotationRequests.get(kind) ?? 0) + 1;
+  annotationRequests.set(kind, request);
+  const error = byId(`${kind}-annotation-error`);
+  error.textContent = "";
+  try {
+    const text = await file.text();
+    if (annotationRequests.get(kind) !== request) return;
+    const data = parseAnnotations(text, kind);
+    annotations.set(kind, { name: file.name, ...data });
+    showAnnotationStatus(kind);
+    hideTooltip();
+    const selection = kind === "fold" && visible?.links.find(({ id }) => id === selectedEdge);
+    if (selection) showEdgeDetails(selection);
+    highlightSearch();
+  } catch (failure) {
+    if (annotationRequests.get(kind) !== request) return;
+    error.textContent = `${file.name}: ${failure.message}`;
+  }
 }
 
 for (const [rank, color] of rankColors) {
@@ -739,6 +886,7 @@ fileInput.addEventListener("change", async () => {
     hideTooltip();
     byId("filename").textContent = file.name;
     showDiagnostics(data);
+    for (const kind of annotationKeys.keys()) showAnnotationStatus(kind);
     fillFilters(data);
     searchInput.value = "";
     searchInput.disabled = !data.patches.length;
@@ -752,6 +900,15 @@ fileInput.addEventListener("change", async () => {
     notice.hidden = false;
   }
 });
+for (const kind of annotationKeys.keys()) {
+  const input = byId(`${kind}-annotations`);
+  input.addEventListener("change", () => {
+    const [file] = input.files;
+    if (!file) return;
+    input.value = "";
+    loadAnnotations(kind, file);
+  });
+}
 for (const id of filterFields.keys()) byId(id).addEventListener("change", updateVisibility);
 searchInput.addEventListener("input", highlightSearch);
 byId("reset").addEventListener("click", () => {
