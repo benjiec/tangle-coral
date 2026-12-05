@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactome viewer</title>
+<style>
+  :root {
+    color-scheme: dark;
+    font: 16px/1.45 system-ui, sans-serif;
+    --paper: #101a29;
+    --graph: #0c1522;
+    --panel: #142132;
+    --line: #2c4055;
+    --text: #ecf4fd;
+    --muted: #a8bacd;
+    --mint: #78e2c2;
+    --match: #ffde80;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--text); background: var(--paper); min-height: 100dvh; }
+  button, input { font: inherit; }
+  button, input[type=search], .file-button {
+    min-height: 2.5rem;
+    border: 1px solid var(--line);
+    border-radius: .45rem;
+    background: var(--panel);
+    color: var(--text);
+    padding: .45rem .7rem;
+  }
+  button, .file-button { cursor: pointer; }
+  button:disabled, input:disabled { opacity: .48; cursor: default; }
+  :focus-visible { outline: 2px solid var(--match); outline-offset: 3px; }
+  header {
+    min-height: 5.2rem; padding: 1rem clamp(1rem, 3vw, 2.5rem);
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    border-bottom: 1px solid var(--line); flex-wrap: wrap;
+  }
+  h1, h2, h3, p { margin: 0; }
+  h1 { font-size: clamp(1.35rem, 3vw, 1.9rem); letter-spacing: -.035em; }
+  h2 { font-size: 1.05rem; }
+  h3 { font-size: .92rem; }
+  small, .secondary { color: var(--muted); font-size: .875rem; }
+  .file-controls { display: flex; gap: .7rem; align-items: center; flex-wrap: wrap; }
+  .file-button { background: var(--mint); color: #09251e; border-color: transparent; font-weight: 700; }
+  #file { position: absolute; inline-size: 1px; block-size: 1px; opacity: 0; }
+  #file:focus-visible + .file-button { outline: 2px solid var(--match); outline-offset: 3px; }
+  .workspace { display: grid; grid-template-columns: minmax(14rem, 17rem) minmax(0, 1fr); min-height: calc(100dvh - 5.2rem); }
+  aside { padding: 1.15rem; border-right: 1px solid var(--line); }
+  aside section + section { border-top: 1px solid var(--line); margin-top: 1.1rem; padding-top: 1.1rem; }
+  label.field { display: grid; gap: .25rem; margin-top: .7rem; font-size: .875rem; }
+  input[type=search] { width: 100%; min-width: 0; }
+  .filter-group { margin: .75rem 0 0; min-inline-size: 0; font-size: .875rem; }
+  .filter-group[open] summary { margin-bottom: .3rem; }
+  .filter-group fieldset { border: 0; margin: 0; padding: 0; min-inline-size: 0; }
+  .filter-actions { display: flex; gap: .25rem; margin-bottom: .25rem; }
+  .filter-actions .plain { font-size: .78rem; min-height: 1.55rem; color: var(--muted); }
+  .filter-options:not(:empty) {
+    max-height: 6.4rem; overflow-y: auto; padding: .3rem; border: 1px solid var(--line);
+    border-radius: .4rem; background: var(--panel); scrollbar-width: thin;
+  }
+  .filter-option { display: flex; gap: .45rem; align-items: baseline; padding: .21rem .25rem; overflow-wrap: anywhere; cursor: pointer; }
+  .filter-option:hover { background: var(--line); border-radius: .25rem; }
+  .filter-option input { flex: none; margin: 0; accent-color: var(--mint); }
+  #search-status { display: block; margin-top: .35rem; }
+  .section-head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+  .plain { background: transparent; padding: .18rem .4rem; min-height: 1.8rem; font-size: .875rem; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; list-style: none; padding: 0; margin: .65rem 0 0; gap: .5rem; font-size: .875rem; }
+  .legend span { display: inline-block; width: .8rem; height: .22rem; margin: 0 .35rem .22rem 0; border-radius: 2px; }
+  main { display: flex; flex-direction: column; min-width: 0; }
+  .graph-toolbar { display: flex; justify-content: space-between; gap: .7rem; align-items: center; flex-wrap: wrap; min-height: 3.6rem; padding: .65rem 1rem; border-bottom: 1px solid var(--line); }
+  .graph-toolbar button { min-height: 2.15rem; padding: .25rem .6rem; font-size: .875rem; }
+  .graph-wrap { position: relative; flex: 1; min-height: 32rem; isolation: isolate; background-color: var(--graph); background-image: radial-gradient(#26384d 1px, transparent 1px); background-size: 24px 24px; overflow: hidden; }
+  #graph { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+  #graph:active { cursor: grabbing; }
+  .empty { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(22rem, 85%); text-align: center; background: var(--graph); border: 1px solid var(--line); border-radius: .7rem; padding: 1.4rem; pointer-events: none; }
+  .empty p { margin-top: .4rem; }
+  [hidden] { display: none !important; }
+  .node, .feature, .edge { cursor: pointer; }
+  .node circle { fill: #152938; stroke: var(--mint); stroke-width: 1.5px; }
+  .node.expanded circle { fill: #285247; stroke-width: 2px; }
+  .node text { fill: var(--text); font-size: var(--protein-label-size, 12px); }
+  .feature text { fill: #c8e9e1; font-size: var(--feature-label-size, 11px); }
+  .node text, .feature text { paint-order: stroke; stroke: var(--graph); stroke-width: 3px; stroke-linejoin: round; }
+  .feature circle { fill: var(--mint); stroke: var(--graph); stroke-width: 2px; }
+  .feature-spoke { stroke: #4c817d; stroke-width: 1.3px; pointer-events: none; }
+  .edge path { fill: none; vector-effect: non-scaling-stroke; }
+  .edge .hit { stroke: transparent; stroke-width: 8px; }
+  .edge .line { opacity: .62; }
+  .edge:hover .line, .edge:focus .line, .edge.selected .line { opacity: 1; }
+  .edge.selected .line { stroke: var(--text); }
+  .matched.node circle, .matched.feature circle { stroke: var(--match); stroke-width: 3px; }
+  .matched.edge .line { stroke: var(--match); opacity: 1; }
+  .dimmed { opacity: .14; }
+  .dimmed:hover, .dimmed:focus { opacity: .9; }
+  .tooltip { position: fixed; z-index: 3; pointer-events: none; width: max-content; max-width: min(23rem, calc(100vw - 1rem)); background: #151f31; border: 1px solid #52687e; border-radius: .5rem; padding: .65rem .8rem; box-shadow: 0 10px 28px #0007; font-size: .86rem; }
+  dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .18rem .65rem; margin: .3rem 0 0; }
+  dt { color: var(--muted); }
+  dd { margin: 0; overflow-wrap: anywhere; }
+  #inspector { position: absolute; right: .75rem; bottom: .75rem; width: min(24rem, calc(100% - 1.5rem)); max-height: 57%; overflow: auto; z-index: 2; background: var(--panel); border: 1px solid #52687e; border-radius: .55rem; box-shadow: 0 10px 28px #0006; padding: .8rem; }
+  #inspector details { border-top: 1px solid var(--line); margin-top: .55rem; padding-top: .45rem; }
+  summary { cursor: pointer; }
+  #diagnostics { padding: .45rem 1rem; border-top: 1px solid var(--line); max-height: 30vh; overflow: auto; }
+  #diagnostics ul { margin: .4rem 0; padding-left: 1.4rem; overflow-wrap: anywhere; }
+  #notice { color: var(--match); padding: .45rem 1rem; }
+  @media (min-width: 701px) {
+    body { height: 100dvh; display: grid; grid-template-rows: auto minmax(0, 1fr); }
+    .workspace, .graph-wrap { min-height: 0; }
+    aside { overflow-y: auto; }
+  }
+  @media (max-width: 700px) {
+    .workspace { grid-template-columns: 1fr; }
+    aside { border-right: 0; border-bottom: 1px solid var(--line); }
+    .filter-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .7rem; }
+    .graph-wrap { min-height: 70vh; }
+  }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"
+  integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+  <h1>Interactome viewer</h1>
+  <div class="file-controls">
+    <span id="filename" class="secondary"></span>
+    <input type="file" id="file" accept=".tsv,text/tab-separated-values,text/plain">
+    <label class="file-button" for="file">Open TSV</label>
+  </div>
+</header>
+<div class="workspace">
+  <aside aria-label="Graph controls">
+    <section>
+      <h2>Search</h2>
+      <label class="field"><span>Protein, feature, or patch attributes</span>
+        <input type="search" id="search" placeholder="Try an accession or patch ID" autocomplete="off" disabled>
+      </label>
+      <small id="search-status" role="status"></small>
+    </section>
+    <section>
+      <div class="section-head"><h2>Filters</h2><button class="plain" id="reset" disabled>Reset</button></div>
+      <div class="filter-grid">
+        <details class="filter-group" open>
+          <summary id="rank-label">Composite rank</summary>
+          <fieldset aria-labelledby="rank-label"><div id="rank"></div></fieldset>
+        </details>
+        <details class="filter-group" open>
+          <summary id="family-label">Interface family</summary>
+          <fieldset aria-labelledby="family-label"><div id="family"></div></fieldset>
+        </details>
+        <details class="filter-group" open>
+          <summary id="interface-label">Interface</summary>
+          <fieldset aria-labelledby="interface-label"><div id="interface"></div></fieldset>
+        </details>
+        <details class="filter-group" open>
+          <summary id="domain-label">Domain type (either endpoint)</summary>
+          <fieldset aria-labelledby="domain-label"><div id="domain"></div></fieldset>
+        </details>
+        <details class="filter-group" open>
+          <summary id="feature-label">Feature (either endpoint)</summary>
+          <fieldset aria-labelledby="feature-label"><div id="feature"></div></fieldset>
+        </details>
+      </div>
+    </section>
+    <section><h2>Best rank on edge</h2><ul class="legend" id="legend"></ul></section>
+  </aside>
+  <main>
+    <div class="graph-toolbar">
+      <span id="counts" role="status">No network loaded</span>
+      <div><button id="fit" disabled>Fit view</button> <button id="relayout" disabled>Relayout</button></div>
+    </div>
+    <p id="notice" role="alert" hidden></p>
+    <div class="graph-wrap" id="graph-wrap">
+      <svg id="graph" aria-label="Protein interaction network"></svg>
+      <div class="empty" id="empty"><h2>Open an interactome TSV</h2><p class="secondary">Select a protein to show its features. Select an edge to inspect its patches.</p></div>
+      <section id="inspector" aria-label="Edge details" hidden>
+        <div class="section-head"><h2>Edge details</h2><button class="plain" id="close-inspector">Close</button></div>
+        <div id="edge-details"></div>
+      </section>
+    </div>
+    <details id="diagnostics" hidden><summary id="diagnostic-summary"></summary><ul id="diagnostic-list"></ul></details>
+  </main>
+</div>
+<div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+<script>
+"use strict";
+
+const sharedFields = ["confidence", "chemical feasibility", "interface", "composite_rank", "interface_family"];
+const featureFields = ["protein accession", "feature", "domain type"];
+const requiredFields = ["fold_id", "patch_id", "sequence_index", "sequence_id", "sequence_name", "chain",
+  ...featureFields, ...sharedFields];
+const rankColors = new Map([
+  ["Likely", "#70dfbc"], ["Maybe", "#79b8ff"], ["Stretch", "#eab16f"], ["Other", "#71849e"],
+]);
+const filterFields = new Map([
+  ["rank", "composite_rank"], ["family", "interface_family"], ["interface", "interface"],
+  ["domain", "domain type"], ["feature", "feature"],
+]);
+const byId = (id) => document.getElementById(id);
+const display = (value) => value || "(blank)";
+const makeKey = (...values) => JSON.stringify(values);
+const endpointKey = (endpoint) => makeKey(endpoint.protein ? "feature" : "protein", endpoint.id);
+const searchText = (values) => values.join("\n").toLowerCase();
+const fileInput = byId("file");
+const searchInput = byId("search");
+const tooltip = byId("tooltip");
+const inspector = byId("inspector");
+if (!window.d3) {
+  const notice = byId("notice");
+  notice.textContent = "D3 could not load. Connect to the internet and reload this page.";
+  notice.hidden = false;
+  fileInput.disabled = true;
+  throw new Error(notice.textContent);
+}
+const svg = d3.select("#graph");
+const viewport = svg.append("g");
+const edgeLayer = viewport.append("g");
+const spokeLayer = viewport.append("g");
+const nodeLayer = viewport.append("g");
+const featureLayer = viewport.append("g");
+const zoom = d3.zoom().scaleExtent([.03, 6]).on("zoom", ({ transform }) => {
+  viewport.attr("transform", transform);
+  svg.style("--protein-label-size", `${Math.max(12, 8 / transform.k)}px`);
+  svg.style("--feature-label-size", `${Math.max(11, 9 / transform.k)}px`);
+});
+svg.call(zoom).on("dblclick.zoom", null);
+
+let dataset;
+let visible;
+let expanded = new Set();
+let selectedEdge = null;
+let loadNumber = 0;
+
+function parseInput(text) {
+  const [header, ...records] = d3.tsvParseRows(text.replace(/^\uFEFF/, ""));
+  if (!header) throw new Error("The file is empty.");
+  if (new Set(header).size !== header.length) throw new Error("The TSV contains duplicate column names.");
+  const missing = requiredFields.filter((field) => !header.includes(field));
+  if (missing.length) throw new Error(`Missing columns: ${missing.join(", ")}.`);
+
+  const groups = new Map();
+  const issues = [];
+  let blankIds = 0;
+  for (const [index, values] of records.entries()) {
+    if (values.every((value) => !value.trim())) continue;
+    if (values.length !== header.length) {
+      issues.push(`Record ${index + 2}: expected ${header.length} fields, found ${values.length}`);
+      continue;
+    }
+    const row = Object.fromEntries(header.map((field, column) => [field, values[column]]));
+    if (!row.patch_id.trim()) {
+      blankIds++;
+      continue;
+    }
+    const key = makeKey(row.fold_id, row.patch_id);
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(row);
+  }
+
+  const proteins = new Map();
+  const features = new Map();
+  function getFeature(row) {
+    const [accession, label, domain] = featureFields.map((field) => row[field]);
+    if (!proteins.has(accession)) proteins.set(accession, { id: accession, features: [] });
+    const protein = proteins.get(accession);
+    const id = makeKey(accession, label, domain);
+    if (!features.has(id)) {
+      const feature = { id, protein, label, domain };
+      feature.search = searchText([accession, label, domain]);
+      features.set(id, feature);
+      protein.features.push(feature);
+    }
+    return features.get(id);
+  }
+
+  const patches = [];
+  for (const [id, observations] of groups) {
+    const first = observations.find((row) => row.sequence_index === "1");
+    const second = observations.find((row) => row.sequence_index === "2");
+    const [{ fold_id: foldId, patch_id: patchId }] = observations;
+    let issue;
+    if (!foldId.trim()) issue = "missing fold ID";
+    else if (observations.length !== 2 || !first || !second) issue = "expected one endpoint at each sequence index (1 and 2)";
+    else if (observations.some((row) => !row["protein accession"].trim())) issue = "missing protein accession";
+    else {
+      const disagreed = sharedFields.filter((field) => first[field] !== second[field]);
+      if (disagreed.length) issue = `endpoints disagree on ${disagreed.join(", ")}`;
+    }
+    if (issue) {
+      issues.push(`${foldId || "(blank fold)"} / ${patchId}: ${issue}`);
+      continue;
+    }
+    patches.push({
+      id, rows: [first, second], features: [getFeature(first), getFeature(second)],
+      search: searchText([...Object.values(first), ...Object.values(second)]),
+    });
+  }
+
+  const proteinsById = [...proteins.values()].sort((a, b) => a.id.localeCompare(b.id));
+  for (const protein of proteinsById) {
+    protein.features.sort((a, b) => a.id.localeCompare(b.id));
+    protein.radius = Math.max(13, 9 + Math.min(10, protein.features.length));
+    const ring = Math.max(protein.radius + 17, protein.features.length * 4);
+    protein.features.forEach((feature, index) => {
+      const angle = -Math.PI / 2 + index * 2 * Math.PI / protein.features.length;
+      feature.dx = ring * Math.cos(angle);
+      feature.dy = ring * Math.sin(angle);
+    });
+    protein.space = ring + 22;
+  }
+  return { proteins: proteinsById, patches, issues, blankIds };
+}
+
+function pairLinks(patches, endpointFor) {
+  const links = new Map();
+  for (const patch of patches) {
+    const [first, second] = patch.features.map(endpointFor);
+    const [a, b] = endpointKey(first) <= endpointKey(second) ? [first, second] : [second, first];
+    const id = makeKey(endpointKey(a), endpointKey(b));
+    if (!links.has(id)) links.set(id, { id, a, b, patches: [] });
+    links.get(id).patches.push(patch);
+  }
+  return [...links.values()];
+}
+
+function routeFeatureLinks(patches, expandedProteins) {
+  const links = pairLinks(patches, (feature) => feature);
+  const drawnEndpoint = (feature) => expandedProteins.has(feature.protein.id) ? feature : feature.protein;
+  const routes = d3.group(links, (link) => {
+    link.source = drawnEndpoint(link.a);
+    link.target = drawnEndpoint(link.b);
+    const keys = [endpointKey(link.source), endpointKey(link.target)];
+    // Use the same curve direction for any features drawn between the same two endpoints.
+    if (keys[0] > keys[1]) {
+      keys.reverse();
+      [link.source, link.target] = [link.target, link.source];
+    }
+    return makeKey(...keys);
+  });
+  for (const route of routes.values()) {
+    route.sort((left, right) => left.id.localeCompare(right.id));
+    route.forEach((link, index) => { link.lane = index - (route.length - 1) / 2; });
+  }
+  return links;
+}
+
+function layOutProteins(nodes, patches) {
+  if (!nodes.length) return;
+  const links = pairLinks(patches, (feature) => feature.protein)
+    .filter((link) => link.a !== link.b)
+    .map((link) => ({ source: link.a.id, target: link.b.id }));
+  for (const node of nodes) {
+    delete node.x;
+    delete node.y;
+    node.vx = 0;
+    node.vy = 0;
+  }
+  d3.forceSimulation(nodes)
+    .force("link", d3.forceLink(links).id((node) => node.id).distance(155).strength(.22))
+    .force("charge", d3.forceManyBody().strength(-550))
+    .force("collision", d3.forceCollide((node) => node.space).iterations(3))
+    .force("x", d3.forceX(0).strength(.035))
+    .force("y", d3.forceY(0).strength(.035))
+    .stop().tick(260);
+}
+
+function runLayout() {
+  if (!visible?.proteins.length) return;
+  layOutProteins(visible.proteins, visible.patches);
+  positionGraph();
+  fitView();
+}
+
+function fitView() {
+  if (!visible?.proteins.length) return;
+  const { width, height } = svg.node().getBoundingClientRect();
+  const left = d3.min(visible.proteins, (node) => node.x - node.space - 25);
+  const right = d3.max(visible.proteins, (node) => node.x + node.space + 25);
+  const top = d3.min(visible.proteins, (node) => node.y - node.space);
+  const bottom = d3.max(visible.proteins, (node) => node.y + node.space);
+  const scale = Math.max(.03, Math.min(1.3, (width - 20) / (right - left), (height - 20) / (bottom - top)));
+  svg.call(zoom.transform, d3.zoomIdentity.translate(width / 2, height / 2).scale(scale)
+    .translate(-(left + right) / 2, -(top + bottom) / 2));
+}
+
+function fillFilters(data) {
+  for (const [id, field] of filterFields) {
+    const control = byId(id);
+    const values = new Set();
+    for (const patch of data.patches) for (const row of patch.rows) values.add(row[field]);
+    const choices = [...values].sort((a, b) => id === "rank"
+      ? rankOrder(a) - rankOrder(b) || a.localeCompare(b)
+      : a.localeCompare(b));
+    const options = document.createElement("div");
+    options.className = "filter-options";
+    options.append(...choices.map((value) => {
+      const label = document.createElement("label");
+      label.className = "filter-option";
+      const checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      checkbox.value = value;
+      checkbox.checked = true;
+      const caption = document.createElement("span");
+      caption.textContent = display(value);
+      label.append(checkbox, caption);
+      return label;
+    }));
+    const actions = document.createElement("div");
+    actions.className = "filter-actions";
+    for (const [caption, checked] of [["Select all", true], ["Clear", false]]) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "plain";
+      button.textContent = caption;
+      button.disabled = !choices.length;
+      button.addEventListener("click", () => {
+        setFilterChecks(control, checked);
+        updateVisibility();
+      });
+      actions.append(button);
+    }
+    control.replaceChildren(actions, options);
+  }
+}
+
+function setFilterChecks(control, checked) {
+  for (const checkbox of control.querySelectorAll('input[type="checkbox"]')) checkbox.checked = checked;
+}
+
+function rankOrder(rank) {
+  const index = [...rankColors.keys()].indexOf(rank);
+  return index < 0 ? rankColors.size : index;
+}
+
+function filterPatches(data) {
+  const filters = [...filterFields].map(([id, field]) => {
+    const checked = byId(id).querySelectorAll("input:checked");
+    return [field, new Set(Array.from(checked, (input) => input.value))];
+  });
+  if (filters.some(([, values]) => !values.size)) return [];
+  const edgeValues = filters.filter(([field]) => !featureFields.includes(field));
+  const featureValues = filters.filter(([field]) => featureFields.includes(field));
+  return data.patches.filter(({ rows }) =>
+    edgeValues.every(([field, values]) => values.has(rows[0][field]))
+    && rows.some((row) => featureValues.every(([field, values]) => values.has(row[field]))));
+}
+
+function updateVisibility() {
+  if (!dataset) return;
+  const patches = filterPatches(dataset);
+  const proteinStats = new Map();
+  const featureStats = new Map();
+  for (const patch of patches) {
+    for (const [index, feature] of patch.features.entries()) {
+      const protein = feature.protein;
+      if (!proteinStats.has(protein)) proteinStats.set(protein, { patches: new Set(), partners: new Set(), features: new Set() });
+      const stats = proteinStats.get(protein);
+      stats.patches.add(patch);
+      const partner = patch.features[1 - index].protein;
+      if (partner !== protein) stats.partners.add(partner);
+      stats.features.add(feature);
+      if (!featureStats.has(feature)) featureStats.set(feature, new Set());
+      featureStats.get(feature).add(patch);
+    }
+  }
+  const proteins = dataset.proteins.filter((protein) => proteinStats.has(protein));
+  const features = [...featureStats.keys()].filter((feature) => expanded.has(feature.protein.id));
+  const links = routeFeatureLinks(patches, expanded);
+  visible = { patches, proteins, features, links, proteinStats, featureStats };
+  byId("counts").textContent = `${proteins.length} proteins · ${featureStats.size} features · ${links.length} edges · ${patches.length} of ${dataset.patches.length} patches`;
+  const empty = byId("empty");
+  empty.hidden = Boolean(patches.length);
+  empty.querySelector("h2").textContent = dataset.patches.length ? "No matching patches" : "No valid patches";
+  empty.querySelector("p").textContent = dataset.patches.length ? "Change or reset the filters." : "Check the load report or choose another TSV.";
+  for (const id of ["fit", "relayout"]) byId(id).disabled = !patches.length;
+  const selected = links.find((link) => link.id === selectedEdge);
+  if (selected) showEdgeDetails(selected);
+  else closeDetails();
+  drawGraph();
+}
+
+function appendAttributes(parent, attributes) {
+  const list = document.createElement("dl");
+  for (const [label, value] of attributes) {
+    const term = document.createElement("dt");
+    const description = document.createElement("dd");
+    term.textContent = label;
+    description.textContent = value === "" ? "(blank)" : String(value);
+    list.append(term, description);
+  }
+  parent.append(list);
+}
+
+function showTooltip(event, title, attributes) {
+  const heading = document.createElement("h3");
+  heading.textContent = title;
+  tooltip.replaceChildren(heading);
+  appendAttributes(tooltip, attributes);
+  tooltip.hidden = false;
+  moveTooltip(event);
+}
+
+function moveTooltip(event) {
+  if (tooltip.hidden) return;
+  const target = event.currentTarget.getBoundingClientRect();
+  const x = event.clientX ?? target.right;
+  const y = event.clientY ?? target.bottom;
+  tooltip.style.left = `${Math.max(6, Math.min(x + 14, innerWidth - tooltip.offsetWidth - 6))}px`;
+  tooltip.style.top = `${Math.max(6, Math.min(y + 14, innerHeight - tooltip.offsetHeight - 6))}px`;
+}
+
+function hideTooltip() { tooltip.hidden = true; }
+
+function setTooltip(selection, information) {
+  function open(event, datum) {
+    const [title, attributes] = information(datum);
+    showTooltip(event, title, attributes);
+  }
+  return selection.on("pointerenter", open).on("pointermove", moveTooltip)
+    .on("pointerleave", hideTooltip).on("focus", open).on("blur", hideTooltip);
+}
+
+function proteinInfo(protein) {
+  const stats = visible.proteinStats.get(protein);
+  return [protein.id, [
+    ["Protein accession", protein.id], ["Matching features", `${stats.features.size} of ${protein.features.length}`],
+    ["Matching partners", stats.partners.size], ["Matching patches", stats.patches.size],
+  ]];
+}
+
+function featureLabel(feature) { return `${display(feature.label)} · ${display(feature.domain)}`; }
+
+function featureInfo(feature) {
+  return [featureLabel(feature), [
+    ["Protein accession", feature.protein.id], ["Feature", feature.label], ["Domain type", feature.domain],
+    ["Matching patches", visible.featureStats.get(feature).size],
+  ]];
+}
+
+function endLabel(feature) {
+  return `${feature.protein.id} / ${featureLabel(feature)}`;
+}
+
+function edgeInfo(link) {
+  const distribution = (field) => [...d3.rollup(link.patches, (group) => group.length, ({ rows }) => rows[0][field])]
+    .map(([value, count]) => `${display(value)} (${count})`).join(", ");
+  return ["Interaction", [
+    ["Feature A", endLabel(link.a)], ["Feature B", endLabel(link.b)], ["Matching patches", link.patches.length],
+    ["Ranks", distribution("composite_rank")], ["Interface families", distribution("interface_family")],
+  ]];
+}
+
+function closeDetails() {
+  selectedEdge = null;
+  inspector.hidden = true;
+  edgeLayer.selectAll(".edge").classed("selected", false);
+}
+
+function showEdgeDetails(link) {
+  selectedEdge = link.id;
+  const details = byId("edge-details");
+  const [, attributes] = edgeInfo(link);
+  details.replaceChildren();
+  appendAttributes(details, attributes);
+  for (const patch of link.patches) {
+    const disclosure = document.createElement("details");
+    const summary = document.createElement("summary");
+    const [first] = patch.rows;
+    summary.textContent = `${first.patch_id} · ${display(first.composite_rank)}`;
+    disclosure.append(summary);
+    appendAttributes(disclosure, [["fold_id", first.fold_id], ...sharedFields.map((field) => [field, first[field]])]);
+    for (const row of patch.rows) {
+      const heading = document.createElement("h3");
+      heading.textContent = `Sequence ${row.sequence_index}`;
+      disclosure.append(heading);
+      appendAttributes(disclosure, [...featureFields, "chain", "sequence_id", "sequence_name"].map((field) => [field, row[field]]));
+    }
+    details.append(disclosure);
+  }
+  inspector.hidden = false;
+  edgeLayer.selectAll(".edge").classed("selected", (edge) => edge.id === selectedEdge);
+}
+
+function activateOnKeyboard(event, action) {
+  if (event.key === "Enter" || event.key === " ") {
+    event.preventDefault();
+    action();
+  } else if (event.key === "Escape") {
+    hideTooltip();
+    closeDetails();
+  }
+}
+
+function toggleProtein(protein) {
+  if (expanded.has(protein.id)) expanded.delete(protein.id);
+  else expanded.add(protein.id);
+  hideTooltip();
+  updateVisibility();
+}
+
+function edgeColor(link) {
+  const ranks = link.patches.map(({ rows }) => rows[0].composite_rank);
+  const rank = [...rankColors.keys()].find((value) => ranks.includes(value));
+  return rankColors.get(rank) ?? rankColors.get("Other");
+}
+
+function drawGraph() {
+  const edges = edgeLayer.selectAll(".edge").data(visible.links, (link) => link.id).join((enter) => {
+    const group = enter.append("g").attr("class", "edge").attr("tabindex", 0).attr("role", "button");
+    group.append("path").attr("class", "line");
+    group.append("path").attr("class", "hit");
+    return group;
+  }).attr("aria-label", (link) => `${endLabel(link.a)} and ${endLabel(link.b)}, ${link.patches.length} patches`)
+    .classed("selected", (link) => link.id === selectedEdge)
+    .on("click", (_, link) => showEdgeDetails(link))
+    .on("keydown", (event, link) => activateOnKeyboard(event, () => showEdgeDetails(link)));
+  edges.select(".line").attr("stroke", edgeColor).attr("stroke-width", (link) => .55 + Math.min(3.5, Math.sqrt(link.patches.length) / 2));
+  setTooltip(edges, edgeInfo);
+
+  spokeLayer.selectAll(".feature-spoke").data(visible.features, (feature) => feature.id).join("line").attr("class", "feature-spoke");
+  const nodes = nodeLayer.selectAll(".node").data(visible.proteins, (node) => node.id).join((enter) => {
+    const group = enter.append("g").attr("class", "node").attr("tabindex", 0).attr("role", "button");
+    group.append("circle");
+    group.append("text").attr("text-anchor", "middle");
+    return group;
+  }).attr("aria-label", (node) => node.id).attr("aria-expanded", (node) => expanded.has(node.id))
+    .classed("expanded", (node) => expanded.has(node.id))
+    .on("click", (_, node) => toggleProtein(node))
+    .on("keydown", (event, node) => activateOnKeyboard(event, () => toggleProtein(node)))
+    .call(d3.drag().clickDistance(4).on("drag", (event, node) => {
+      hideTooltip();
+      node.x = event.x;
+      node.y = event.y;
+      positionGraph();
+    }));
+  nodes.select("circle").attr("r", (node) => node.radius);
+  nodes.select("text").attr("y", (node) => node.radius + 14).text((node) => node.id);
+  setTooltip(nodes, proteinInfo);
+
+  const features = featureLayer.selectAll(".feature").data(visible.features, (feature) => feature.id).join((enter) => {
+    const group = enter.append("g").attr("class", "feature").attr("tabindex", 0);
+    group.append("circle").attr("r", 6);
+    group.append("text").attr("dy", ".32em");
+    return group;
+  }).attr("aria-label", (feature) => `${feature.protein.id}: ${featureLabel(feature)}`);
+  features.select("text").attr("x", (feature) => feature.dx < -1 ? -9 : 9)
+    .attr("text-anchor", (feature) => feature.dx < -1 ? "end" : "start").text(featureLabel);
+  setTooltip(features, featureInfo);
+
+  positionGraph();
+  highlightSearch();
+}
+
+function coordinates(endpoint) {
+  return endpoint.protein
+    ? [endpoint.protein.x + endpoint.dx, endpoint.protein.y + endpoint.dy]
+    : [endpoint.x, endpoint.y];
+}
+
+function edgePath({ source, target, lane }) {
+  const [x, y] = coordinates(source);
+  const [tx, ty] = coordinates(target);
+  const distance = Math.hypot(tx - x, ty - y);
+  if (distance > 0) {
+    if (!lane) return `M${x},${y} L${tx},${ty}`;
+    const bend = lane * 42;
+    const cx = (x + tx) / 2 - (ty - y) * bend / distance;
+    const cy = (y + ty) / 2 + (tx - x) * bend / distance;
+    return `M${x},${y} Q${cx},${cy} ${tx},${ty}`;
+  }
+  const r = source.radius ?? 6;
+  const angle = lane * .55;
+  const depth = r + 30 + Math.abs(lane) * 8;
+  const point = (dx, dy) => `${x + dx * Math.cos(angle) - dy * Math.sin(angle)},${y + dx * Math.sin(angle) + dy * Math.cos(angle)}`;
+  return `M${point(-r * .6, -r * .7)} C${point(-r - 20, -depth)} ${point(r + 20, -depth)} ${point(r * .6, -r * .7)}`;
+}
+
+function positionGraph() {
+  nodeLayer.selectAll(".node").attr("transform", (node) => `translate(${node.x},${node.y})`);
+  featureLayer.selectAll(".feature").attr("transform", (feature) => `translate(${coordinates(feature)})`);
+  spokeLayer.selectAll(".feature-spoke")
+    .attr("x1", (feature) => feature.protein.x).attr("y1", (feature) => feature.protein.y)
+    .attr("x2", (feature) => coordinates(feature)[0]).attr("y2", (feature) => coordinates(feature)[1]);
+  edgeLayer.selectAll(".edge").each(function (link) {
+    d3.select(this).selectAll("path").attr("d", edgePath(link));
+  });
+}
+
+function highlightSearch() {
+  if (!visible) return;
+  const query = searchInput.value.trim().toLowerCase();
+  const matches = new Set(query ? visible.patches.filter((patch) => patch.search.includes(query)) : []);
+  const containsMatch = (patches) => [...patches].some((patch) => matches.has(patch));
+  const emphasize = (selection, predicate) => selection.classed("matched", (item) => matches.size > 0 && predicate(item))
+    .classed("dimmed", (item) => matches.size > 0 && !predicate(item));
+  emphasize(nodeLayer.selectAll(".node"), (node) => node.id.toLowerCase().includes(query) || containsMatch(visible.proteinStats.get(node).patches));
+  emphasize(featureLayer.selectAll(".feature"), (feature) => feature.search.includes(query) || containsMatch(visible.featureStats.get(feature)));
+  emphasize(edgeLayer.selectAll(".edge"), (link) => containsMatch(link.patches));
+  emphasize(spokeLayer.selectAll(".feature-spoke"), (feature) => feature.search.includes(query) || containsMatch(visible.featureStats.get(feature)));
+  byId("search-status").textContent = query ? `${matches.size} matching patches in view` : "";
+}
+
+function showDiagnostics(data) {
+  const details = byId("diagnostics");
+  const count = data.blankIds + data.issues.length;
+  details.hidden = !count;
+  details.open = false;
+  byId("diagnostic-summary").textContent = `Load report · ${count} ${count === 1 ? "issue" : "issues"}`;
+  const reports = data.blankIds ? [`${data.blankIds} rows with blank patch_id were skipped.`, ...data.issues] : data.issues;
+  byId("diagnostic-list").replaceChildren(...reports.map((report) => {
+    const item = document.createElement("li");
+    item.textContent = report;
+    return item;
+  }));
+}
+
+for (const [rank, color] of rankColors) {
+  const entry = document.createElement("li");
+  const swatch = document.createElement("span");
+  swatch.style.backgroundColor = color;
+  entry.append(swatch, rank);
+  byId("legend").append(entry);
+}
+
+fileInput.addEventListener("change", async () => {
+  const [file] = fileInput.files;
+  if (!file) return;
+  fileInput.value = "";
+  const request = ++loadNumber;
+  const notice = byId("notice");
+  notice.hidden = true;
+  try {
+    const text = await file.text();
+    if (request !== loadNumber) return;
+    const data = parseInput(text);
+    dataset = data;
+    expanded = new Set();
+    closeDetails();
+    hideTooltip();
+    byId("filename").textContent = file.name;
+    showDiagnostics(data);
+    fillFilters(data);
+    searchInput.value = "";
+    searchInput.disabled = !data.patches.length;
+    byId("reset").disabled = !data.patches.length;
+    layOutProteins(data.proteins, data.patches);
+    updateVisibility();
+    fitView();
+  } catch (error) {
+    if (request !== loadNumber) return;
+    notice.textContent = `${file.name}: ${error.message}`;
+    notice.hidden = false;
+  }
+});
+for (const id of filterFields.keys()) byId(id).addEventListener("change", updateVisibility);
+searchInput.addEventListener("input", highlightSearch);
+byId("reset").addEventListener("click", () => {
+  for (const id of filterFields.keys()) setFilterChecks(byId(id), true);
+  updateVisibility();
+});
+byId("fit").addEventListener("click", fitView);
+byId("relayout").addEventListener("click", runLayout);
+byId("close-inspector").addEventListener("click", closeDetails);
+</script>
+</body>
+</html>
