@@ -33,3 +33,10 @@ cut -f 2 sequence_death.tsv | grep -v Protein | sieve-py ~/git/tangle/sieve/scri
 cut -f 2 sequence_traf_slim.tsv | grep -v Protein | sieve-py ~/git/tangle/sieve/scripts/protein-names.py --allow-multiple - >> protein_names.tsv
 cut -f 2 sequence_tir.tsv | grep -v Protein | sieve-py ~/git/tangle/sieve/scripts/protein-names.py --allow-multiple - >> protein_names.tsv
 
+tangle-py summarize_interactome.py \
+  --interactome-tsv interactome_*.tsv --sequence-tsv sequence_*.tsv > interactome.tsv
+
+# assumes column 10 is protein accession
+cut -f 10 interactome.tsv | tail -n +2 |\
+  tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ../dd/protein_pfam.tsv > interactome_pfam.tsv
+
