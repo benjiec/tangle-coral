@@ -1,4 +1,6 @@
 fold_id	sequence_id	patch_id	sequence_index	chain	sequence_name	confidence	chemical feasibility	interface	protein accession	feature	domain type	composite_rank	interface_family
+4de952fe	b96118a7	a43abb7b145532c39a4c913757b81be7	1	A	XP_001630637.1 NZF structured	Low	true	Canonical	XP_001630637.1	NZF	TAB2_NZF	Stretch	monoub_nzf
+4de952fe	b96118a7	a43abb7b145532c39a4c913757b81be7	2	B	Ubiquitin	Low	true	Canonical	XP_032227830.1	Ub	mono_Ub	Stretch	monoub_nzf
 77111bec	c591ad51	d407f57cce2893b589b23170ee7061ca	1	A	XP_001623880.2 TIR structured	Reject	false	Variant	XP_001623880.2	TIR	TIR	Other	tir
 77111bec	c591ad51	d407f57cce2893b589b23170ee7061ca	2	B	XP_001620303.2 TIR structured	Reject	false	Variant	XP_001620303.2	TIR	TIR	Other	tir
 464f096f	2e6581dd	fc288ea4ce0a78b4a0d0809c8d12b2a0	1	A	XP_001623880.2 TIR structured	Reject	false	Atypical	XP_001623880.2	TIR	TIR	Other	tir
@@ -425,6 +427,18 @@ ccc8acae	1866f18a	c93a5a712c2c6125acc4307f0f188c4a	1	A	XP_032238030.1 TIR2 struc
 ccc8acae	1866f18a	c93a5a712c2c6125acc4307f0f188c4a	2	B	XP_032229189.1 TIR structured	High	true	Canonical	XP_032229189.1	TIR	TIR	Likely	tir
 a3c20e1e	636f4630	c6d68ddb72ced54e945d031f95369e20	1	A	XP_032238030.1 TIR2 structured	Low	true	Canonical	XP_032238030.1	TIR2	TIR	Stretch	tir
 a3c20e1e	636f4630	c6d68ddb72ced54e945d031f95369e20	2	B	XP_032238030.1 TIR2 structured	Low	true	Canonical	XP_032238030.1	TIR2	TIR	Stretch	tir
+083c34c5	2da9b25a	9d35fc1d3fa1e09c7d7d55bdb0830d38	1	A	NP_003291 RING structured	Reject	true	Atypical	NP_003291.2	RING	RING	Other	ring_ubc
+083c34c5	2da9b25a	9d35fc1d3fa1e09c7d7d55bdb0830d38	2	B	Hs Ubc13 NP_003339.1	Reject	true	Atypical	NP_003339.1	Full length	Ubc13	Other	ring_ubc
+1d8dac58	4bb9618a	722275c02807cc3b62baefc2d83edd76	1	A	NP_004611 RING structured	Medium	true	Canonical	NP_004611.1	RING	RING	Maybe	ring_ubc
+1d8dac58	4bb9618a	722275c02807cc3b62baefc2d83edd76	2	B	Hs Ubc13 NP_003339.1	Medium	true	Canonical	NP_003339.1	Full length	Ubc13	Maybe	ring_ubc
+6879ec4d	951ca3f6	9cd45d36428d562ea98ec88a61decede	1	A	NP_066961 RING structured	Reject	false	Atypical	NP_066961.2	RING	RING	Other	ring_ubc
+6879ec4d	951ca3f6	9cd45d36428d562ea98ec88a61decede	2	B	Hs Ubc13 NP_003339.1	Reject	false	Atypical	NP_003339.1	Full length	Ubc13	Other	ring_ubc
+c52e5c31	70ea7b41	83c20505ff7668ea511475836c19f6bd	1	A	Nv XP_032221863 RING structured	High	true	Canonical	XP_032221863.1	RING	RING	Likely	ring_ubc
+c52e5c31	70ea7b41	83c20505ff7668ea511475836c19f6bd	2	B	Nv Ubc13 XP_001623427.1	High	true	Canonical	XP_001623427.1	Full length	Ubc13	Likely	ring_ubc
+4b61102e	53e7d840	97753b157fc12b060851a1496e6dc89e	1	A	Nv XP_032235505 RING structured	Reject	false	Atypical	XP_032235505.1	RING	RING	Other	ring_ubc
+4b61102e	53e7d840	97753b157fc12b060851a1496e6dc89e	2	B	Nv Ubc13 XP_001623427.1	Reject	false	Atypical	XP_001623427.1	Full length	Ubc13	Other	ring_ubc
+93f7cb62	3c883745	d4d5294cae9365aba2214b8cd005a5ab	1	A	Nv XP_032229228.1 pellino homolog 2	Medium	true	Variant	XP_032229228.1	Full length	RING	Stretch	ring_ubc
+93f7cb62	3c883745	d4d5294cae9365aba2214b8cd005a5ab	2	B	Nv Ubc13 XP_001623427.1	Medium	true	Variant	XP_001623427.1	Full length	Ubc13	Stretch	ring_ubc
 2ac1cbe0	359d40d5	cd44eecb57462dd9b63f14d76aec2cc8	1	A	XP_032228658 DD structured	Reject	true		XP_032228658.1	DD	DD	Other	death
 2ac1cbe0	359d40d5	cd44eecb57462dd9b63f14d76aec2cc8	2	B	XP_032219877 DD TIR Ras structured	Reject	true		XP_032219877.1	DD	DD	Other	death
 88c48113	ade9edcc	6eb372cd35d8ea4f0bbcb22962211aa8	1	A	XP_032228658 DD structured	Reject	true		XP_032228658.1	DD	DD	Other	death
