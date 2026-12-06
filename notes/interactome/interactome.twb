@@ -131,6 +131,19 @@
               <column datatype='string' name='tir_mode' />
               <column datatype='string' name='ring_ubc_spans' />
               <column datatype='string' name='ring_ubc_contacts' />
+              <column datatype='string' name='monoub_nzf_span' />
+              <column datatype='string' name='monoub_nzf_secondary' />
+              <column datatype='string' name='monoub_nzf_rule' />
+              <column datatype='string' name='monoub_nzf_reference' />
+              <column datatype='string' name='monoub_nzf_anchor_distances' />
+              <column datatype='string' name='monoub_nzf_core_contacts' />
+              <column datatype='string' name='monoub_nzf_matched_contacts' />
+              <column datatype='string' name='monoub_nzf_missing_contacts' />
+              <column datatype='string' name='monoub_nzf_flanking_contacts' />
+              <column datatype='real' name='monoub_nzf_contact_recall' />
+              <column datatype='real' name='monoub_nzf_distal_recall' />
+              <column datatype='real' name='monoub_nzf_proximal_recall' />
+              <column datatype='real' name='monoub_nzf_chemistry_ca_min' />
               <column datatype='string' name='Table Name' />
             </columns>
             <relation connection='textscan.080u2n80x7dow116qajcl0eo3fqn' name='interactome_death.tsv' table='[interactome_death#tsv]' type='table'>
@@ -449,6 +462,91 @@
                 <column datatype='string' name='ring_ubc_contacts' ordinal='69' />
               </columns>
             </relation>
+            <relation connection='textscan.080u2n80x7dow116qajcl0eo3fqn' name='interactome_tab2_ub.tsv' table='[interactome_tab2_ub#tsv]' type='table'>
+              <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+                <column datatype='string' name='fold_id' ordinal='0' />
+                <column datatype='string' name='sequence_id' ordinal='1' />
+                <column datatype='string' name='source' ordinal='2' />
+                <column datatype='integer' name='model' ordinal='3' />
+                <column datatype='string' name='patch_id' ordinal='4' />
+                <column datatype='string' name='patch label' ordinal='5' />
+                <column datatype='integer' name='sequence_index' ordinal='6' />
+                <column datatype='string' name='chain' ordinal='7' />
+                <column datatype='string' name='region' ordinal='8' />
+                <column datatype='integer' name='patch residues' ordinal='9' />
+                <column datatype='real' name='interface pLDDT' ordinal='10' />
+                <column datatype='real' name='normalized PAE to partner' ordinal='11' />
+                <column datatype='real' name='pDockQ2 to partner' ordinal='12' />
+                <column datatype='real' name='nearest interchain CA distance min' ordinal='13' />
+                <column datatype='real' name='nearest interchain CA distance max' ordinal='14' />
+                <column datatype='real' name='nearest interchain CA distance median' ordinal='15' />
+                <column datatype='real' name='nearest interchain CA distance mean' ordinal='16' />
+                <column datatype='string' name='interface structure' ordinal='17' />
+                <column datatype='real' name='patch hydropathy mean' ordinal='18' />
+                <column datatype='string' name='scope' ordinal='19' />
+                <column datatype='string' name='status' ordinal='20' />
+                <column datatype='integer' name='rank' ordinal='21' />
+                <column datatype='integer' name='contact count' ordinal='22' />
+                <column datatype='real' name='pDockQ2 max' ordinal='23' />
+                <column datatype='real' name='distance cutoff' ordinal='24' />
+                <column datatype='integer' name='max bridge residues' ordinal='25' />
+                <column datatype='integer' name='min residues per chain' ordinal='26' />
+                <column datatype='integer' name='min contacts' ordinal='27' />
+                <column datatype='integer' name='max separator checks' ordinal='28' />
+                <column datatype='real' name='interchain CA distance min' ordinal='29' />
+                <column datatype='real' name='interchain CA distance max' ordinal='30' />
+                <column datatype='real' name='interchain CA distance median' ordinal='31' />
+                <column datatype='real' name='interchain CA distance mean' ordinal='32' />
+                <column datatype='real' name='total buried surface area' ordinal='33' />
+                <column datatype='real' name='total C/S contribution percent' ordinal='34' />
+                <column datatype='integer' name='nonpolar contacts' ordinal='35' />
+                <column datatype='integer' name='salt bridge candidates' ordinal='36' />
+                <column datatype='integer' name='steric overlap candidates' ordinal='37' />
+                <column datatype='integer' name='phosphate/basic contacts' ordinal='38' />
+                <column datatype='string' name='salt bridge candidate heavy-atom distance min' ordinal='39' />
+                <column datatype='string' name='salt bridge residues' ordinal='40' />
+                <column datatype='real' name='nominal patch charge difference' ordinal='41' />
+                <column datatype='integer' name='hydrogen-bond candidates' ordinal='42' />
+                <column datatype='string' name='confidence origin' ordinal='43' />
+                <column datatype='string' name='sequence name' ordinal='44' />
+                <column datatype='string' name='domain' ordinal='45' />
+                <column datatype='string' name='candidate face' ordinal='46' />
+                <column datatype='real' name='buried surface area' ordinal='47' />
+                <column datatype='integer' name='tight-contact residues' ordinal='48' />
+                <column datatype='real' name='region mean pLDDT' ordinal='49' />
+                <column datatype='string' name='contact basis' ordinal='50' />
+                <column datatype='real' name='tight-contact cutoff' ordinal='51' />
+                <column datatype='integer' name='pDockQ2 contact count' ordinal='52' />
+                <column datatype='real' name='pDockQ2 distance cutoff' ordinal='53' />
+                <column datatype='integer' name='nonpolar residue pairs' ordinal='54' />
+                <column datatype='integer' name='salt bridge residue pairs' ordinal='55' />
+                <column datatype='integer' name='steric clash residue pairs' ordinal='56' />
+                <column datatype='integer' name='backbone hydrogen bonds' ordinal='57' />
+                <column datatype='integer' name='side-chain hydrogen bonds' ordinal='58' />
+                <column datatype='integer' name='unresolved hydrogen-bond candidates' ordinal='59' />
+                <column datatype='string' name='hydrogen-bond atom pairs' ordinal='60' />
+                <column datatype='real' name='iptm' ordinal='61' />
+                <column datatype='real' name='ptm' ordinal='62' />
+                <column datatype='string' name='interface_family' ordinal='63' />
+                <column datatype='string' name='confidence' ordinal='64' />
+                <column datatype='boolean' name='chemical feasibility' ordinal='65' />
+                <column datatype='string' name='interface' ordinal='66' />
+                <column datatype='string' name='face status' ordinal='67' />
+                <column datatype='string' name='monoub_nzf_span' ordinal='68' />
+                <column datatype='string' name='monoub_nzf_secondary' ordinal='69' />
+                <column datatype='string' name='monoub_nzf_rule' ordinal='70' />
+                <column datatype='string' name='monoub_nzf_reference' ordinal='71' />
+                <column datatype='string' name='monoub_nzf_anchor_distances' ordinal='72' />
+                <column datatype='string' name='monoub_nzf_core_contacts' ordinal='73' />
+                <column datatype='string' name='monoub_nzf_matched_contacts' ordinal='74' />
+                <column datatype='string' name='monoub_nzf_missing_contacts' ordinal='75' />
+                <column datatype='string' name='monoub_nzf_flanking_contacts' ordinal='76' />
+                <column datatype='real' name='monoub_nzf_contact_recall' ordinal='77' />
+                <column datatype='real' name='monoub_nzf_distal_recall' ordinal='78' />
+                <column datatype='real' name='monoub_nzf_proximal_recall' ordinal='79' />
+                <column datatype='real' name='monoub_nzf_chemistry_ca_min' ordinal='80' />
+              </columns>
+            </relation>
           </relation>
           <relation connection='textscan.04unf97011ib5s14n29650ym4tyn' name='af_manifest.tsv' table='[af_manifest#tsv]' type='table'>
             <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
@@ -501,6 +599,15 @@
               </columns>
             </relation>
             <relation connection='textscan.080u2n80x7dow116qajcl0eo3fqn' name='sequence_ring_ubc.tsv' table='[sequence_ring_ubc#tsv]' type='table'>
+              <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+                <column datatype='string' name='Sequence Name' ordinal='0' />
+                <column datatype='string' name='Protein Accession' ordinal='1' />
+                <column datatype='string' name='Domain Type' ordinal='2' />
+                <column datatype='string' name='Domain Accession' ordinal='3' />
+                <column datatype='string' name='Feature' ordinal='4' />
+              </columns>
+            </relation>
+            <relation connection='textscan.080u2n80x7dow116qajcl0eo3fqn' name='sequence_tab2_ub.tsv' table='[sequence_tab2_ub#tsv]' type='table'>
               <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
                 <column datatype='string' name='Sequence Name' ordinal='0' />
                 <column datatype='string' name='Protein Accession' ordinal='1' />
@@ -628,6 +735,19 @@
           <map key='[min contacts]' value='[interactome.tsv+].[min contacts]' />
           <map key='[min residues per chain]' value='[interactome.tsv+].[min residues per chain]' />
           <map key='[model]' value='[interactome.tsv+].[model]' />
+          <map key='[monoub_nzf_anchor_distances]' value='[interactome.tsv+].[monoub_nzf_anchor_distances]' />
+          <map key='[monoub_nzf_chemistry_ca_min]' value='[interactome.tsv+].[monoub_nzf_chemistry_ca_min]' />
+          <map key='[monoub_nzf_contact_recall]' value='[interactome.tsv+].[monoub_nzf_contact_recall]' />
+          <map key='[monoub_nzf_core_contacts]' value='[interactome.tsv+].[monoub_nzf_core_contacts]' />
+          <map key='[monoub_nzf_distal_recall]' value='[interactome.tsv+].[monoub_nzf_distal_recall]' />
+          <map key='[monoub_nzf_flanking_contacts]' value='[interactome.tsv+].[monoub_nzf_flanking_contacts]' />
+          <map key='[monoub_nzf_matched_contacts]' value='[interactome.tsv+].[monoub_nzf_matched_contacts]' />
+          <map key='[monoub_nzf_missing_contacts]' value='[interactome.tsv+].[monoub_nzf_missing_contacts]' />
+          <map key='[monoub_nzf_proximal_recall]' value='[interactome.tsv+].[monoub_nzf_proximal_recall]' />
+          <map key='[monoub_nzf_reference]' value='[interactome.tsv+].[monoub_nzf_reference]' />
+          <map key='[monoub_nzf_rule]' value='[interactome.tsv+].[monoub_nzf_rule]' />
+          <map key='[monoub_nzf_secondary]' value='[interactome.tsv+].[monoub_nzf_secondary]' />
+          <map key='[monoub_nzf_span]' value='[interactome.tsv+].[monoub_nzf_span]' />
           <map key='[nearest interchain CA distance max]' value='[interactome.tsv+].[nearest interchain CA distance max]' />
           <map key='[nearest interchain CA distance mean]' value='[interactome.tsv+].[nearest interchain CA distance mean]' />
           <map key='[nearest interchain CA distance median]' value='[interactome.tsv+].[nearest interchain CA distance median]' />
@@ -2035,12 +2155,177 @@
             <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
           </metadata-record>
           <metadata-record class='column'>
+            <remote-name>monoub_nzf_span</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[monoub_nzf_span]</local-name>
+            <parent-name>[interactome.tsv+]</parent-name>
+            <remote-alias>monoub_nzf_span</remote-alias>
+            <ordinal>97</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monoub_nzf_secondary</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[monoub_nzf_secondary]</local-name>
+            <parent-name>[interactome.tsv+]</parent-name>
+            <remote-alias>monoub_nzf_secondary</remote-alias>
+            <ordinal>98</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monoub_nzf_rule</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[monoub_nzf_rule]</local-name>
+            <parent-name>[interactome.tsv+]</parent-name>
+            <remote-alias>monoub_nzf_rule</remote-alias>
+            <ordinal>99</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monoub_nzf_reference</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[monoub_nzf_reference]</local-name>
+            <parent-name>[interactome.tsv+]</parent-name>
+            <remote-alias>monoub_nzf_reference</remote-alias>
+            <ordinal>100</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monoub_nzf_anchor_distances</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[monoub_nzf_anchor_distances]</local-name>
+            <parent-name>[interactome.tsv+]</parent-name>
+            <remote-alias>monoub_nzf_anchor_distances</remote-alias>
+            <ordinal>101</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monoub_nzf_core_contacts</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[monoub_nzf_core_contacts]</local-name>
+            <parent-name>[interactome.tsv+]</parent-name>
+            <remote-alias>monoub_nzf_core_contacts</remote-alias>
+            <ordinal>102</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monoub_nzf_matched_contacts</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[monoub_nzf_matched_contacts]</local-name>
+            <parent-name>[interactome.tsv+]</parent-name>
+            <remote-alias>monoub_nzf_matched_contacts</remote-alias>
+            <ordinal>103</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monoub_nzf_missing_contacts</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[monoub_nzf_missing_contacts]</local-name>
+            <parent-name>[interactome.tsv+]</parent-name>
+            <remote-alias>monoub_nzf_missing_contacts</remote-alias>
+            <ordinal>104</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monoub_nzf_flanking_contacts</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[monoub_nzf_flanking_contacts]</local-name>
+            <parent-name>[interactome.tsv+]</parent-name>
+            <remote-alias>monoub_nzf_flanking_contacts</remote-alias>
+            <ordinal>105</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monoub_nzf_contact_recall</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[monoub_nzf_contact_recall]</local-name>
+            <parent-name>[interactome.tsv+]</parent-name>
+            <remote-alias>monoub_nzf_contact_recall</remote-alias>
+            <ordinal>106</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monoub_nzf_distal_recall</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[monoub_nzf_distal_recall]</local-name>
+            <parent-name>[interactome.tsv+]</parent-name>
+            <remote-alias>monoub_nzf_distal_recall</remote-alias>
+            <ordinal>107</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monoub_nzf_proximal_recall</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[monoub_nzf_proximal_recall]</local-name>
+            <parent-name>[interactome.tsv+]</parent-name>
+            <remote-alias>monoub_nzf_proximal_recall</remote-alias>
+            <ordinal>108</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monoub_nzf_chemistry_ca_min</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[monoub_nzf_chemistry_ca_min]</local-name>
+            <parent-name>[interactome.tsv+]</parent-name>
+            <remote-alias>monoub_nzf_chemistry_ca_min</remote-alias>
+            <ordinal>109</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[interactome.tsv_D009046FA35545C1A2EACF87B5DC5055]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
             <remote-name>Table Name</remote-name>
             <remote-type>129</remote-type>
             <local-name>[Table Name]</local-name>
             <parent-name>[interactome.tsv+]</parent-name>
             <remote-alias>Table Name</remote-alias>
-            <ordinal>97</ordinal>
+            <ordinal>110</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <contains-null>true</contains-null>
@@ -2053,7 +2338,7 @@
             <local-name>[source_path]</local-name>
             <parent-name>[af_manifest.tsv]</parent-name>
             <remote-alias>source_path</remote-alias>
-            <ordinal>98</ordinal>
+            <ordinal>111</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2068,7 +2353,7 @@
             <local-name>[fold_path]</local-name>
             <parent-name>[af_manifest.tsv]</parent-name>
             <remote-alias>fold_path</remote-alias>
-            <ordinal>99</ordinal>
+            <ordinal>112</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2083,7 +2368,7 @@
             <local-name>[fold_locator]</local-name>
             <parent-name>[af_manifest.tsv]</parent-name>
             <remote-alias>fold_locator</remote-alias>
-            <ordinal>100</ordinal>
+            <ordinal>113</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2098,7 +2383,7 @@
             <local-name>[fold_id (af_manifest.tsv)]</local-name>
             <parent-name>[af_manifest.tsv]</parent-name>
             <remote-alias>fold_id</remote-alias>
-            <ordinal>101</ordinal>
+            <ordinal>114</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2113,7 +2398,7 @@
             <local-name>[sequence_id (af_manifest.tsv)]</local-name>
             <parent-name>[af_manifest.tsv]</parent-name>
             <remote-alias>sequence_id</remote-alias>
-            <ordinal>102</ordinal>
+            <ordinal>115</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2128,7 +2413,7 @@
             <local-name>[timestamp]</local-name>
             <parent-name>[af_manifest.tsv]</parent-name>
             <remote-alias>timestamp</remote-alias>
-            <ordinal>103</ordinal>
+            <ordinal>116</ordinal>
             <local-type>datetime</local-type>
             <aggregation>Year</aggregation>
             <contains-null>true</contains-null>
@@ -2140,7 +2425,7 @@
             <local-name>[source_type]</local-name>
             <parent-name>[af_manifest.tsv]</parent-name>
             <remote-alias>source_type</remote-alias>
-            <ordinal>104</ordinal>
+            <ordinal>117</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2155,7 +2440,7 @@
             <local-name>[input description]</local-name>
             <parent-name>[af_manifest.tsv]</parent-name>
             <remote-alias>input description</remote-alias>
-            <ordinal>105</ordinal>
+            <ordinal>118</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2170,7 +2455,7 @@
             <local-name>[input chain]</local-name>
             <parent-name>[af_manifest.tsv]</parent-name>
             <remote-alias>input chain</remote-alias>
-            <ordinal>106</ordinal>
+            <ordinal>119</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2185,7 +2470,7 @@
             <local-name>[seed]</local-name>
             <parent-name>[af_manifest.tsv]</parent-name>
             <remote-alias>seed</remote-alias>
-            <ordinal>107</ordinal>
+            <ordinal>120</ordinal>
             <local-type>integer</local-type>
             <aggregation>Sum</aggregation>
             <contains-null>true</contains-null>
@@ -2197,7 +2482,7 @@
             <local-name>[Sequence Name]</local-name>
             <parent-name>[sequences.tsv+]</parent-name>
             <remote-alias>Sequence Name</remote-alias>
-            <ordinal>108</ordinal>
+            <ordinal>121</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <contains-null>true</contains-null>
@@ -2210,7 +2495,7 @@
             <local-name>[Protein Accession]</local-name>
             <parent-name>[sequences.tsv+]</parent-name>
             <remote-alias>Protein Accession</remote-alias>
-            <ordinal>109</ordinal>
+            <ordinal>122</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <contains-null>true</contains-null>
@@ -2223,7 +2508,7 @@
             <local-name>[Domain Type]</local-name>
             <parent-name>[sequences.tsv+]</parent-name>
             <remote-alias>Domain Type</remote-alias>
-            <ordinal>110</ordinal>
+            <ordinal>123</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <contains-null>true</contains-null>
@@ -2236,7 +2521,7 @@
             <local-name>[Domain Accession]</local-name>
             <parent-name>[sequences.tsv+]</parent-name>
             <remote-alias>Domain Accession</remote-alias>
-            <ordinal>111</ordinal>
+            <ordinal>124</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <contains-null>true</contains-null>
@@ -2249,7 +2534,7 @@
             <local-name>[Feature]</local-name>
             <parent-name>[sequences.tsv+]</parent-name>
             <remote-alias>Feature</remote-alias>
-            <ordinal>112</ordinal>
+            <ordinal>125</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <contains-null>true</contains-null>
@@ -2262,7 +2547,7 @@
             <local-name>[Table Name (sequences.tsv+)]</local-name>
             <parent-name>[sequences.tsv+]</parent-name>
             <remote-alias>Table Name</remote-alias>
-            <ordinal>113</ordinal>
+            <ordinal>126</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <contains-null>true</contains-null>
@@ -2275,7 +2560,7 @@
             <local-name>[Cluster Repr]</local-name>
             <parent-name>[clusters.tsv]</parent-name>
             <remote-alias>Cluster Repr</remote-alias>
-            <ordinal>114</ordinal>
+            <ordinal>127</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2290,7 +2575,7 @@
             <local-name>[Cluster Member]</local-name>
             <parent-name>[clusters.tsv]</parent-name>
             <remote-alias>Cluster Member</remote-alias>
-            <ordinal>115</ordinal>
+            <ordinal>128</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2305,7 +2590,7 @@
             <local-name>[Protein Accession (clusters.tsv)]</local-name>
             <parent-name>[clusters.tsv]</parent-name>
             <remote-alias>Protein Accession</remote-alias>
-            <ordinal>116</ordinal>
+            <ordinal>129</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2320,7 +2605,7 @@
             <local-name>[Same as Cluster Repr]</local-name>
             <parent-name>[clusters.tsv]</parent-name>
             <remote-alias>Same as Cluster Repr</remote-alias>
-            <ordinal>117</ordinal>
+            <ordinal>130</ordinal>
             <local-type>boolean</local-type>
             <aggregation>Count</aggregation>
             <contains-null>true</contains-null>
@@ -2332,7 +2617,7 @@
             <local-name>[Contained]</local-name>
             <parent-name>[clusters.tsv]</parent-name>
             <remote-alias>Contained</remote-alias>
-            <ordinal>118</ordinal>
+            <ordinal>131</ordinal>
             <local-type>boolean</local-type>
             <aggregation>Count</aggregation>
             <contains-null>true</contains-null>
@@ -2344,7 +2629,7 @@
             <local-name>[Cluster Repr (clusters.tsv1)]</local-name>
             <parent-name>[clusters.tsv1]</parent-name>
             <remote-alias>Cluster Repr</remote-alias>
-            <ordinal>119</ordinal>
+            <ordinal>132</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2359,7 +2644,7 @@
             <local-name>[Cluster Member (clusters.tsv1)]</local-name>
             <parent-name>[clusters.tsv1]</parent-name>
             <remote-alias>Cluster Member</remote-alias>
-            <ordinal>120</ordinal>
+            <ordinal>133</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2374,7 +2659,7 @@
             <local-name>[Protein Accession (clusters.tsv1)]</local-name>
             <parent-name>[clusters.tsv1]</parent-name>
             <remote-alias>Protein Accession</remote-alias>
-            <ordinal>121</ordinal>
+            <ordinal>134</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2389,7 +2674,7 @@
             <local-name>[Same as Cluster Repr (clusters.tsv1)]</local-name>
             <parent-name>[clusters.tsv1]</parent-name>
             <remote-alias>Same as Cluster Repr</remote-alias>
-            <ordinal>122</ordinal>
+            <ordinal>135</ordinal>
             <local-type>boolean</local-type>
             <aggregation>Count</aggregation>
             <contains-null>true</contains-null>
@@ -2401,7 +2686,7 @@
             <local-name>[Contained (clusters.tsv1)]</local-name>
             <parent-name>[clusters.tsv1]</parent-name>
             <remote-alias>Contained</remote-alias>
-            <ordinal>123</ordinal>
+            <ordinal>136</ordinal>
             <local-type>boolean</local-type>
             <aggregation>Count</aggregation>
             <contains-null>true</contains-null>
@@ -2413,7 +2698,7 @@
             <local-name>[sequence_accession]</local-name>
             <parent-name>[sequences.tsv1]</parent-name>
             <remote-alias>sequence_accession</remote-alias>
-            <ordinal>124</ordinal>
+            <ordinal>137</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2428,7 +2713,7 @@
             <local-name>[sequence_database]</local-name>
             <parent-name>[sequences.tsv1]</parent-name>
             <remote-alias>sequence_database</remote-alias>
-            <ordinal>125</ordinal>
+            <ordinal>138</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2443,7 +2728,7 @@
             <local-name>[sequence_type]</local-name>
             <parent-name>[sequences.tsv1]</parent-name>
             <remote-alias>sequence_type</remote-alias>
-            <ordinal>126</ordinal>
+            <ordinal>139</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2458,7 +2743,7 @@
             <local-name>[sequence_source]</local-name>
             <parent-name>[sequences.tsv1]</parent-name>
             <remote-alias>sequence_source</remote-alias>
-            <ordinal>127</ordinal>
+            <ordinal>140</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2473,7 +2758,7 @@
             <local-name>[sequence_length]</local-name>
             <parent-name>[sequences.tsv1]</parent-name>
             <remote-alias>sequence_length</remote-alias>
-            <ordinal>128</ordinal>
+            <ordinal>141</ordinal>
             <local-type>integer</local-type>
             <aggregation>Sum</aggregation>
             <contains-null>true</contains-null>
@@ -2485,7 +2770,7 @@
             <local-name>[Genome Accession]</local-name>
             <parent-name>[genomes.tsv]</parent-name>
             <remote-alias>Genome Accession</remote-alias>
-            <ordinal>129</ordinal>
+            <ordinal>142</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2500,7 +2785,7 @@
             <local-name>[Genome Name]</local-name>
             <parent-name>[genomes.tsv]</parent-name>
             <remote-alias>Genome Name</remote-alias>
-            <ordinal>130</ordinal>
+            <ordinal>143</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2515,7 +2800,7 @@
             <local-name>[TaxID]</local-name>
             <parent-name>[genomes.tsv]</parent-name>
             <remote-alias>TaxID</remote-alias>
-            <ordinal>131</ordinal>
+            <ordinal>144</ordinal>
             <local-type>integer</local-type>
             <aggregation>Sum</aggregation>
             <contains-null>true</contains-null>
@@ -2527,7 +2812,7 @@
             <local-name>[Organism]</local-name>
             <parent-name>[genomes.tsv]</parent-name>
             <remote-alias>Organism</remote-alias>
-            <ordinal>132</ordinal>
+            <ordinal>145</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2542,7 +2827,7 @@
             <local-name>[Domain]</local-name>
             <parent-name>[genomes.tsv]</parent-name>
             <remote-alias>Domain</remote-alias>
-            <ordinal>133</ordinal>
+            <ordinal>146</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2557,7 +2842,7 @@
             <local-name>[Kingdom]</local-name>
             <parent-name>[genomes.tsv]</parent-name>
             <remote-alias>Kingdom</remote-alias>
-            <ordinal>134</ordinal>
+            <ordinal>147</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2572,7 +2857,7 @@
             <local-name>[Phylum]</local-name>
             <parent-name>[genomes.tsv]</parent-name>
             <remote-alias>Phylum</remote-alias>
-            <ordinal>135</ordinal>
+            <ordinal>148</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2587,7 +2872,7 @@
             <local-name>[Class]</local-name>
             <parent-name>[genomes.tsv]</parent-name>
             <remote-alias>Class</remote-alias>
-            <ordinal>136</ordinal>
+            <ordinal>149</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2602,7 +2887,7 @@
             <local-name>[Order]</local-name>
             <parent-name>[genomes.tsv]</parent-name>
             <remote-alias>Order</remote-alias>
-            <ordinal>137</ordinal>
+            <ordinal>150</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2617,7 +2902,7 @@
             <local-name>[Family]</local-name>
             <parent-name>[genomes.tsv]</parent-name>
             <remote-alias>Family</remote-alias>
-            <ordinal>138</ordinal>
+            <ordinal>151</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2632,7 +2917,7 @@
             <local-name>[Genus]</local-name>
             <parent-name>[genomes.tsv]</parent-name>
             <remote-alias>Genus</remote-alias>
-            <ordinal>139</ordinal>
+            <ordinal>152</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2647,7 +2932,7 @@
             <local-name>[Species]</local-name>
             <parent-name>[genomes.tsv]</parent-name>
             <remote-alias>Species</remote-alias>
-            <ordinal>140</ordinal>
+            <ordinal>153</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2662,7 +2947,7 @@
             <local-name>[accession_id]</local-name>
             <parent-name>[protein_names.tsv]</parent-name>
             <remote-alias>accession_id</remote-alias>
-            <ordinal>141</ordinal>
+            <ordinal>154</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -2677,7 +2962,7 @@
             <local-name>[protein_name]</local-name>
             <parent-name>[protein_names.tsv]</parent-name>
             <remote-alias>protein_name</remote-alias>
-            <ordinal>142</ordinal>
+            <ordinal>155</ordinal>
             <local-type>string</local-type>
             <aggregation>Count</aggregation>
             <scale>1</scale>
@@ -3102,6 +3387,19 @@
                   <column datatype='string' name='tir_mode' />
                   <column datatype='string' name='ring_ubc_spans' />
                   <column datatype='string' name='ring_ubc_contacts' />
+                  <column datatype='string' name='monoub_nzf_span' />
+                  <column datatype='string' name='monoub_nzf_secondary' />
+                  <column datatype='string' name='monoub_nzf_rule' />
+                  <column datatype='string' name='monoub_nzf_reference' />
+                  <column datatype='string' name='monoub_nzf_anchor_distances' />
+                  <column datatype='string' name='monoub_nzf_core_contacts' />
+                  <column datatype='string' name='monoub_nzf_matched_contacts' />
+                  <column datatype='string' name='monoub_nzf_missing_contacts' />
+                  <column datatype='string' name='monoub_nzf_flanking_contacts' />
+                  <column datatype='real' name='monoub_nzf_contact_recall' />
+                  <column datatype='real' name='monoub_nzf_distal_recall' />
+                  <column datatype='real' name='monoub_nzf_proximal_recall' />
+                  <column datatype='real' name='monoub_nzf_chemistry_ca_min' />
                   <column datatype='string' name='Table Name' />
                 </columns>
                 <relation connection='textscan.080u2n80x7dow116qajcl0eo3fqn' name='interactome_death.tsv' table='[interactome_death#tsv]' type='table'>
@@ -3420,6 +3718,91 @@
                     <column datatype='string' name='ring_ubc_contacts' ordinal='69' />
                   </columns>
                 </relation>
+                <relation connection='textscan.080u2n80x7dow116qajcl0eo3fqn' name='interactome_tab2_ub.tsv' table='[interactome_tab2_ub#tsv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+                    <column datatype='string' name='fold_id' ordinal='0' />
+                    <column datatype='string' name='sequence_id' ordinal='1' />
+                    <column datatype='string' name='source' ordinal='2' />
+                    <column datatype='integer' name='model' ordinal='3' />
+                    <column datatype='string' name='patch_id' ordinal='4' />
+                    <column datatype='string' name='patch label' ordinal='5' />
+                    <column datatype='integer' name='sequence_index' ordinal='6' />
+                    <column datatype='string' name='chain' ordinal='7' />
+                    <column datatype='string' name='region' ordinal='8' />
+                    <column datatype='integer' name='patch residues' ordinal='9' />
+                    <column datatype='real' name='interface pLDDT' ordinal='10' />
+                    <column datatype='real' name='normalized PAE to partner' ordinal='11' />
+                    <column datatype='real' name='pDockQ2 to partner' ordinal='12' />
+                    <column datatype='real' name='nearest interchain CA distance min' ordinal='13' />
+                    <column datatype='real' name='nearest interchain CA distance max' ordinal='14' />
+                    <column datatype='real' name='nearest interchain CA distance median' ordinal='15' />
+                    <column datatype='real' name='nearest interchain CA distance mean' ordinal='16' />
+                    <column datatype='string' name='interface structure' ordinal='17' />
+                    <column datatype='real' name='patch hydropathy mean' ordinal='18' />
+                    <column datatype='string' name='scope' ordinal='19' />
+                    <column datatype='string' name='status' ordinal='20' />
+                    <column datatype='integer' name='rank' ordinal='21' />
+                    <column datatype='integer' name='contact count' ordinal='22' />
+                    <column datatype='real' name='pDockQ2 max' ordinal='23' />
+                    <column datatype='real' name='distance cutoff' ordinal='24' />
+                    <column datatype='integer' name='max bridge residues' ordinal='25' />
+                    <column datatype='integer' name='min residues per chain' ordinal='26' />
+                    <column datatype='integer' name='min contacts' ordinal='27' />
+                    <column datatype='integer' name='max separator checks' ordinal='28' />
+                    <column datatype='real' name='interchain CA distance min' ordinal='29' />
+                    <column datatype='real' name='interchain CA distance max' ordinal='30' />
+                    <column datatype='real' name='interchain CA distance median' ordinal='31' />
+                    <column datatype='real' name='interchain CA distance mean' ordinal='32' />
+                    <column datatype='real' name='total buried surface area' ordinal='33' />
+                    <column datatype='real' name='total C/S contribution percent' ordinal='34' />
+                    <column datatype='integer' name='nonpolar contacts' ordinal='35' />
+                    <column datatype='integer' name='salt bridge candidates' ordinal='36' />
+                    <column datatype='integer' name='steric overlap candidates' ordinal='37' />
+                    <column datatype='integer' name='phosphate/basic contacts' ordinal='38' />
+                    <column datatype='string' name='salt bridge candidate heavy-atom distance min' ordinal='39' />
+                    <column datatype='string' name='salt bridge residues' ordinal='40' />
+                    <column datatype='real' name='nominal patch charge difference' ordinal='41' />
+                    <column datatype='integer' name='hydrogen-bond candidates' ordinal='42' />
+                    <column datatype='string' name='confidence origin' ordinal='43' />
+                    <column datatype='string' name='sequence name' ordinal='44' />
+                    <column datatype='string' name='domain' ordinal='45' />
+                    <column datatype='string' name='candidate face' ordinal='46' />
+                    <column datatype='real' name='buried surface area' ordinal='47' />
+                    <column datatype='integer' name='tight-contact residues' ordinal='48' />
+                    <column datatype='real' name='region mean pLDDT' ordinal='49' />
+                    <column datatype='string' name='contact basis' ordinal='50' />
+                    <column datatype='real' name='tight-contact cutoff' ordinal='51' />
+                    <column datatype='integer' name='pDockQ2 contact count' ordinal='52' />
+                    <column datatype='real' name='pDockQ2 distance cutoff' ordinal='53' />
+                    <column datatype='integer' name='nonpolar residue pairs' ordinal='54' />
+                    <column datatype='integer' name='salt bridge residue pairs' ordinal='55' />
+                    <column datatype='integer' name='steric clash residue pairs' ordinal='56' />
+                    <column datatype='integer' name='backbone hydrogen bonds' ordinal='57' />
+                    <column datatype='integer' name='side-chain hydrogen bonds' ordinal='58' />
+                    <column datatype='integer' name='unresolved hydrogen-bond candidates' ordinal='59' />
+                    <column datatype='string' name='hydrogen-bond atom pairs' ordinal='60' />
+                    <column datatype='real' name='iptm' ordinal='61' />
+                    <column datatype='real' name='ptm' ordinal='62' />
+                    <column datatype='string' name='interface_family' ordinal='63' />
+                    <column datatype='string' name='confidence' ordinal='64' />
+                    <column datatype='boolean' name='chemical feasibility' ordinal='65' />
+                    <column datatype='string' name='interface' ordinal='66' />
+                    <column datatype='string' name='face status' ordinal='67' />
+                    <column datatype='string' name='monoub_nzf_span' ordinal='68' />
+                    <column datatype='string' name='monoub_nzf_secondary' ordinal='69' />
+                    <column datatype='string' name='monoub_nzf_rule' ordinal='70' />
+                    <column datatype='string' name='monoub_nzf_reference' ordinal='71' />
+                    <column datatype='string' name='monoub_nzf_anchor_distances' ordinal='72' />
+                    <column datatype='string' name='monoub_nzf_core_contacts' ordinal='73' />
+                    <column datatype='string' name='monoub_nzf_matched_contacts' ordinal='74' />
+                    <column datatype='string' name='monoub_nzf_missing_contacts' ordinal='75' />
+                    <column datatype='string' name='monoub_nzf_flanking_contacts' ordinal='76' />
+                    <column datatype='real' name='monoub_nzf_contact_recall' ordinal='77' />
+                    <column datatype='real' name='monoub_nzf_distal_recall' ordinal='78' />
+                    <column datatype='real' name='monoub_nzf_proximal_recall' ordinal='79' />
+                    <column datatype='real' name='monoub_nzf_chemistry_ca_min' ordinal='80' />
+                  </columns>
+                </relation>
               </relation>
             </properties>
           </object>
@@ -3485,6 +3868,15 @@
                   </columns>
                 </relation>
                 <relation connection='textscan.080u2n80x7dow116qajcl0eo3fqn' name='sequence_ring_ubc.tsv' table='[sequence_ring_ubc#tsv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+                    <column datatype='string' name='Sequence Name' ordinal='0' />
+                    <column datatype='string' name='Protein Accession' ordinal='1' />
+                    <column datatype='string' name='Domain Type' ordinal='2' />
+                    <column datatype='string' name='Domain Accession' ordinal='3' />
+                    <column datatype='string' name='Feature' ordinal='4' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.080u2n80x7dow116qajcl0eo3fqn' name='sequence_tab2_ub.tsv' table='[sequence_tab2_ub#tsv]' type='table'>
                   <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
                     <column datatype='string' name='Sequence Name' ordinal='0' />
                     <column datatype='string' name='Protein Accession' ordinal='1' />
@@ -5144,6 +5536,201 @@
       </table>
       <simple-id uuid='{A47F4DFA-D608-428A-A6F0-DE1732971EE0}' />
     </worksheet>
+    <worksheet name='Ub TAB2'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='interactome.tsv+ (Multiple Connections)' name='federated.12p5ut1091majs191isgv0yco15l' />
+          </datasources>
+          <datasource-dependencies datasource='federated.12p5ut1091majs191isgv0yco15l'>
+            <column caption='Chain 1 Protein Accession' datatype='string' name='[Calculation_3975215988830208]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [patch_id]: MAX(&#10;  IF [sequence_index] == 1 THEN [Protein Accession] ELSE NULL END&#10;)}' />
+            </column>
+            <column caption='Interface Type' datatype='string' name='[Calculation_3975215989600260]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[Chain A Protein Accession (copy)_3975215989440514]+&quot;-&quot;+[Chain A Domain (copy)_3975215989526531]' />
+            </column>
+            <column caption='Is Reference' datatype='boolean' name='[Calculation_3975215989977093]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [patch_id]: MAX(&#10;  IF STARTSWITH([Calculation_3975215988830208], &quot;NP_&quot;) OR &#10;     STARTSWITH([Chain A Protein Accession (copy)_3975215988932609], &quot;NP_&quot;)&#10;  THEN TRUE ELSE FALSE END&#10;)}' />
+            </column>
+            <column caption='Chain 2 Protein Acc' datatype='string' name='[Calculation_3975215999807497]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='&quot;..&quot;+RIGHT([Chain A Protein Accession (copy)_3975215988932609],9)' />
+            </column>
+            <column caption='Chain 2 Face' datatype='string' name='[Chain 1 Candidate Face (copy)_4155811870638081]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [patch_id]: MAX(&#10;  IF [sequence_index] == 2 THEN [candidate face] ELSE NULL END&#10;)}' />
+            </column>
+            <column caption='Chain 2 Chain' datatype='string' name='[Chain 1 Chain (copy)_4155811907424262]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [patch_id]: MAX(&#10;  IF [sequence_index] == 2 THEN [chain] ELSE NULL END&#10;)}' />
+            </column>
+            <column caption='Chain 1 Protein Name' datatype='string' name='[Chain 1 Face (copy)_4155811906863106]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [patch_id]: MAX(&#10;  IF [sequence_index] == 1 THEN [protein_name] ELSE NULL END&#10;)}' />
+            </column>
+            <column caption='Chain 1 Chain' datatype='string' name='[Chain 1 Face (copy)_4155811907297285]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [patch_id]: MAX(&#10;  IF [sequence_index] == 1 THEN [chain] ELSE NULL END&#10;)}' />
+            </column>
+            <column caption='Chain 1 Face' datatype='string' name='[Chain 1 Feature (copy)_4155811870539776]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [patch_id]: MAX(&#10;  IF [sequence_index] == 1 THEN [candidate face] ELSE NULL END&#10;)}' />
+            </column>
+            <column caption='Chain 2 Protein Name' datatype='string' name='[Chain 1 Protein Name (copy)_4155811906949123]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [patch_id]: MAX(&#10;  IF [sequence_index] == 2 THEN [protein_name] ELSE NULL END&#10;)}' />
+            </column>
+            <column caption='Chain 2 Domain' datatype='string' name='[Chain A Domain (copy)_3975215989526531]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [patch_id]: MAX(&#10;  IF [sequence_index] == 2 THEN [domain] ELSE NULL END&#10;)}' />
+            </column>
+            <column caption='Chain 1 Feature' datatype='string' name='[Chain A Domain (copy)_3975216000770060]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [patch_id]: MAX(&#10;  IF [sequence_index] == 1 THEN [Feature] ELSE NULL END&#10;)}' />
+            </column>
+            <column caption='Chain 2 Feature' datatype='string' name='[Chain A Feature (copy)_3975216000847885]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [patch_id]: MAX(&#10;  IF [sequence_index] == 2 THEN [Feature] ELSE NULL END&#10;)}' />
+            </column>
+            <column caption='Chain 2 Protein Accession' datatype='string' name='[Chain A Protein Accession (copy)_3975215988932609]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [patch_id]: MAX(&#10;  IF [sequence_index] == 2 THEN [Protein Accession] ELSE NULL END&#10;)}' />
+            </column>
+            <column caption='Chain 1 Domain' datatype='string' name='[Chain A Protein Accession (copy)_3975215989440514]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [patch_id]: MAX(&#10;  IF [sequence_index] == 1 THEN [domain] ELSE NULL END&#10;)}' />
+            </column>
+            <column caption='Chain 1 Protein Acc' datatype='string' name='[Chain B Protein Acc (copy)_3975215999864842]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='&quot;..&quot;+RIGHT([Calculation_3975215988830208],9)' />
+            </column>
+            <column caption='Composite Rank' datatype='string' name='[Confidence, Feasibility, Interface (group)]' role='dimension' type='nominal'>
+              <calculation class='categorical-bin' column='[Chemical Feasibility, Confidence, Interface (Combined)]' default='&quot;Other&quot;' new-bin='true'>
+                <bin default-name='false' value='&quot;Likely&quot;'>
+                  <value>(&quot;High&quot;,true,&quot;Canonical&quot;)</value>
+                  <value>(&quot;High&quot;,true,&quot;Variant&quot;)</value>
+                </bin>
+                <bin default-name='false' value='&quot;Maybe&quot;'>
+                  <value>(&quot;High&quot;,false,&quot;Canonical&quot;)</value>
+                  <value>(&quot;High&quot;,false,&quot;Variant&quot;)</value>
+                  <value>(&quot;Medium&quot;,true,&quot;Canonical&quot;)</value>
+                </bin>
+                <bin default-name='false' value='&quot;Stretch&quot;'>
+                  <value>(&quot;High&quot;,false,%null%)</value>
+                  <value>(&quot;High&quot;,false,&quot;Atypical&quot;)</value>
+                  <value>(&quot;High&quot;,true,%null%)</value>
+                  <value>(&quot;High&quot;,true,&quot;Atypical&quot;)</value>
+                  <value>(&quot;Low&quot;,true,%null%)</value>
+                  <value>(&quot;Low&quot;,true,&quot;Atypical&quot;)</value>
+                  <value>(&quot;Low&quot;,true,&quot;Canonical&quot;)</value>
+                  <value>(&quot;Low&quot;,true,&quot;Variant&quot;)</value>
+                  <value>(&quot;Medium&quot;,false,&quot;Canonical&quot;)</value>
+                  <value>(&quot;Medium&quot;,false,&quot;Variant&quot;)</value>
+                  <value>(&quot;Medium&quot;,true,%null%)</value>
+                  <value>(&quot;Medium&quot;,true,&quot;Atypical&quot;)</value>
+                  <value>(&quot;Medium&quot;,true,&quot;Variant&quot;)</value>
+                </bin>
+              </calculation>
+            </column>
+            <column datatype='string' name='[Feature]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Protein Accession]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[backbone hydrogen bonds]' role='measure' type='quantitative' />
+            <column caption='Candidate Face' datatype='string' name='[candidate face]' role='dimension' type='nominal' />
+            <column caption='Chain' datatype='string' name='[chain]' role='dimension' type='nominal' />
+            <column caption='Chemical Feasibility' datatype='boolean' name='[chemical feasibility]' role='dimension' type='nominal' />
+            <column caption='Confidence' datatype='string' name='[confidence]' role='dimension' type='nominal' />
+            <column caption='Domain' datatype='string' name='[domain]' role='dimension' type='nominal' />
+            <column caption='Fold Id' datatype='string' name='[fold_id]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[hydrogen-bond candidates]' role='measure' type='quantitative' />
+            <column caption='Interface' datatype='string' name='[interface]' role='dimension' type='nominal' />
+            <column caption='Interface Family' datatype='string' name='[interface_family]' role='dimension' type='nominal' />
+            <column aggregation='Sum' caption='Model' datatype='integer' name='[model]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_3975215988830208]' derivation='None' name='[none:Calculation_3975215988830208:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_3975215989600260]' derivation='None' name='[none:Calculation_3975215989600260:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_3975215989977093]' derivation='None' name='[none:Calculation_3975215989977093:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_3975215999807497]' derivation='None' name='[none:Calculation_3975215999807497:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Chain 1 Candidate Face (copy)_4155811870638081]' derivation='None' name='[none:Chain 1 Candidate Face (copy)_4155811870638081:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Chain 1 Chain (copy)_4155811907424262]' derivation='None' name='[none:Chain 1 Chain (copy)_4155811907424262:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Chain 1 Face (copy)_4155811906863106]' derivation='None' name='[none:Chain 1 Face (copy)_4155811906863106:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Chain 1 Face (copy)_4155811907297285]' derivation='None' name='[none:Chain 1 Face (copy)_4155811907297285:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Chain 1 Feature (copy)_4155811870539776]' derivation='None' name='[none:Chain 1 Feature (copy)_4155811870539776:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Chain 1 Protein Name (copy)_4155811906949123]' derivation='None' name='[none:Chain 1 Protein Name (copy)_4155811906949123:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Chain A Domain (copy)_3975216000770060]' derivation='None' name='[none:Chain A Domain (copy)_3975216000770060:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Chain A Feature (copy)_3975216000847885]' derivation='None' name='[none:Chain A Feature (copy)_3975216000847885:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Chain A Protein Accession (copy)_3975215988932609]' derivation='None' name='[none:Chain A Protein Accession (copy)_3975215988932609:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Chain B Protein Acc (copy)_3975215999864842]' derivation='None' name='[none:Chain B Protein Acc (copy)_3975215999864842:nk]' pivot='key' type='nominal' />
+            <column-instance column='[backbone hydrogen bonds]' derivation='None' name='[none:backbone hydrogen bonds:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[fold_id]' derivation='None' name='[none:fold_id:nk]' pivot='key' type='nominal' />
+            <column-instance column='[hydrogen-bond candidates]' derivation='None' name='[none:hydrogen-bond candidates:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[interface_family]' derivation='None' name='[none:interface_family:nk]' pivot='key' type='nominal' />
+            <column-instance column='[model]' derivation='None' name='[none:model:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[nonpolar residue pairs]' derivation='None' name='[none:nonpolar residue pairs:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[pDockQ2 max]' derivation='None' name='[none:pDockQ2 max:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[patch_id]' derivation='None' name='[none:patch_id:nk]' pivot='key' type='nominal' />
+            <column-instance column='[salt bridge residue pairs]' derivation='None' name='[none:salt bridge residue pairs:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[sequence_id]' derivation='None' name='[none:sequence_id:nk]' pivot='key' type='nominal' />
+            <column-instance column='[side-chain hydrogen bonds]' derivation='None' name='[none:side-chain hydrogen bonds:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[steric clash residue pairs]' derivation='None' name='[none:steric clash residue pairs:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total buried surface area]' derivation='None' name='[none:total buried surface area:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[unresolved hydrogen-bond candidates]' derivation='None' name='[none:unresolved hydrogen-bond candidates:qk]' pivot='key' type='quantitative' />
+            <column datatype='integer' name='[nonpolar residue pairs]' role='measure' type='quantitative' />
+            <column datatype='real' name='[pDockQ2 max]' role='measure' type='quantitative' />
+            <column caption='Patch Id' datatype='string' name='[patch_id]' role='dimension' type='nominal' />
+            <column caption='Protein Name' datatype='string' name='[protein_name]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[salt bridge residue pairs]' role='measure' type='quantitative' />
+            <column caption='Sequence Id' datatype='string' name='[sequence_id]' role='dimension' type='nominal' />
+            <column aggregation='Sum' caption='Sequence Index' datatype='integer' name='[sequence_index]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[side-chain hydrogen bonds]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[steric clash residue pairs]' role='measure' type='quantitative' />
+            <column caption='Total Buried Surface Area' datatype='real' name='[total buried surface area]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[unresolved hydrogen-bond candidates]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <natural-sort column='[federated.12p5ut1091majs191isgv0yco15l].[none:fold_id:nk]' direction='ASC' />
+          <filter class='categorical' column='[federated.12p5ut1091majs191isgv0yco15l].[none:interface_family:nk]'>
+            <groupfilter function='member' level='[none:interface_family:nk]' member='&quot;monoub_nzf&quot;' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.12p5ut1091majs191isgv0yco15l].[none:interface_family:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.12p5ut1091majs191isgv0yco15l].[none:Chain A Feature (copy)_3975216000847885:nk]' value='52' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Shape' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.12p5ut1091majs191isgv0yco15l].[Confidence, Feasibility, Interface (group)]' />
+              <shape column='[federated.12p5ut1091majs191isgv0yco15l].[Chemical Feasibility &amp; Interface (Combined)]' />
+              <size column='[federated.12p5ut1091majs191isgv0yco15l].[none:pDockQ2 max:qk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:fold_id:nk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:sequence_id:nk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:model:ok]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:patch_id:nk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[Chemical Feasibility, Confidence, Interface (Combined)]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:Calculation_3975215988830208:nk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:Chain 1 Face (copy)_4155811906863106:nk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:Chain 1 Feature (copy)_4155811870539776:nk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:Chain 1 Face (copy)_4155811907297285:nk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:Chain A Protein Accession (copy)_3975215988932609:nk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:Chain 1 Protein Name (copy)_4155811906949123:nk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:Chain 1 Candidate Face (copy)_4155811870638081:nk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:Chain 1 Chain (copy)_4155811907424262:nk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:total buried surface area:qk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:steric clash residue pairs:qk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:nonpolar residue pairs:qk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:backbone hydrogen bonds:qk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:hydrogen-bond candidates:qk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:side-chain hydrogen bonds:qk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:unresolved hydrogen-bond candidates:qk]' />
+              <lod column='[federated.12p5ut1091majs191isgv0yco15l].[none:salt bridge residue pairs:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.12p5ut1091majs191isgv0yco15l].[none:Calculation_3975215999807497:nk] / [federated.12p5ut1091majs191isgv0yco15l].[none:Chain A Feature (copy)_3975216000847885:nk])</rows>
+        <cols>([federated.12p5ut1091majs191isgv0yco15l].[none:Calculation_3975215989977093:nk] / ([federated.12p5ut1091majs191isgv0yco15l].[none:interface_family:nk] / ([federated.12p5ut1091majs191isgv0yco15l].[none:Calculation_3975215989600260:nk] / ([federated.12p5ut1091majs191isgv0yco15l].[none:Chain B Protein Acc (copy)_3975215999864842:nk] / [federated.12p5ut1091majs191isgv0yco15l].[none:Chain A Domain (copy)_3975216000770060:nk]))))</cols>
+      </table>
+      <simple-id uuid='{87D44206-8145-4AAC-9A8B-C88F6082A103}' />
+    </worksheet>
     <worksheet name='pDockQ2 vs BSA'>
       <table>
         <view>
@@ -5692,6 +6279,81 @@
       </viewpoint>
       <simple-id uuid='{6D738BA0-4140-4062-A2BC-67E6F09FD7DB}' />
     </window>
+    <window class='worksheet' maximized='true' name='Ub TAB2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.12p5ut1091majs191isgv0yco15l].[Confidence, Feasibility, Interface (group)]' type='color' />
+            <card pane-specification-id='0' param='[federated.12p5ut1091majs191isgv0yco15l].[Chemical Feasibility &amp; Interface (Combined)]' type='shape' />
+            <card pane-specification-id='0' param='[federated.12p5ut1091majs191isgv0yco15l].[none:pDockQ2 max:qk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[Chemical Feasibility &amp; Interface (Combined)]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[Chemical Feasibility, Confidence, Interface (Combined)]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[Confidence, Feasibility, Interface (group)]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Calculation_3975215988830208:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Calculation_3975215989600260:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Calculation_3975215989977093:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Calculation_3975215999807497:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Chain 1 Candidate Face (copy)_4155811870638081:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Chain 1 Chain (copy)_4155811907424262:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Chain 1 Face (copy)_4155811906863106:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Chain 1 Face (copy)_4155811907297285:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Chain 1 Feature (copy)_4155811870539776:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Chain 1 Protein Name (copy)_4155811906949123:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Chain A Domain (copy)_3975215989526531:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Chain A Domain (copy)_3975216000770060:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Chain A Feature (copy)_3975216000847885:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Chain A Protein Accession (copy)_3975215988932609:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Chain A Protein Accession (copy)_3975215989440514:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Chain B Protein Acc (copy)_3975215999864842:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:Protein Accession:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:candidate face:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:chain:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:chemical feasibility:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:confidence:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:fold_id:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:interface:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:interface_family:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:model:ok]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:pDockQ2 max:qk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:patch_id:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:sequence_id:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:sequence_index:ok]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:status:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:traf_motif_candidates:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:traf_motif_matches:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:traf_motif_register:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:traf_motif_source:nk]</field>
+            <field>[federated.12p5ut1091majs191isgv0yco15l].[none:traf_scoring_sequence:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{30E33B29-507A-46AA-9F32-5D93A5FA55A8}' />
+    </window>
     <window class='worksheet' name='Reference'>
       <cards>
         <edge name='left'>
@@ -5741,7 +6403,7 @@
       </viewpoint>
       <simple-id uuid='{DD24343F-CEAE-4008-99ED-CE198F99EBB1}' />
     </window>
-    <window class='worksheet' maximized='true' name='Categories'>
+    <window class='worksheet' name='Categories'>
       <cards>
         <edge name='left'>
           <strip size='160'>
@@ -10800,6 +11462,140 @@
       aWfMzs7S09ODz+cjGAzS0dGB2+1WZzwfOXKExsZGZmdn1+9EjQaHw4HD4UCn0+H3+/n222/V
       mOqFhQXm5ubUTywOh4OmpiZ12ydPnjAzM4PT6cTr9fLo0SOCwaB6xiTEXmSxWDaETu4Wb0bU
       vHmw34qDP8D/D6ffxVXLbcLBAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='384' name='Ub TAB2' width='384'>
+      iVBORw0KGgoAAAANSUhEUgAAAYAAAAGACAYAAACkx7W/AAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAbiklEQVR4nO3de3CV5aHv8d+7LrkHAxggAQkpjRigCEpBqYA3FB1FnaJ79tjRaj29zmnP
+      OPVYq2Np9fRY99521304Wmvdh+Psrd1QNiq2lYKgVAoCBsItSIAAhiQQSLgkWbf3fc4f1hyQ
+      oFzzrLWe72fG0SQryS8ZZ32z3vWutTxjjBEAwDkh2wMAAHYQAABwFAHogTFGHBkDkO0IQA+S
+      yaRaW1ttzwCA84oAAICjCACAs3KyQ6afvP9kh1N939ehQ4fO264gCPTBBx987s5TEYvF1NnZ
+      ecqXP/ZnP5Xv+cnlUqmUksnkZ152/fr13Zc5m5/J930CAODszJ8/Xzt37pSk466M6uvr9YMf
+      /EAPP/yw/vKXv3R//JPLPPnkk3rrrbdOeP8nPv2+nt4+2edKUl1dnZqbm7vfrqmp0dKlS0/4
+      nAULFnzm1zp8+LAefPBB1dXVfeamY/+7o6ND3/ve9/Tkk09qzZo1J/xuPh2Iw4cPa+7cuXrv
+      vfe0bNmyE36WYz9v8eLFikaj3e975plnTvj+69ev144dO076Mxlj9NOf/lSRk34nADgF7e3t
+      isfjmjt3rurr6zV58mRdddVVisfj+vKXv6zbb79dv/jFL1ReXq5XXnlF/fv315VXXqna2lpV
+      VlZqyZIlWrVqlcaNG6f8/Hw1NjYqLy9PQRDoww8/1PXXX6+Ojg6tWrVKbW1tevTRR7VgwQLt
+      3r1bd999t15//XV1dHTogQce0MCBA7t3rVixQnfeeWf3252dnTp8+LAWLVqktWvXqq2tTXfd
+      dZdefvllNTY26tZbb9XLL7+soqIiffvb39acOXPU1NSkIUOGqLOzUwcPHtTTTz+tzs5OffOb
+      31Rzc7MWLlyoK664QolEQhs2bNCkSZN09dVXy/d9DR48WD/+8Y8lSb/5zW+0d+9e3XjjjWpt
+      bVVtba2OHj2q4uJiFRYW6oEHHjjudzp79mx997vf1UsvvaT77rtPodDHf6s3NzerrKzsuMu2
+      tLSoqalJv/71r9XV1aW77rpLr776qowx+vrXv65Vq1apqalJM2fO1KpVq2SMUTgc1ubNm7kF
+      AODc2LRpkyorKzVy5Mju9y1atEgPP/ywrr/+es2bN08jRozQ1q1bNWDAAFVXV+uee+7R3Llz
+      NXHiRC1cuFCNjY06fPiwpk+frsWLF2v8+PGaP3++mpqaNGPGDI0aNUo1NTVqbW3VY489pkOH
+      DungwYMqLy/XokWLur9vKpVSR0eH+vTpc8LOvXv36qtf/aqqqqrUr18/jR49Wt/5znf05ptv
+      qqKiQk1NTdq+fbuWLl2qb33rW5o2bZomTZqka665RqNHj5YxRmvWrNHvf/97PfLII7rhhhu0
+      YMECXXHFFZo/f373X9vr1q3TE088oY0bN2r06NEqLS3Vn//8Z+3Zs0f33nuvwuGwHnroIbW0
+      tCiVSnXfivpkf21trVpaWuR5Xvf7Fy9erOuuu+6En6mzs1MXXXSR7r//fm3YsEFTp07VzJkz
+      VVZWpjVr1ujSSy/VvHnztHnzZlVVVenuu+9WdXU1AQBwbtx9990qLy/Xb3/72+73XX/99Rox
+      YoQ6OztVWFioUCikO+64Q4WFhd2Xyc3NVVFRke666y55nqepU6d2H+IYOHCgbrvtNklSOBxW
+      KBRSXl6e2tvb1dbWJmOMksmkxo0bp8suu6z7a9bW1mrMmDHHXXkeKxwOKxwOS/r4+H5bW1v3
+      phkzZqikpETV1dUaNGhQ9+esW7dOjY2NmjhxooIgUDQa1b59+3Tw4EFFIhGVlJQcd4tj7Nix
+      evzxx/XFL35R8+fP1/Tp07s/5nmewuGwPM/r/uv+WHfccYd+8pOfaNq0ad0/gzFG+/btO+5W
+      zrFCoVD314pGo2pubpbnefJ9XxUVFZo+fbpycnL0la985f//HmbNmjWrx6/mMN/3FY/Hj/uf
+      FEDPPM9TWVmZNm/erI0bN2rGjBnq16+fJKm4uFi33HKL6urqNG3aNG3YsEFHjhzRmDFjFI1G
+      VVlZqYsvvljLly9XcXGxqqqqNGDAAPXp00dDhw7Ve++9p7KyMlVUVGjAgAEqLCzUsGHDVFpa
+      qkWLFunKK69UJBLRhg0bNHLkSPXt21fSx8f1b775ZuXk5By3taSkRKWlpRo0aJAKCgo0aNAg
+      DRo0SMuWLdPMmTO1efNmtba2auzYscrPz1dFRYUkKT8/X5dccolqamqUl5enUaNGafLkyXr9
+      9deVn5+vKVOmaPny5erfv7+GDRsmz/MUjUY1dOhQRSIR7d+/Xy0tLRo9erQqKytVXl6uvLw8
+      VVRUKBwOa9iwYd2XLykpUUVFhZYvX64HHnigOwANDQ2KxWKqrq4+7mcKhUIaPnx4989TUFCg
+      MWPGaMWKFRo4cKBGjBihlStXqrKyUmVlZRo2bFj353k8F9CJEomEDh06pNLSUttTAJymVCql
+      l19+Wffdd5/tKWds3rx5GjRokK666qru982dO1fTpk1TSUnJOfs+BKAHBACAC7gPAAAcRQAA
+      wFEEAAAcRQAAwFEEAAAcRQAAwFEEAAAcRQAAwFEEAAAcRQAAwFEEAAAcRQAAwFEEAAAcRQAA
+      wFG8JjAAOMD3fS1cuFCRSETRaFTxeJwAAIALjDHq27evxo4dq61bt6qsrIxDQADgkk9eYtLz
+      PG4BAIALQqGQKisrlZubqyFDhqioqIiXhOwJLwkJwAUcAgIARxEAAHAUAQAAR3EnMABkIGOM
+      jr0L95Oze4wxCoVCx308FPr4b/0gCGSMUTgclkQAACBjLV++XLt27VJFRYUuv/xyNTU1af36
+      9Zo5c6ZaW1u1fPlylZSU6IILLtBFF12ktWvXKggCjRw5UpWVlRwCAoBM5Hmepk6dqvLyck2d
+      OlWFhYVqaGjQgAED1NHRId/3NXz4cE2YMEEHDhxQv379NH36dF166aXav3+/JO4DAICsEASB
+      2traVFJSotraWknSli1btHjxYvXv31/hcFg1NTXatm2bxo8fL4kAAEBWqK+v19ChQ1VYWKjW
+      1lZJUnV1tW666SY1NjZqz549OnLkiK666qruz+E+AADIYFVVVZKk3NxcTZw4UZ7nyfM8FRcX
+      a+vWrVq9erWuvPJKJRIJSdLKlSs1YMAAxWIxHgncEx4JDCCbBUGgVCrFISAAcE0oFFJOTg4B
+      AABXEQAAcBQBAABHEQAAcBQBAABHEQAAcBQPBAMAR8RiMUkfP9apqKiIAACAK44ePSpJam9v
+      V35+PgEAAFdceOGFx/2b+wAAwFEEAAAcRQAAwFEEAAAcRQAAwFEEAAAcRQAAwFEEAAAcRQAA
+      wFEEAAAcddxTQRhj5Pu+rS1pIwiC7hdNBoBsdcJzAR04cMDGjrTi+77y8/OVSCRsTwGA88Yz
+      xhjbI9JNIpFQEATKy8uzPQUAzhvuAwAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEA
+      AHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEA
+      AHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEA
+      AHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEA
+      AHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEA
+      AHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEA
+      AHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEA
+      AHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEA
+      AHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEA
+      AHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAARxEAAHAUAQAAFxmjiO0NAIDzx/gJ
+      mSMtCtoaFBzcoaB998f/HPqIAABAtjBBSqZ9j/yWTfJbNirYV6fgQL1M/Ihk/BMuTwAAIEMZ
+      P6XgwDb5jWvlf7RGftN6mc6DPV7Z94QAAECGMMbIdB6Uv2elUjuXy//ofZmO/ZIxZ/T1CAAA
+      pDWj4NBepXYsU6p+sfzmWikVPydfmQAAQBoKOvYrVb9Eqbo/yG/eIAXJc/49CAAApAmTSsjf
+      vULJTQuUaviLlIqd1+9HAADAsuBwk5KbFyi56T9lDu/tte9LAADAAmOMguZaJdb9u1L1i8/Z
+      cf3TQQAAoBeZwJff8J4Sa1+S3/iBZAJrWwgAAPQCE/hKbV+qxPsvKNi3RdKZnbp5LhEAADiP
+      jAnk73hH8ZX/+29X/OmDAADA+WCMUo1rlXjvV/L3rlM6/MX/aQQAAM6xoK1B8fd+pVT9EqvH
+      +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
     </thumbnail>
     <thumbnail height='384' name='pDockQ2 vs BSA' width='384'>
       iVBORw0KGgoAAAANSUhEUgAAAYAAAAGACAYAAACkx7W/AAAACXBIWXMAAA7DAAAOwwHHb6hk
