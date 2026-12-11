@@ -2,6 +2,7 @@ import re
 import sys
 import json
 import argparse
+from pathlib import Path
 from tangle.sequence import read_fasta_as_dict
 from tangle import open_file_to_write, open_file_to_read
 
@@ -14,7 +15,11 @@ def main(argv=None):
     parser.add_argument("candidate_faa")
     parser.add_argument("selection_fn")
     parser.add_argument("json_output")
+    parser.add_argument("--n", type=int, default=0,
+                        help="jobs per numbered JSON file (0 writes one file)")
     args = parser.parse_args(argv)
+    if args.n < 0:
+        parser.error("--n must be nonnegative")
 
     candidates = read_fasta_as_dict(args.candidate_faa, preserve_full_accession=True)
     selections = []
@@ -41,8 +46,17 @@ def main(argv=None):
                        version=1)
             jobs.append(job)
 
-        with open_file_to_write(args.json_output, "wt") as f:
-            f.write(json.dumps(jobs))
+        if args.n == 0:
+            with open_file_to_write(args.json_output, "wt") as f:
+                json.dump(jobs, f)
+            return
+
+        output_path = Path(args.json_output)
+        basename = output_path.stem if output_path.suffix.lower() == ".json" else output_path.name
+        for part, start in enumerate(range(0, len(jobs), args.n), start=1):
+            output = output_path.with_name(f"{basename}.{part}.json")
+            with open_file_to_write(str(output), "wt") as f:
+                json.dump(jobs[start:start + args.n], f)
 
 if __name__ == "__main__":
     sys.exit(main())
