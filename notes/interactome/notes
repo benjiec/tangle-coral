@@ -71,3 +71,14 @@ tangle-py summarize_interactome.py \
 cut -f 10 interactome.tsv | tail -n +2 |\
   tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ../dd/protein_pfam.tsv > protein_pfam_interactome.tsv
 
+
+
+# pose finding
+
+sieve-py ~/git/tangle/sieve/scripts/alphafold-domain-poses.py \
+  --manifest ../af_manifest.tsv \
+  --domain-file sequence_death.tsv \
+  --domain DD \
+  --rmsd-cutoff 1.5 \
+  --output nv_dd_pose_manifest.tsv
+

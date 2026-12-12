@@ -32,3 +32,8 @@ sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py nv_dth.3line - > candi
 sieve-py ../af_cross.py dd_cross_x.faa dd_cross_y.faa dd_cross.json --x XP_032233730_DD_structured
 sieve-py ../af_cross.py dd_tradd_x.faa dd_tradd_y.faa dd_tradd.json
 sieve-py ../af_select.py ../af_candidates.faa dd_select_1 x.reps_1.json
+
+docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/hs_nv_dd.faa -out /app/hs_nv_dd.msa
+~/iqtree-3.1.3-macOS/bin/iqtree3 -s hs_nv_dd.msa -B 1000 --alrt 1000
+
+
