@@ -1,4 +1,6 @@
 fold_id	sequence_id	patch_id	sequence_index	chain	sequence_name	confidence	chemical feasibility	interface	protein accession	feature	domain type	composite_rank	interface_family
+02f0ad8d	05cd57d1	e84a9481c2b6439959246e9962e9cd1a	1	A	XP_001639207.2 coil	High	true	Canonical	XP_001639207.2	Coil	coil	Likely	loop_linked_coiled_coil
+02f0ad8d	05cd57d1	e84a9481c2b6439959246e9962e9cd1a	2	B	XP_001630637.1 coil	High	true	Canonical	XP_001630637.1	Coil	coil	Likely	loop_linked_coiled_coil
 4de952fe	b96118a7	a43abb7b145532c39a4c913757b81be7	1	A	XP_001630637.1 NZF structured	Low	true	Canonical	XP_001630637.1	NZF	TAB2_NZF	Stretch	monoub_nzf
 4de952fe	b96118a7	a43abb7b145532c39a4c913757b81be7	2	B	Ubiquitin	Low	true	Canonical	XP_032227830.1	Ub	mono_Ub	Stretch	monoub_nzf
 083c34c5	2da9b25a	9d35fc1d3fa1e09c7d7d55bdb0830d38	1	A	NP_003291 RING structured	Reject	true	Atypical	NP_003291.2	RING	RING	Other	ring_ubc
@@ -439,8 +441,6 @@ ccc8acae	1866f18a	c93a5a712c2c6125acc4307f0f188c4a	1	A	XP_032238030.1 TIR2 struc
 ccc8acae	1866f18a	c93a5a712c2c6125acc4307f0f188c4a	2	B	XP_032229189.1 TIR structured	High	true	Canonical	XP_032229189.1	TIR	TIR	Likely	tir
 a3c20e1e	636f4630	c6d68ddb72ced54e945d031f95369e20	1	A	XP_032238030.1 TIR2 structured	Low	true	Canonical	XP_032238030.1	TIR2	TIR	Stretch	tir
 a3c20e1e	636f4630	c6d68ddb72ced54e945d031f95369e20	2	B	XP_032238030.1 TIR2 structured	Low	true	Canonical	XP_032238030.1	TIR2	TIR	Stretch	tir
-02f0ad8d	05cd57d1	e84a9481c2b6439959246e9962e9cd1a	1	A	XP_001639207.2 coil	High	true	Canonical	XP_001639207.2	Coil	coil	Likely	loop_linked_coiled_coil
-02f0ad8d	05cd57d1	e84a9481c2b6439959246e9962e9cd1a	2	B	XP_001630637.1 coil	High	true	Canonical	XP_001630637.1	Coil	coil	Likely	loop_linked_coiled_coil
 2ac1cbe0	359d40d5	cd44eecb57462dd9b63f14d76aec2cc8	1	A	XP_032228658 DD structured	Reject	true		XP_032228658.1	DD	DD	Other	death
 2ac1cbe0	359d40d5	cd44eecb57462dd9b63f14d76aec2cc8	2	B	XP_032219877 DD TIR Ras structured	Reject	true		XP_032219877.1	DD	DD	Other	death
 88c48113	ade9edcc	6eb372cd35d8ea4f0bbcb22962211aa8	1	A	XP_032228658 DD structured	Reject	true		XP_032228658.1	DD	DD	Other	death
@@ -449,8 +449,8 @@ a3c20e1e	636f4630	c6d68ddb72ced54e945d031f95369e20	2	B	XP_032238030.1 TIR2 struc
 18274208	9ea45ea4	8b7d2c329ce0059f83db3b523e5effd7	2	B	XP_032230406 DD structured	Reject	true	Variant	XP_032230406.1	DD	DD	Other	death
 74a352ed	bbfc9963	1064acd6b0c8d8a8b62429dac55a6e21	1	A	XP_032228658 DD structured	Reject	true	Variant	XP_032228658.1	DD	DD	Other	death
 74a352ed	bbfc9963	1064acd6b0c8d8a8b62429dac55a6e21	2	B	XP_001634900 DD IG structured	Reject	true	Variant	XP_001634900.2	DD	DD	Other	death
-552d1608	f8772959	bfc92b8fbda14a82d1b758cc3623366e	1	A	XP_032228658 DD structured	Reject	false	Variant	XP_032228658.1	DD	DD	Other	death
-552d1608	f8772959	bfc92b8fbda14a82d1b758cc3623366e	2	B	XP_001635820 DD Ras/Roc structured	Reject	false	Variant	XP_001635820.2	DD	DD	Other	death
+552d1608	f8772959	bfc92b8fbda14a82d1b758cc3623366e	1	A	XP_032228658 DD structured	Reject	true	Variant	XP_032228658.1	DD	DD	Other	death
+552d1608	f8772959	bfc92b8fbda14a82d1b758cc3623366e	2	B	XP_001635820 DD Ras/Roc structured	Reject	true	Variant	XP_001635820.2	DD	DD	Other	death
 caba4f36	85be8087	2cf10cd457626a90761674ef37e27569	1	A	XP_032228658 DD structured	Reject	false	Variant	XP_032228658.1	DD	DD	Other	death
 caba4f36	85be8087	2cf10cd457626a90761674ef37e27569	2	B	XP_001635901 DD Trypsin structured	Reject	false	Variant	XP_001635901.1	DD	DD	Other	death
 d8a361cd	d1c75a2a	a553b773f92b7ec514ae368d85d95226	1	A	XP_032228658 DD structured	Reject	true	Canonical	XP_032228658.1	DD	DD	Other	death
@@ -603,8 +603,8 @@ e65651e0	3412764e	bfabd388c87d7214ce37d18815dd99dc	1	A	XP_001626560 DED1 structu
 e65651e0	3412764e	bfabd388c87d7214ce37d18815dd99dc	2	B	XP_001626708 DED structured AAA TR	Reject	false	Variant	XP_001626708.2	DED	DED	Other	death
 835d676d	6ed30262	9bcffc24e34514ebf5a2f07c9cdb7000	1	A	XP_001626560 DED1 structured Caspase	Low	false	Canonical	XP_001626560.2	DED1	DED	Other	death
 835d676d	6ed30262	9bcffc24e34514ebf5a2f07c9cdb7000	2	B	XP_001627559 DED structured NACHT	Low	false	Canonical	XP_001627559.2	DED	DED	Other	death
-f32b7ea9	37720fc3	1af473aacd969a6c4c8df95886591161	1	A	XP_001626560 DED1 structured Caspase	Reject	false	Variant	XP_001626560.2	DED1	DED	Other	death
-f32b7ea9	37720fc3	1af473aacd969a6c4c8df95886591161	2	B	XP_001636542 DED structured NHL	Reject	false	Variant	XP_001636542.2	DED	DED	Other	death
+f32b7ea9	37720fc3	1af473aacd969a6c4c8df95886591161	1	A	XP_001626560 DED1 structured Caspase	Reject	true	Variant	XP_001626560.2	DED1	DED	Other	death
+f32b7ea9	37720fc3	1af473aacd969a6c4c8df95886591161	2	B	XP_001636542 DED structured NHL	Reject	true	Variant	XP_001636542.2	DED	DED	Other	death
 b68c6556	e2b619cd	fbf0e3b799b0c6bd6bc80e44828f0265	1	A	XP_001626560 DED1 structured Caspase	Reject	true		XP_001626560.2	DED1	DED	Other	death
 b68c6556	e2b619cd	fbf0e3b799b0c6bd6bc80e44828f0265	2	B	XP_032217782 DED structured Kin_maybe Ank	Reject	true		XP_032217782.1	DED	DED	Other	death
 756ff70c	e8bdb60b	01e49df3638c12773b241871b28ff12e	1	A	XP_001626560 DED1 structured Caspase	High	true	Canonical	XP_001626560.2	DED1	DED	Likely	death
@@ -643,16 +643,16 @@ eaa00a15	61d01448	55c86ceaff503e60dd6f8654f99ad053	2	B	XP_032239936 DD structure
 77aedaa9	34c3a25d	75f69744dff9c236791a33de6ad12f3d	2	B	XP_032219199 DD structured	Reject	false	Variant	XP_032219199.1	DD	DD	Other	death
 1dc841b6	6a4e8f46	decf9884dd9a1d968efec21d62c9a978	1	A	XP_001625762 DD structured	Reject	true	Variant	XP_001625762.2	DD	DD	Other	death
 1dc841b6	6a4e8f46	decf9884dd9a1d968efec21d62c9a978	2	B	XP_032226980 DD TRADD structured	Reject	true	Variant	XP_032226980.1	DD	DD	Other	death
-34e9d28f	82085af7	5b4798151c9d6a434f091c3a472dca02	1	A	XP_001625762 DD structured	High	false	Atypical	XP_001625762.2	DD	DD	Stretch	death
-34e9d28f	82085af7	5b4798151c9d6a434f091c3a472dca02	2	B	XP_032239936 DD structured	High	false	Atypical	XP_032239936.1	DD	DD	Stretch	death
-e2f9fdc7	389036a1	da99493359d1a3d7e014cf0e86243145	1	A	XP_001625762 DD structured	High	false	Atypical	XP_001625762.2	DD	DD	Stretch	death
-e2f9fdc7	389036a1	da99493359d1a3d7e014cf0e86243145	2	B	XP_048575654 DD structured	High	false	Atypical	XP_048575654.1	DD	DD	Stretch	death
+34e9d28f	82085af7	5b4798151c9d6a434f091c3a472dca02	1	A	XP_001625762 DD structured	High	true	Atypical	XP_001625762.2	DD	DD	Stretch	death
+34e9d28f	82085af7	5b4798151c9d6a434f091c3a472dca02	2	B	XP_032239936 DD structured	High	true	Atypical	XP_032239936.1	DD	DD	Stretch	death
+e2f9fdc7	389036a1	da99493359d1a3d7e014cf0e86243145	1	A	XP_001625762 DD structured	High	true	Atypical	XP_001625762.2	DD	DD	Stretch	death
+e2f9fdc7	389036a1	da99493359d1a3d7e014cf0e86243145	2	B	XP_048575654 DD structured	High	true	Atypical	XP_048575654.1	DD	DD	Stretch	death
 132f6945	45996892	b12874f0678148772ab77692cc642269	1	A	XP_001625762 DD structured	Reject	false	Variant	XP_001625762.2	DD	DD	Other	death
 132f6945	45996892	b12874f0678148772ab77692cc642269	2	B	XP_048576594 DD ATPase structured	Reject	false	Variant	XP_048576594.1	DD	DD	Other	death
 91ee06e8	db18f5b6	7521a270915a54659db041e22789ec24	1	A	XP_001625762 DD structured	Medium	false	Atypical	XP_001625762.2	DD	DD	Other	death
 91ee06e8	db18f5b6	7521a270915a54659db041e22789ec24	2	B	XP_048577266 DD structured	Medium	false	Atypical	XP_048577266.1	DD	DD	Other	death
-90b2c8ce	9c9555b4	44b2052905ecfd433aef08404fa1e2da	1	A	XP_001625762 DD structured	High	false	Variant	XP_001625762.2	DD	DD	Maybe	death
-90b2c8ce	9c9555b4	44b2052905ecfd433aef08404fa1e2da	2	B	XP_048577715 DD structured	High	false	Variant	XP_048577715.1	DD	DD	Maybe	death
+90b2c8ce	9c9555b4	44b2052905ecfd433aef08404fa1e2da	1	A	XP_001625762 DD structured	High	true	Variant	XP_001625762.2	DD	DD	Likely	death
+90b2c8ce	9c9555b4	44b2052905ecfd433aef08404fa1e2da	2	B	XP_048577715 DD structured	High	true	Variant	XP_048577715.1	DD	DD	Likely	death
 c7784459	b3687eba	6bee3127227f33012ce8bde956c93f87	1	A	XP_032219266 DD structured	Reject	true	Variant	XP_032219266.1	DD	DD	Other	death
 c7784459	b3687eba	6bee3127227f33012ce8bde956c93f87	2	B	XP_032219199 DD structured	Reject	true	Variant	XP_032219199.1	DD	DD	Other	death
 c88321f1	549e8dda	fd20839d2eafae6f7e8d6376798b65c9	1	A	XP_032219266 DD structured	Reject	true		XP_032219266.1	DD	DD	Other	death
@@ -663,8 +663,8 @@ c88321f1	549e8dda	fd20839d2eafae6f7e8d6376798b65c9	2	B	XP_032226980 DD TRADD str
 940118b6	0b858089	136deac75052441ce521ac9e3ad1b7ec	2	B	XP_048575654 DD structured	Reject	true	Variant	XP_048575654.1	DD	DD	Other	death
 d50e6c2f	3a0fe15e	55507338e171ec2e9a93b46d27e4ee73	1	A	XP_032219266 DD structured	Reject	true	Variant	XP_032219266.1	DD	DD	Other	death
 d50e6c2f	3a0fe15e	55507338e171ec2e9a93b46d27e4ee73	2	B	XP_048576594 DD ATPase structured	Reject	true	Variant	XP_048576594.1	DD	DD	Other	death
-f9beb586	6fce9695	aac3c05fe9a1a9dd8ec5a267a3d63302	1	A	XP_032219266 DD structured	Reject	false	Variant	XP_032219266.1	DD	DD	Other	death
-f9beb586	6fce9695	aac3c05fe9a1a9dd8ec5a267a3d63302	2	B	XP_048577266 DD structured	Reject	false	Variant	XP_048577266.1	DD	DD	Other	death
+f9beb586	6fce9695	aac3c05fe9a1a9dd8ec5a267a3d63302	1	A	XP_032219266 DD structured	Reject	true	Variant	XP_032219266.1	DD	DD	Other	death
+f9beb586	6fce9695	aac3c05fe9a1a9dd8ec5a267a3d63302	2	B	XP_048577266 DD structured	Reject	true	Variant	XP_048577266.1	DD	DD	Other	death
 e8c023e2	422f868c	b901fe9fd4c15d002e5e95144990509d	1	A	XP_032219266 DD structured	Reject	false	Canonical	XP_032219266.1	DD	DD	Other	death
 e8c023e2	422f868c	b901fe9fd4c15d002e5e95144990509d	2	B	XP_048577715 DD structured	Reject	false	Canonical	XP_048577715.1	DD	DD	Other	death
 3a484172	be59e9bc	883ba6712389bffc5ead1ffe90e0dee1	1	A	XP_032228658 DD structured	Reject	true	Variant	XP_032228658.1	DD	DD	Other	death
@@ -711,8 +711,8 @@ be5cc1dd	b127e8da	f5260fcfdfaee5bf297171f4d0798505	1	A	XP_032228658 DD structure
 be5cc1dd	b127e8da	f5260fcfdfaee5bf297171f4d0798505	2	B	XP_032218487 DD structured	Reject	false	Canonical	XP_032218487.1	DD	DD	Other	death
 16a2abc8	2ee5462a	29fb3e043ad8c5f8cbfbd954c0c9d119	1	A	XP_032228658 DD structured	Reject	true	Variant	XP_032228658.1	DD	DD	Other	death
 16a2abc8	2ee5462a	29fb3e043ad8c5f8cbfbd954c0c9d119	2	B	XP_032222159 DD MyD structured	Reject	true	Variant	XP_032222159.1	DD	DD	Other	death
-ba01d1e3	4b95f7d1	acfee99dddec3be7f7ccf9b470b0e8e9	1	A	XP_032228658 DD structured	Reject	false	Variant	XP_032228658.1	DD	DD	Other	death
-ba01d1e3	4b95f7d1	acfee99dddec3be7f7ccf9b470b0e8e9	2	B	XP_032229980 DD ATPase structured	Reject	false	Variant	XP_032229980.1	DD	DD	Other	death
+ba01d1e3	4b95f7d1	acfee99dddec3be7f7ccf9b470b0e8e9	1	A	XP_032228658 DD structured	Reject	true	Variant	XP_032228658.1	DD	DD	Other	death
+ba01d1e3	4b95f7d1	acfee99dddec3be7f7ccf9b470b0e8e9	2	B	XP_032229980 DD ATPase structured	Reject	true	Variant	XP_032229980.1	DD	DD	Other	death
 fe320e23	dd6bc0f1	46d1c686e0118aeb07bea5a66285cdd3	1	A	XP_032228658 DD structured	Reject	true	Canonical	XP_032228658.1	DD	DD	Other	death
 fe320e23	dd6bc0f1	46d1c686e0118aeb07bea5a66285cdd3	2	B	XP_032242740 DD structured	Reject	true	Canonical	XP_032242740.1	DD	DD	Other	death
 705fdea0	0faacc45	97f279b07affea29a3a3dd929181ec18	1	A	XP_032228658 DD structured	Reject	false	Variant	XP_032228658.1	DD	DD	Other	death
@@ -763,8 +763,8 @@ a8cf5606	c0367ec8	a9c2044c1bd58a38e09d2776fec6d247	2	B	XP_048577715 DD structure
 4327f5e6	6e9f995b	879eec71105c0b9b79d3c5eb2e665cb2	2	B	XP_048590151 DD structured	Reject	true	Variant	XP_048590151.1	DD	DD	Other	death
 aa5fd38b	f60184e3	d3a5ef22b493992ba116009d83316e3b	1	A	XP_032226980 DD TRADD structured	High	true	Variant	XP_032226980.1	DD	DD	Likely	death
 aa5fd38b	f60184e3	d3a5ef22b493992ba116009d83316e3b	2	B	XP_001624845 DD structured Caspase recruit	High	true	Variant	XP_001624845.1	DD	DD	Likely	death
-8d025205	a55ba985	9983a58c1e63bbff3947c6de06394311	1	A	XP_032226980 DD TRADD structured	Reject	false	Canonical	XP_032226980.1	DD	DD	Other	death
-8d025205	a55ba985	9983a58c1e63bbff3947c6de06394311	2	B	XP_001634900 DD IG structured	Reject	false	Canonical	XP_001634900.2	DD	DD	Other	death
+8d025205	a55ba985	9983a58c1e63bbff3947c6de06394311	1	A	XP_032226980 DD TRADD structured	Reject	true	Canonical	XP_032226980.1	DD	DD	Other	death
+8d025205	a55ba985	9983a58c1e63bbff3947c6de06394311	2	B	XP_001634900 DD IG structured	Reject	true	Canonical	XP_001634900.2	DD	DD	Other	death
 18162d86	488c82b4	ddbbbe72028d6f4b0e9e20d0933485df	1	A	XP_032226980 DD TRADD structured	Reject	true	Canonical	XP_032226980.1	DD	DD	Other	death
 18162d86	488c82b4	ddbbbe72028d6f4b0e9e20d0933485df	2	B	XP_001635820 DD Ras/Roc structured	Reject	true	Canonical	XP_001635820.2	DD	DD	Other	death
 1d064c2c	bb1ffb65	3d8fd2514361c3264ec752ef06466822	1	A	XP_032226980 DD TRADD structured	Reject	false	Variant	XP_032226980.1	DD	DD	Other	death
@@ -885,8 +885,8 @@ c151dc18	80fabe0d	982b47223298322fc8002a66d73db4e2	1	A	XP_032218487 DD structure
 c151dc18	80fabe0d	982b47223298322fc8002a66d73db4e2	2	B	XP_032234174 DD Caspase structured	Reject	true	Variant	XP_032234174.1	DD	DD	Other	death
 08db85a2	726eefe6	5aec9abb47a307fb7a71d965e2dbd9a4	1	A	XP_032218487 DD structured	Reject	false	Atypical	XP_032218487.1	DD	DD	Other	death
 08db85a2	726eefe6	5aec9abb47a307fb7a71d965e2dbd9a4	2	B	XP_032235104 DD ZU5 LEU structured	Reject	false	Atypical	XP_032235104.1	DD	DD	Other	death
-e612f164	b2840572	89dc2f87da2e157e3760fe1bf3f7d8fa	1	A	XP_032218487 DD structured	Low	false	Canonical	XP_032218487.1	DD	DD	Other	death
-e612f164	b2840572	89dc2f87da2e157e3760fe1bf3f7d8fa	2	B	XP_032241888 DD structured	Low	false	Canonical	XP_032241888.1	DD	DD	Other	death
+e612f164	b2840572	89dc2f87da2e157e3760fe1bf3f7d8fa	1	A	XP_032218487 DD structured	Low	true	Canonical	XP_032218487.1	DD	DD	Stretch	death
+e612f164	b2840572	89dc2f87da2e157e3760fe1bf3f7d8fa	2	B	XP_032241888 DD structured	Low	true	Canonical	XP_032241888.1	DD	DD	Stretch	death
 11a1a2bf	3f44b193	b3141b9599418ebef830c94376c7cae5	1	A	XP_032218487 DD structured	Reject	true	Variant	XP_032218487.1	DD	DD	Other	death
 11a1a2bf	3f44b193	b3141b9599418ebef830c94376c7cae5	2	B	XP_032242740 DD structured	Reject	true	Variant	XP_032242740.1	DD	DD	Other	death
 34e02446	d0f72a4f	d9443593a75117b6af97fcdf195b0c87	1	A	XP_032218487 DD structured	High	false	Canonical	XP_032218487.1	DD	DD	Maybe	death
@@ -943,8 +943,8 @@ b77d5f76	eb662d0d	2d28d4b75875fc2bfbc33d5201110c83	1	A	XP_032233730 DD structure
 b77d5f76	eb662d0d	2d28d4b75875fc2bfbc33d5201110c83	2	B	XP_001624845 DD structured Caspase recruit	Reject	false	Variant	XP_001624845.1	DD	DD	Other	death
 6c6fc5c9	a74be7be	229ff3f9938609280271f16f8600bc74	1	A	XP_032233730 DD structured	Reject	true	Variant	XP_032233730.1	DD	DD	Other	death
 6c6fc5c9	a74be7be	229ff3f9938609280271f16f8600bc74	2	B	XP_001634900 DD IG structured	Reject	true	Variant	XP_001634900.2	DD	DD	Other	death
-01c70cdc	45183db1	c01c1db69641d4bfba4c8342e6b4b7b9	1	A	XP_032233730 DD structured	Reject	false	Variant	XP_032233730.1	DD	DD	Other	death
-01c70cdc	45183db1	c01c1db69641d4bfba4c8342e6b4b7b9	2	B	XP_001635820 DD Ras/Roc structured	Reject	false	Variant	XP_001635820.2	DD	DD	Other	death
+01c70cdc	45183db1	c01c1db69641d4bfba4c8342e6b4b7b9	1	A	XP_032233730 DD structured	Reject	true	Variant	XP_032233730.1	DD	DD	Other	death
+01c70cdc	45183db1	c01c1db69641d4bfba4c8342e6b4b7b9	2	B	XP_001635820 DD Ras/Roc structured	Reject	true	Variant	XP_001635820.2	DD	DD	Other	death
 61aa8288	02547c87	37f3a5364d8b7da7b328aac60a143001	1	A	XP_032233730 DD structured	Reject	false	Variant	XP_032233730.1	DD	DD	Other	death
 61aa8288	02547c87	37f3a5364d8b7da7b328aac60a143001	2	B	XP_001635901 DD Trypsin structured	Reject	false	Variant	XP_001635901.1	DD	DD	Other	death
 c4ffeb77	3f56c2f8	2aa49460d3b2ce9550cf1ea5ebb3ab1a	1	A	XP_032233730 DD structured	Reject	true	Variant	XP_032233730.1	DD	DD	Other	death
@@ -955,8 +955,8 @@ c4ffeb77	3f56c2f8	2aa49460d3b2ce9550cf1ea5ebb3ab1a	2	B	XP_001636280 DD structure
 0d8d8f33	ae84a43f	f54f9acac8b47194afd20d84f7e0bc0c	2	B	XP_032218487 DD structured	Reject	true	Variant	XP_032218487.1	DD	DD	Other	death
 3d0799d6	dd22af14	a9ee2edeb4b3fde0656d347581575674	1	A	XP_032233730 DD structured	Medium	true	Variant	XP_032233730.1	DD	DD	Stretch	death
 3d0799d6	dd22af14	a9ee2edeb4b3fde0656d347581575674	2	B	XP_032219199 DD structured	Medium	true	Variant	XP_032219199.1	DD	DD	Stretch	death
-1958f847	aa0eea87	2f9a4f55e4fc40bf8a5338b7362245f7	1	A	XP_032233730 DD structured	Reject	false	Variant	XP_032233730.1	DD	DD	Other	death
-1958f847	aa0eea87	2f9a4f55e4fc40bf8a5338b7362245f7	2	B	XP_032219877 DD TIR Ras structured	Reject	false	Variant	XP_032219877.1	DD	DD	Other	death
+1958f847	aa0eea87	2f9a4f55e4fc40bf8a5338b7362245f7	1	A	XP_032233730 DD structured	Reject	true	Variant	XP_032233730.1	DD	DD	Other	death
+1958f847	aa0eea87	2f9a4f55e4fc40bf8a5338b7362245f7	2	B	XP_032219877 DD TIR Ras structured	Reject	true	Variant	XP_032219877.1	DD	DD	Other	death
 20c93ca9	d86d0360	12ed79036f7c5dba22f0f8514fa48dad	1	A	XP_032233730 DD structured	Reject	true	Variant	XP_032233730.1	DD	DD	Other	death
 20c93ca9	d86d0360	12ed79036f7c5dba22f0f8514fa48dad	2	B	XP_032222159 DD MyD structured	Reject	true	Variant	XP_032222159.1	DD	DD	Other	death
 b0e239be	d895e458	ea9d40f3639efae818f2b63c97dfd1c6	1	A	XP_032233730 DD structured	Reject	false	Variant	XP_032233730.1	DD	DD	Other	death
@@ -969,18 +969,18 @@ c464bd0f	be64e0dd	dc742eacd7dd866e53d701c17ff6fd8e	2	B	XP_032228033 DD structure
 3828eaaa	4f405d73	9a7aab975ffd1f5b8ed8091f08197787	2	B	XP_032229980 DD ATPase structured	Reject	false	Variant	XP_032229980.1	DD	DD	Other	death
 bad47c96	622517d5	15d04128f4bba76c0fe2ac1e45f8bee5	1	A	XP_032233730 DD structured	Reject	true	Variant	XP_032233730.1	DD	DD	Other	death
 bad47c96	622517d5	15d04128f4bba76c0fe2ac1e45f8bee5	2	B	XP_032230406 DD structured	Reject	true	Variant	XP_032230406.1	DD	DD	Other	death
-15f2e21f	5acc3f4a	4f13100e3aa107d551ae8b9482fb4034	1	A	XP_032233730 DD structured	Reject	false	Variant	XP_032233730.1	DD	DD	Other	death
-15f2e21f	5acc3f4a	4f13100e3aa107d551ae8b9482fb4034	2	B	XP_032234174 DD Caspase structured	Reject	false	Variant	XP_032234174.1	DD	DD	Other	death
+15f2e21f	5acc3f4a	4f13100e3aa107d551ae8b9482fb4034	1	A	XP_032233730 DD structured	Reject	true	Variant	XP_032233730.1	DD	DD	Other	death
+15f2e21f	5acc3f4a	4f13100e3aa107d551ae8b9482fb4034	2	B	XP_032234174 DD Caspase structured	Reject	true	Variant	XP_032234174.1	DD	DD	Other	death
 0408d3c2	0b3b1972	3979f82d0573ca0380c8b9b4d406ba19	1	A	XP_032233730 DD structured	High	true	Canonical	XP_032233730.1	DD	DD	Likely	death
 0408d3c2	0b3b1972	3979f82d0573ca0380c8b9b4d406ba19	2	B	XP_032235104 DD ZU5 LEU structured	High	true	Canonical	XP_032235104.1	DD	DD	Likely	death
 b8cf7d49	a6f587a8	aa445aca3332c7e82244c795a68dd6ba	1	A	XP_032233730 DD structured	Reject	true	Canonical	XP_032233730.1	DD	DD	Other	death
 b8cf7d49	a6f587a8	aa445aca3332c7e82244c795a68dd6ba	2	B	XP_032239936 DD structured	Reject	true	Canonical	XP_032239936.1	DD	DD	Other	death
 7c1324de	b1b1872d	c0fd49618fd7f2735084c4035f92a07a	1	A	XP_032233730 DD structured	Reject	true	Canonical	XP_032233730.1	DD	DD	Other	death
 7c1324de	b1b1872d	c0fd49618fd7f2735084c4035f92a07a	2	B	XP_032241888 DD structured	Reject	true	Canonical	XP_032241888.1	DD	DD	Other	death
-82a728b4	a3484162	c78c5e4a4b3c1c1e5cf7475b9f5b7e85	1	A	XP_032233730 DD structured	Reject	false	Canonical	XP_032233730.1	DD	DD	Other	death
-82a728b4	a3484162	c78c5e4a4b3c1c1e5cf7475b9f5b7e85	2	B	XP_032242740 DD structured	Reject	false	Canonical	XP_032242740.1	DD	DD	Other	death
-97e0d56e	d7a9b8d6	7e4c9fdeedba28f7f733c290c4c71c2e	1	A	XP_032233730 DD structured	Reject	false	Canonical	XP_032233730.1	DD	DD	Other	death
-97e0d56e	d7a9b8d6	7e4c9fdeedba28f7f733c290c4c71c2e	2	B	XP_048575654 DD structured	Reject	false	Canonical	XP_048575654.1	DD	DD	Other	death
+82a728b4	a3484162	c78c5e4a4b3c1c1e5cf7475b9f5b7e85	1	A	XP_032233730 DD structured	Reject	true	Canonical	XP_032233730.1	DD	DD	Other	death
+82a728b4	a3484162	c78c5e4a4b3c1c1e5cf7475b9f5b7e85	2	B	XP_032242740 DD structured	Reject	true	Canonical	XP_032242740.1	DD	DD	Other	death
+97e0d56e	d7a9b8d6	7e4c9fdeedba28f7f733c290c4c71c2e	1	A	XP_032233730 DD structured	Reject	true	Canonical	XP_032233730.1	DD	DD	Other	death
+97e0d56e	d7a9b8d6	7e4c9fdeedba28f7f733c290c4c71c2e	2	B	XP_048575654 DD structured	Reject	true	Canonical	XP_048575654.1	DD	DD	Other	death
 d1476d08	3df0c980	81016ca27f77ea928882273c08d1aeab	1	A	XP_032233730 DD structured	Medium	true	Variant	XP_032233730.1	DD	DD	Stretch	death
 d1476d08	3df0c980	81016ca27f77ea928882273c08d1aeab	2	B	XP_048576594 DD ATPase structured	Medium	true	Variant	XP_048576594.1	DD	DD	Stretch	death
 e44079d4	f2a2b5d0	085ecac41c1f517817b6f3f59eb9313a	1	A	XP_032233730 DD structured	Reject	false	Canonical	XP_032233730.1	DD	DD	Other	death
@@ -1015,14 +1015,14 @@ a2494a80	65639963	e9e066004d3c2fd5198ac770fc27775a	2	B	XP_032229980 DD ATPase st
 5c5e7727	1974cb18	737ff4135dd9a62c51d2780793451c23	2	B	XP_032230406 DD structured	Reject	false	Variant	XP_032230406.1	DD	DD	Other	death
 3feb20d5	6c5247fa	4ced6aa3f258a2ff34547dd24669e6c7	1	A	XP_048577266 DD structured	Reject	false	Variant	XP_048577266.1	DD	DD	Other	death
 3feb20d5	6c5247fa	4ced6aa3f258a2ff34547dd24669e6c7	2	B	XP_032234174 DD Caspase structured	Reject	false	Variant	XP_032234174.1	DD	DD	Other	death
-3dfa732c	264b9e8a	3be1f40fd1526932b1a2a17e9613a4f8	1	A	XP_048577266 DD structured	Reject	false	Variant	XP_048577266.1	DD	DD	Other	death
-3dfa732c	264b9e8a	3be1f40fd1526932b1a2a17e9613a4f8	2	B	XP_032235104 DD ZU5 LEU structured	Reject	false	Variant	XP_032235104.1	DD	DD	Other	death
+3dfa732c	264b9e8a	3be1f40fd1526932b1a2a17e9613a4f8	1	A	XP_048577266 DD structured	Reject	true	Variant	XP_048577266.1	DD	DD	Other	death
+3dfa732c	264b9e8a	3be1f40fd1526932b1a2a17e9613a4f8	2	B	XP_032235104 DD ZU5 LEU structured	Reject	true	Variant	XP_032235104.1	DD	DD	Other	death
 af01e8d4	ca85cc7e	c33d274f2985a379df89b8dcf84997c5	1	A	XP_048577266 DD structured	Medium	false	Canonical	XP_048577266.1	DD	DD	Stretch	death
 af01e8d4	ca85cc7e	c33d274f2985a379df89b8dcf84997c5	2	B	XP_032239936 DD structured	Medium	false	Canonical	XP_032239936.1	DD	DD	Stretch	death
 ac95bd6d	89802bd9	94f1cc1deb42e560f3308cb25de46380	1	A	XP_048577266 DD structured	Reject	true	Canonical	XP_048577266.1	DD	DD	Other	death
 ac95bd6d	89802bd9	94f1cc1deb42e560f3308cb25de46380	2	B	XP_032241888 DD structured	Reject	true	Canonical	XP_032241888.1	DD	DD	Other	death
-5d5c8ab2	344c62a3	a54dfb28337a90e2a790ba4b21be0973	1	A	XP_048577266 DD structured	Reject	false	Variant	XP_048577266.1	DD	DD	Other	death
-5d5c8ab2	344c62a3	a54dfb28337a90e2a790ba4b21be0973	2	B	XP_032242740 DD structured	Reject	false	Variant	XP_032242740.1	DD	DD	Other	death
+5d5c8ab2	344c62a3	a54dfb28337a90e2a790ba4b21be0973	1	A	XP_048577266 DD structured	Reject	true	Variant	XP_048577266.1	DD	DD	Other	death
+5d5c8ab2	344c62a3	a54dfb28337a90e2a790ba4b21be0973	2	B	XP_032242740 DD structured	Reject	true	Variant	XP_032242740.1	DD	DD	Other	death
 4b7678c0	4ce06593	276673c4db3470ffa0ae84ca8228c66d	1	A	XP_048577266 DD structured	Medium	false	Canonical	XP_048577266.1	DD	DD	Stretch	death
 4b7678c0	4ce06593	276673c4db3470ffa0ae84ca8228c66d	2	B	XP_048575654 DD structured	Medium	false	Canonical	XP_048575654.1	DD	DD	Stretch	death
 6d32b656	d83df5a8	810c46b629c3d7a39bd4005c7d9e09e3	1	A	XP_048577266 DD structured	Reject	true	Variant	XP_048577266.1	DD	DD	Other	death
@@ -1033,8 +1033,8 @@ ab0ff43c	349dd5e0	19fb68cac6749ccca2f70717cb92115b	2	B	XP_048577266 DD structure
 770e6370	87cf1f6d	5141a1ca14a466dca35fe12ee6aad46c	2	B	XP_048577715 DD structured	Reject	true	Canonical	XP_048577715.1	DD	DD	Other	death
 15658c09	4bd65f48	09486688f13239e42fbc7cfe11f1ee58	1	A	XP_048577266 DD structured	Reject	false	Variant	XP_048577266.1	DD	DD	Other	death
 15658c09	4bd65f48	09486688f13239e42fbc7cfe11f1ee58	2	B	XP_048590151 DD structured	Reject	false	Variant	XP_048590151.1	DD	DD	Other	death
-bdc03c41	3f179790	9f7c3f5ed873cf222b7b49b86d64ae7e	1	A	NP_002459.3 DD structured short	High	false	Canonical	NP_002459.3	DD	DD	Maybe	death
-bdc03c41	3f179790	9f7c3f5ed873cf222b7b49b86d64ae7e	2	B	NP_057207.2 DD structured	High	false	Canonical	NP_057207.2	DD	DD	Maybe	death
+681eff1b	3f179790	37397cd0729b614d552c72d7f7e96494	1	A	NP_057207.2 DD structured	High	true	Canonical	NP_057207.2	DD	DD	Likely	death
+681eff1b	3f179790	37397cd0729b614d552c72d7f7e96494	2	B	NP_002459.3 DD structured short	High	true	Canonical	NP_002459.3	DD	DD	Likely	death
 a7baa98d	657ef9e6	ab16106c15179ca0a1cab0a8c4fac3ab	1	A	NP_057207.2 DD structured	High	true	Canonical	NP_057207.2	DD	DD	Likely	death
 a7baa98d	657ef9e6	ab16106c15179ca0a1cab0a8c4fac3ab	2	B	NP_001561.3 DD structured	High	true	Canonical	NP_001561.3	DD	DD	Likely	death
 bfd7afde	26beb7fa	6a20c24e03214ba82ff0dde01d351d5a	1	A	XP_048576594 DD ATPase structured	Reject	false	Variant	XP_048576594.1	DD	DD	Other	death
@@ -1061,10 +1061,10 @@ cbd6b695	2e1570c7	71c6eb7cb60f6dd820ffa5f45809c367	2	B	XP_032222781 DD Caspase s
 307901d7	6255ffd6	51bbc23db5de14b28651e74a434ee5da	2	B	XP_032229980 DD ATPase structured	Reject	true	Atypical	XP_032229980.1	DD	DD	Other	death
 87ef71c0	41dacbbb	4fc368af50ef8c8c44638fad503e1283	1	A	XP_048576594 DD ATPase structured	Medium	true	Variant	XP_048576594.1	DD	DD	Stretch	death
 87ef71c0	41dacbbb	4fc368af50ef8c8c44638fad503e1283	2	B	XP_032230406 DD structured	Medium	true	Variant	XP_032230406.1	DD	DD	Stretch	death
-0df94f7e	9c46f7f5	3c81a73e9669d14d4239b41179cd305b	1	A	XP_048576594 DD ATPase structured	Reject	false	Atypical	XP_048576594.1	DD	DD	Other	death
-0df94f7e	9c46f7f5	3c81a73e9669d14d4239b41179cd305b	2	B	XP_032234174 DD Caspase structured	Reject	false	Atypical	XP_032234174.1	DD	DD	Other	death
-e3a6fb03	18847844	4c48842cf8da9b141b8718b6014d86dd	1	A	XP_048576594 DD ATPase structured	Reject	false	Variant	XP_048576594.1	DD	DD	Other	death
-e3a6fb03	18847844	4c48842cf8da9b141b8718b6014d86dd	2	B	XP_032235104 DD ZU5 LEU structured	Reject	false	Variant	XP_032235104.1	DD	DD	Other	death
+0df94f7e	9c46f7f5	3c81a73e9669d14d4239b41179cd305b	1	A	XP_048576594 DD ATPase structured	Reject	true	Atypical	XP_048576594.1	DD	DD	Other	death
+0df94f7e	9c46f7f5	3c81a73e9669d14d4239b41179cd305b	2	B	XP_032234174 DD Caspase structured	Reject	true	Atypical	XP_032234174.1	DD	DD	Other	death
+e3a6fb03	18847844	4c48842cf8da9b141b8718b6014d86dd	1	A	XP_048576594 DD ATPase structured	Reject	true	Variant	XP_048576594.1	DD	DD	Other	death
+e3a6fb03	18847844	4c48842cf8da9b141b8718b6014d86dd	2	B	XP_032235104 DD ZU5 LEU structured	Reject	true	Variant	XP_032235104.1	DD	DD	Other	death
 6d517c6e	9ead568f	608fcc8d977d8e4a37eecd9acb5db944	1	A	XP_048576594 DD ATPase structured	Reject	false	Variant	XP_048576594.1	DD	DD	Other	death
 6d517c6e	9ead568f	608fcc8d977d8e4a37eecd9acb5db944	2	B	XP_032239936 DD structured	Reject	false	Variant	XP_032239936.1	DD	DD	Other	death
 b72b3ee0	4d982148	f6913830700226d5190eef6d7c4286b6	1	A	XP_048576594 DD ATPase structured	Reject	true	Variant	XP_048576594.1	DD	DD	Other	death
@@ -1083,8 +1083,8 @@ d437d7d3	fc0caea1	c075d43ab257f2064a01a7f963674f81	2	B	XP_048577715 DD structure
 56ec9a2d	43738967	f832417c557254848e14947056993939	2	B	NP_001056.1 DD structured	High	false	Variant	NP_001056.1	DD	DD	Maybe	death
 abb06e48	0470d523	8cd7b4d96ed2c264f6dcfe694cf133ff	1	A	XP_032242740 DD structured	Reject	false	Variant	XP_032242740.1	DD	DD	Other	death
 abb06e48	0470d523	8cd7b4d96ed2c264f6dcfe694cf133ff	2	B	XP_001624845 DD structured Caspase recruit	Reject	false	Variant	XP_001624845.1	DD	DD	Other	death
-fbffbc94	c3ce70e6	309e8ab78753b8e73dfb3e998fc9f407	1	A	XP_032242740 DD structured	High	false	Variant	XP_032242740.1	DD	DD	Maybe	death
-fbffbc94	c3ce70e6	309e8ab78753b8e73dfb3e998fc9f407	2	B	XP_001634900 DD IG structured	High	false	Variant	XP_001634900.2	DD	DD	Maybe	death
+fbffbc94	c3ce70e6	309e8ab78753b8e73dfb3e998fc9f407	1	A	XP_032242740 DD structured	High	true	Variant	XP_032242740.1	DD	DD	Likely	death
+fbffbc94	c3ce70e6	309e8ab78753b8e73dfb3e998fc9f407	2	B	XP_001634900 DD IG structured	High	true	Variant	XP_001634900.2	DD	DD	Likely	death
 b03b52ce	303021ae	8e63cfa02f3713cd4e19bc23f6d2ea38	1	A	XP_032242740 DD structured	Reject	true	Variant	XP_032242740.1	DD	DD	Other	death
 b03b52ce	303021ae	8e63cfa02f3713cd4e19bc23f6d2ea38	2	B	XP_001635820 DD Ras/Roc structured	Reject	true	Variant	XP_001635820.2	DD	DD	Other	death
 7c70a95b	c6f1da59	5e114af88026d0a688a5caec16c2d180	1	A	XP_032242740 DD structured	Reject	false	Canonical	XP_032242740.1	DD	DD	Other	death
@@ -1165,14 +1165,14 @@ b4159b48	9e4a1143	ece35cd8b88dd37eda15e6037af6f57d	2	B	XP_001636542 DED structur
 9b472394	bbb724a1	09114c05c81a20e814574243b2df7e64	2	B	XP_032223290 DED structured_NB_ARC WD	Low	false	Variant	XP_032223290.1	DED	DED	Other	death
 7191a31e	fcf0150c	d472aabb72eab3a07dcb9a0c64821247	1	A	XP_048577715 DED structured	Reject	false	Variant	XP_048577715.1	DED	DED	Other	death
 7191a31e	fcf0150c	d472aabb72eab3a07dcb9a0c64821247	2	B	XP_032226553 DED structured	Reject	false	Variant	XP_032226553.1	DED	DED	Other	death
-c63810bc	b00c2af6	b03d0930be98a524dac8233615ce89b0	1	A	XP_032226980 DED structured	High	false	Canonical	XP_032226980.1	DED	DED	Maybe	death
-c63810bc	b00c2af6	b03d0930be98a524dac8233615ce89b0	2	B	XP_048577715 DED structured	High	false	Canonical	XP_048577715.1	DED	DED	Maybe	death
+c63810bc	b00c2af6	b03d0930be98a524dac8233615ce89b0	1	A	XP_032226980 DED structured	High	true	Canonical	XP_032226980.1	DED	DED	Likely	death
+c63810bc	b00c2af6	b03d0930be98a524dac8233615ce89b0	2	B	XP_048577715 DED structured	High	true	Canonical	XP_048577715.1	DED	DED	Likely	death
 f8d369d5	9a0105a9	817fbe22e2ff753718e5e6e901e27110	1	A	XP_048577715 DED structured	Medium	false		XP_048577715.1	DED	DED	Other	death
 f8d369d5	9a0105a9	817fbe22e2ff753718e5e6e901e27110	2	B	XP_032231202 DED structured GT4	Medium	false		XP_032231202.1	DED	DED	Other	death
-45d7df0f	b5e59cb2	19d9d6e5503a1a1babff8622e8e9e31e	1	A	XP_048577715 DED structured	High	false		XP_048577715.1	DED	DED	Stretch	death
-45d7df0f	b5e59cb2	19d9d6e5503a1a1babff8622e8e9e31e	2	B	XP_032239936 DED structured	High	false		XP_032239936.1	DED	DED	Stretch	death
-f8f34636	53341eb0	c01eb0eed29c31d069463a4e23198fa3	1	A	XP_048577715 DED structured	High	false	Variant	XP_048577715.1	DED	DED	Maybe	death
-f8f34636	53341eb0	c01eb0eed29c31d069463a4e23198fa3	2	B	XP_032240169 DED structured	High	false	Variant	XP_032240169.1	DED	DED	Maybe	death
+45d7df0f	b5e59cb2	19d9d6e5503a1a1babff8622e8e9e31e	1	A	XP_048577715 DED structured	High	true		XP_048577715.1	DED	DED	Stretch	death
+45d7df0f	b5e59cb2	19d9d6e5503a1a1babff8622e8e9e31e	2	B	XP_032239936 DED structured	High	true		XP_032239936.1	DED	DED	Stretch	death
+f8f34636	53341eb0	c01eb0eed29c31d069463a4e23198fa3	1	A	XP_048577715 DED structured	High	true	Variant	XP_048577715.1	DED	DED	Likely	death
+f8f34636	53341eb0	c01eb0eed29c31d069463a4e23198fa3	2	B	XP_032240169 DED structured	High	true	Variant	XP_032240169.1	DED	DED	Likely	death
 600d0007	b3d6b4aa	89e309c8ee8ce078131c83a4b84fa7c8	1	A	XP_048575654 DED structured	Reject	true	Canonical	XP_048575654.1	DED	DED	Other	death
 600d0007	b3d6b4aa	89e309c8ee8ce078131c83a4b84fa7c8	2	B	XP_048577715 DED structured	Reject	true	Canonical	XP_048577715.1	DED	DED	Other	death
 50d230cf	c2bd2026	cf97ac6b3de04e39c3fe7000529f89d5	1	A	XP_048577715 DED structured	Reject	true	Variant	XP_048577715.1	DED	DED	Other	death
@@ -1241,8 +1241,8 @@ d9f57e8a	d539c17c	f03ab21e5b48e9d3b2317b034c9ac174	2	B	XP_032234174 DD Caspase s
 5ecbaaa9	f97bc1a9	bbd519b19e838bdb38ed837beb4cb73b	2	B	XP_032239936 DD structured	Reject	false	Variant	XP_032239936.1	DD	DD	Other	death
 97839306	d874025a	2b0afb14bfdb6d313d6f02ae703948aa	1	A	XP_001624845 DD structured Caspase recruit	Reject	true	Variant	XP_001624845.1	DD	DD	Other	death
 97839306	d874025a	2b0afb14bfdb6d313d6f02ae703948aa	2	B	XP_032241888 DD structured	Reject	true	Variant	XP_032241888.1	DD	DD	Other	death
-7710c9cb	946c700f	706ef0250079fea09ddebf7d52ddcd95	1	A	XP_001624845 DD structured Caspase recruit	Low	false	Variant	XP_001624845.1	DD	DD	Other	death
-7710c9cb	946c700f	706ef0250079fea09ddebf7d52ddcd95	2	B	XP_048575654 DD structured	Low	false	Variant	XP_048575654.1	DD	DD	Other	death
+7710c9cb	946c700f	706ef0250079fea09ddebf7d52ddcd95	1	A	XP_001624845 DD structured Caspase recruit	Low	true	Variant	XP_001624845.1	DD	DD	Stretch	death
+7710c9cb	946c700f	706ef0250079fea09ddebf7d52ddcd95	2	B	XP_048575654 DD structured	Low	true	Variant	XP_048575654.1	DD	DD	Stretch	death
 b0ad913a	070bb439	92adf108d738c61d43897858e80914df	1	A	XP_001624845 DD structured Caspase recruit	Reject	false	Variant	XP_001624845.1	DD	DD	Other	death
 b0ad913a	070bb439	92adf108d738c61d43897858e80914df	2	B	XP_048577715 DD structured	Reject	false	Variant	XP_048577715.1	DD	DD	Other	death
 b6e9699e	3655d0b5	6208f9a2ccde3423ebefd196004ef8c7	1	A	XP_001624845 DD structured Caspase recruit	Reject	false	Variant	XP_001624845.1	DD	DD	Other	death
@@ -1285,8 +1285,8 @@ bb81866a	6c6249bf	5fa4c33f903008742667f211abe79018	2	B	XP_001636542 DED structur
 3149a63c	399c524b	86d101b48e2c4810e31882b33b5f8756	2	B	XP_032226553 DED structured	Reject	true	Canonical	XP_032226553.1	DED	DED	Other	death
 c21d7703	407d5ad3	48858da203199332b9bb29a93dc6dcf6	1	A	XP_032221468 DED structured trunc	High	true		XP_032221468.1	DED	DED	Stretch	death
 c21d7703	407d5ad3	48858da203199332b9bb29a93dc6dcf6	2	B	XP_032231202 DED structured GT4	High	true		XP_032231202.1	DED	DED	Stretch	death
-4d537db5	251838b5	23099ac26dbc8832b4cfa886e5489e37	1	A	XP_032240169 DED structured	Reject	false	Variant	XP_032240169.1	DED	DED	Other	death
-4d537db5	251838b5	23099ac26dbc8832b4cfa886e5489e37	2	B	XP_032221468 DED structured trunc	Reject	false	Variant	XP_032221468.1	DED	DED	Other	death
+4d537db5	251838b5	23099ac26dbc8832b4cfa886e5489e37	1	A	XP_032240169 DED structured	Reject	true	Variant	XP_032240169.1	DED	DED	Other	death
+4d537db5	251838b5	23099ac26dbc8832b4cfa886e5489e37	2	B	XP_032221468 DED structured trunc	Reject	true	Variant	XP_032221468.1	DED	DED	Other	death
 cd536222	22d34cbd	8c3473e68aff4a4558d5feb874b6c7f5	1	A	XP_032221468 DED structured trunc	Low	true	Canonical	XP_032221468.1	DED	DED	Stretch	death
 cd536222	22d34cbd	8c3473e68aff4a4558d5feb874b6c7f5	2	B	XP_048580685 DED structured long h6	Low	true	Canonical	XP_048580685.1	DED	DED	Stretch	death
 77a16b3b	0c233319	a601b7fc610bb36862e982d515255bf1	1	A	XP_032226553 DED structured	High	true	Canonical	XP_032226553.1	DED	DED	Likely	death
@@ -1309,14 +1309,14 @@ d7e28054	13bc2617	2505f9038eceecbe6fe9fe87d88409ee	1	A	XP_032240169 DED structur
 d7e28054	13bc2617	2505f9038eceecbe6fe9fe87d88409ee	2	B	XP_001626708 DED structured AAA TR	High	true	Variant	XP_001626708.2	DED	DED	Likely	death
 2010aa9a	ae8277e8	23ddf7c9479dbfca4b073139397e4219	1	A	XP_032240169 DED structured	Reject	false	Variant	XP_032240169.1	DED	DED	Other	death
 2010aa9a	ae8277e8	23ddf7c9479dbfca4b073139397e4219	2	B	XP_001627559 DED structured NACHT	Reject	false	Variant	XP_001627559.2	DED	DED	Other	death
-3b27b617	2020352b	af8c40261030c945f5bad57c3d00336c	1	A	XP_032240169 DED structured	Reject	false	Variant	XP_032240169.1	DED	DED	Other	death
-3b27b617	2020352b	af8c40261030c945f5bad57c3d00336c	2	B	XP_001636542 DED structured NHL	Reject	false	Variant	XP_001636542.2	DED	DED	Other	death
+3b27b617	2020352b	af8c40261030c945f5bad57c3d00336c	1	A	XP_032240169 DED structured	Reject	true	Variant	XP_032240169.1	DED	DED	Other	death
+3b27b617	2020352b	af8c40261030c945f5bad57c3d00336c	2	B	XP_001636542 DED structured NHL	Reject	true	Variant	XP_001636542.2	DED	DED	Other	death
 89901797	280a365d	96a302b1f276533cdd765ea3e0bdb6c1	1	A	XP_032240169 DED structured	Reject	true		XP_032240169.1	DED	DED	Other	death
 89901797	280a365d	96a302b1f276533cdd765ea3e0bdb6c1	2	B	XP_032217782 DED structured Kin_maybe Ank	Reject	true		XP_032217782.1	DED	DED	Other	death
 7cc843ea	679e88b4	cbb8e10c3d85cc42d8c5a570163110cf	1	A	XP_032240169 DED structured	Reject	true	Variant	XP_032240169.1	DED	DED	Other	death
 7cc843ea	679e88b4	cbb8e10c3d85cc42d8c5a570163110cf	2	B	XP_032223290 DED structured_NB_ARC WD	Reject	true	Variant	XP_032223290.1	DED	DED	Other	death
-27fa2caf	074b089c	351ce40f8cfea440506fa5ad6eac5068	1	A	XP_032240169 DED structured	Reject	false		XP_032240169.1	DED	DED	Other	death
-27fa2caf	074b089c	351ce40f8cfea440506fa5ad6eac5068	2	B	XP_032231202 DED structured GT4	Reject	false		XP_032231202.1	DED	DED	Other	death
+27fa2caf	074b089c	351ce40f8cfea440506fa5ad6eac5068	1	A	XP_032240169 DED structured	Reject	true		XP_032240169.1	DED	DED	Other	death
+27fa2caf	074b089c	351ce40f8cfea440506fa5ad6eac5068	2	B	XP_032231202 DED structured GT4	Reject	true		XP_032231202.1	DED	DED	Other	death
 b52f9e87	fc39d174	705ab9ad08c1e4f282f23e628a257e6e	1	A	XP_048580685 DED structured long h6	Reject	true		XP_048580685.1	DED	DED	Other	death
 b52f9e87	fc39d174	705ab9ad08c1e4f282f23e628a257e6e	2	B	XP_032240169 DED structured	Reject	true		XP_032240169.1	DED	DED	Other	death
 09b2201b	b4731137	4c03372f3a8e70c9a317eaf8f031448f	1	A	XP_048580685 DED structured long h6	High	true	Canonical	XP_048580685.1	DED	DED	Likely	death
@@ -1337,14 +1337,14 @@ f49d0859	e9df4ff6	f999cf0219193de1a4bf15339ba9cb78	2	B	XP_048578792 DD structure
 01deab81	b266038c	e098fc9b8eb0d4082e38e1c4b37c2963	2	B	XP_048578792 DD structured	Reject	true	Variant	XP_048578792.1	DD	DD	Other	death
 dbe80525	0e4978d5	4fa7a95a499c80830c6871dff823957d	1	A	XP_032218487 DD structured	Reject	true	Variant	XP_032218487.1	DD	DD	Other	death
 dbe80525	0e4978d5	4fa7a95a499c80830c6871dff823957d	2	B	XP_048578792 DD structured	Reject	true	Variant	XP_048578792.1	DD	DD	Other	death
-be1a9298	4e55a04f	22c8c795cc41160117c439ab38238981	1	A	XP_032219199 DD structured	Reject	false	Canonical	XP_032219199.1	DD	DD	Other	death
-be1a9298	4e55a04f	22c8c795cc41160117c439ab38238981	2	B	XP_048578792 DD structured	Reject	false	Canonical	XP_048578792.1	DD	DD	Other	death
+be1a9298	4e55a04f	22c8c795cc41160117c439ab38238981	1	A	XP_032219199 DD structured	Reject	true	Canonical	XP_032219199.1	DD	DD	Other	death
+be1a9298	4e55a04f	22c8c795cc41160117c439ab38238981	2	B	XP_048578792 DD structured	Reject	true	Canonical	XP_048578792.1	DD	DD	Other	death
 b46d9aca	d324b8a9	1df50e3f8ca7be9dcaa6c0625f5537c7	1	A	XP_032219266 DD structured	Reject	false	Canonical	XP_032219266.1	DD	DD	Other	death
 b46d9aca	d324b8a9	1df50e3f8ca7be9dcaa6c0625f5537c7	2	B	XP_048578792 DD structured	Reject	false	Canonical	XP_048578792.1	DD	DD	Other	death
 6025b55a	b55f6784	4f6d7d75518db405d628b1034968e565	1	A	XP_032222159 DD MyD structured	Reject	true	Variant	XP_032222159.1	DD	DD	Other	death
 6025b55a	b55f6784	4f6d7d75518db405d628b1034968e565	2	B	XP_048578792 DD structured	Reject	true	Variant	XP_048578792.1	DD	DD	Other	death
-2842221d	4ed38c59	d225859e8eac29b067a30dadcee0c817	1	A	XP_032226980 DD TRADD structured	Reject	false	Variant	XP_032226980.1	DD	DD	Other	death
-2842221d	4ed38c59	d225859e8eac29b067a30dadcee0c817	2	B	XP_048578792 DD structured	Reject	false	Variant	XP_048578792.1	DD	DD	Other	death
+2842221d	4ed38c59	d225859e8eac29b067a30dadcee0c817	1	A	XP_032226980 DD TRADD structured	Reject	true	Variant	XP_032226980.1	DD	DD	Other	death
+2842221d	4ed38c59	d225859e8eac29b067a30dadcee0c817	2	B	XP_048578792 DD structured	Reject	true	Variant	XP_048578792.1	DD	DD	Other	death
 bdd6d204	d0507b28	a336b6b8163aab597c271bf4b1ae539c	1	A	XP_032228658 DD structured	Reject	false	Variant	XP_032228658.1	DD	DD	Other	death
 bdd6d204	d0507b28	a336b6b8163aab597c271bf4b1ae539c	2	B	XP_048578792 DD structured	Reject	false	Variant	XP_048578792.1	DD	DD	Other	death
 5fd4fe1c	1c226d19	092f044e2130d17b7cf3062d4415f381	1	A	XP_032233730 DD structured	Reject	true	Variant	XP_032233730.1	DD	DD	Other	death
@@ -1363,8 +1363,8 @@ acb72552	19a15f04	4d332fc84ab6d60489c0009b6ccf4fa7	2	B	XP_001633895 CARD structu
 4bddf269	82c43672	8052e1b537ebf7a20d6abeaeb5276c78	2	B	XP_032220711 CARD1 structured APAF1	Reject	false	Canonical	XP_032220711.1	CARD1	CARD	Other	death
 2e19beba	f7eab6e9	787d6f8af164b5dae4873f2cf1da93fa	1	A	XP_001624845 CARD structured DD	Reject	true	Variant	XP_001624845.1	CARD1	CARD	Other	death
 2e19beba	f7eab6e9	787d6f8af164b5dae4873f2cf1da93fa	2	B	XP_032220711 CARD2 structured APAF1	Reject	true	Variant	XP_032220711.1	CARD2	CARD	Other	death
-815483ed	fa353082	69d8a9d9d89336985ad43a61a7134572	1	A	XP_001624845 CARD structured DD	Reject	false	Variant	XP_001624845.1	CARD1	CARD	Other	death
-815483ed	fa353082	69d8a9d9d89336985ad43a61a7134572	2	B	XP_032221120 CARD structured	Reject	false	Variant	XP_032221120.1	CARD	CARD	Other	death
+815483ed	fa353082	69d8a9d9d89336985ad43a61a7134572	1	A	XP_001624845 CARD structured DD	Reject	true	Variant	XP_001624845.1	CARD1	CARD	Other	death
+815483ed	fa353082	69d8a9d9d89336985ad43a61a7134572	2	B	XP_032221120 CARD structured	Reject	true	Variant	XP_032221120.1	CARD	CARD	Other	death
 32423351	8e5495d4	5f802dbd1e17e07fb0d1251600d3476b	1	A	XP_001624845 CARD structured DD	Reject	false	Variant	XP_001624845.1	CARD1	CARD	Other	death
 32423351	8e5495d4	5f802dbd1e17e07fb0d1251600d3476b	2	B	XP_032222781 CARD structured DD Caspase	Reject	false	Variant	XP_032222781.1	CARD	CARD	Other	death
 09936057	5f38f4de	08e6a9f781d4493806eac9635f76a08f	1	A	XP_032223096 CARD structured	Reject	false	Canonical	XP_032223096.1	CARD	CARD	Other	death
@@ -1499,8 +1499,8 @@ f7646715	d10d886f	4d8327d985d82d6c2d56a8fe604d42d6	2	B	XP_048581338 CARD structu
 0087d064	fd7e36b7	5d056adda5e4c5684a7c6a689ca6a82b	2	B	XP_032232352 CARD structured DLG5	Reject	true	Variant	XP_032232352.1	CARD	CARD	Other	death
 3658f2ff	8ec889f9	f2724fc85b5e413a457b7cddeb5efdda	1	A	XP_001625674 CARD structured	Reject	false		XP_001625674.1	CARD	CARD	Other	death
 3658f2ff	8ec889f9	f2724fc85b5e413a457b7cddeb5efdda	2	B	XP_048581338 CARD structured PDZ GK	Reject	false		XP_048581338.1	CARD	CARD	Other	death
-fe01d7d4	51634b37	24792ad8f811e0e5efc3de0050cc95d7	1	A	XP_048587742 CARD structured	High	false	Variant	XP_048587742.1	CARD	CARD	Maybe	death
-fe01d7d4	51634b37	24792ad8f811e0e5efc3de0050cc95d7	2	B	XP_001631692 CARD structured Caspase	High	false	Variant	XP_001631692.2	CARD	CARD	Maybe	death
+fe01d7d4	51634b37	24792ad8f811e0e5efc3de0050cc95d7	1	A	XP_048587742 CARD structured	High	true	Variant	XP_048587742.1	CARD	CARD	Likely	death
+fe01d7d4	51634b37	24792ad8f811e0e5efc3de0050cc95d7	2	B	XP_001631692 CARD structured Caspase	High	true	Variant	XP_001631692.2	CARD	CARD	Likely	death
 863abf2d	e2b1d31d	205209ba02329081cad65292891d6823	1	A	XP_048587742 CARD structured	Low	false	Canonical	XP_048587742.1	CARD	CARD	Other	death
 863abf2d	e2b1d31d	205209ba02329081cad65292891d6823	2	B	XP_001633895 CARD structured Caspase	Low	false	Canonical	XP_001633895.1	CARD	CARD	Other	death
 a03f9c3b	a7b887a1	3302ae97f7fc0d1ac899523885cd1e01	1	A	XP_048587742 CARD structured	High	false	Canonical	XP_048587742.1	CARD	CARD	Maybe	death
@@ -1601,8 +1601,8 @@ db70e79e	2e1cbd9a	4a8574495794517ad09f3a77ac86f76e	1	A	XP_032234174 DD Caspase s
 db70e79e	2e1cbd9a	4a8574495794517ad09f3a77ac86f76e	2	B	XP_032235104 DD ZU5 LEU structured	Reject	true	Canonical	XP_032235104.1	DD	DD	Other	death
 c253035c	3472070b	a890d373e8e3bafbd1623eeb25dd6a7a	1	A	XP_032234174 DD Caspase structured	Reject	true	Variant	XP_032234174.1	DD	DD	Other	death
 c253035c	3472070b	a890d373e8e3bafbd1623eeb25dd6a7a	2	B	XP_032239936 DD structured	Reject	true	Variant	XP_032239936.1	DD	DD	Other	death
-3df1143c	13981306	e9ef8b4eb9f532acf84aad2823489b5c	1	A	XP_032234174 DD Caspase structured	Reject	false	Canonical	XP_032234174.1	DD	DD	Other	death
-3df1143c	13981306	e9ef8b4eb9f532acf84aad2823489b5c	2	B	XP_032241888 DD structured	Reject	false	Canonical	XP_032241888.1	DD	DD	Other	death
+3df1143c	13981306	e9ef8b4eb9f532acf84aad2823489b5c	1	A	XP_032234174 DD Caspase structured	Reject	true	Canonical	XP_032234174.1	DD	DD	Other	death
+3df1143c	13981306	e9ef8b4eb9f532acf84aad2823489b5c	2	B	XP_032241888 DD structured	Reject	true	Canonical	XP_032241888.1	DD	DD	Other	death
 2a21a6f8	9ef57601	cc40467f036cbcbf5e25af4cb50fd985	1	A	XP_032234174 DD Caspase structured	Reject	false	Canonical	XP_032234174.1	DD	DD	Other	death
 2a21a6f8	9ef57601	cc40467f036cbcbf5e25af4cb50fd985	2	B	XP_048575654 DD structured	Reject	false	Canonical	XP_048575654.1	DD	DD	Other	death
 ad48256a	0b128b06	d121383335e5e8e27c07075ac13eda8f	1	A	XP_032234174 DD Caspase structured	Reject	false	Canonical	XP_032234174.1	DD	DD	Other	death
@@ -1612,7 +1612,7 @@ bdd88d3f	015cfb3a	7253318dd4435c7a4feaff74704d4c80	2	B	XP_048578792 DD structure
 458eef8e	84330b41	36ef91a35f0072473edef0493ee30398	1	A	XP_032234174 DD Caspase structured	Reject	true	Variant	XP_032234174.1	DD	DD	Other	death
 458eef8e	84330b41	36ef91a35f0072473edef0493ee30398	2	B	XP_048590151 DD structured	Reject	true	Variant	XP_048590151.1	DD	DD	Other	death
 befd3dc1	adc82ac9	d24adb8bcd64564dad4f24a7f9edf321	1	A	XP_001625400 CARD structured longer	Medium	true	Variant	XP_001625400.1	CARD	CARD	Stretch	death
-befd3dc1	adc82ac9	d24adb8bcd64564dad4f24a7f9edf321	2	B	XP_001629506 DD structured	Medium	true	Variant	XP_001629506.2		DD	Stretch	death
+befd3dc1	adc82ac9	d24adb8bcd64564dad4f24a7f9edf321	2	B	XP_001629506 DD structured	Medium	true	Variant	XP_001629506.2	DD	DD	Stretch	death
 38b794f6	b40e5955	a32209c85bd80141dd78903f4039406a	1	A	XP_001625400 CARD structured longer	Reject	false	Variant	XP_001625400.1	CARD	CARD	Other	death
 38b794f6	b40e5955	a32209c85bd80141dd78903f4039406a	2	B	XP_001624845 CARD structured DD	Reject	false	Variant	XP_001624845.1	CARD1	CARD	Other	death
 810965cf	4b38bc52	6f8b33bcd3f0607cee7010cf988c1652	1	A	XP_001625400 CARD structured longer	Reject	true		XP_001625400.1	CARD	CARD	Other	death
@@ -1713,8 +1713,8 @@ da36fc45	12725c58	b75d8596f4b0ccd117558a6ef5961b41	2	B	XP_032239581 CARD structu
 2902b4b9	47ba480a	d64d051eec99a8b62ebf4977a77d1eec	2	B	XP_032239581 CARD structured FA58C longer	Reject	false	Canonical	XP_032239581.1	CARD	CARD	Other	death
 959a4f1b	f5b757c4	e2e0b6a7d6f72837a525c77c8276df5a	1	A	XP_032222781 CARD structured DD Caspase	Reject	false	Variant	XP_032222781.1	CARD	CARD	Other	death
 959a4f1b	f5b757c4	e2e0b6a7d6f72837a525c77c8276df5a	2	B	XP_032239581 CARD structured FA58C longer	Reject	false	Variant	XP_032239581.1	CARD	CARD	Other	death
-65b313db	c7065621	3986026a011c50c884bc7cf0af1f6184	1	A	XP_032223096 CARD structured	Reject	false	Canonical	XP_032223096.1	CARD	CARD	Other	death
-65b313db	c7065621	3986026a011c50c884bc7cf0af1f6184	2	B	XP_032239581 CARD structured FA58C longer	Reject	false	Canonical	XP_032239581.1	CARD	CARD	Other	death
+65b313db	c7065621	3986026a011c50c884bc7cf0af1f6184	1	A	XP_032223096 CARD structured	Reject	true	Canonical	XP_032223096.1	CARD	CARD	Other	death
+65b313db	c7065621	3986026a011c50c884bc7cf0af1f6184	2	B	XP_032239581 CARD structured FA58C longer	Reject	true	Canonical	XP_032239581.1	CARD	CARD	Other	death
 814927f3	ca35d17c	bc4a6e41fa7c036282425111ab8bb220	1	A	XP_032230667 CARD structured	Reject	false	Variant	XP_032230667.1	CARD	CARD	Other	death
 814927f3	ca35d17c	bc4a6e41fa7c036282425111ab8bb220	2	B	XP_032239581 CARD structured FA58C longer	Reject	false	Variant	XP_032239581.1	CARD	CARD	Other	death
 72318791	ef07bc3e	9eccf113e34903aa66cdbd83c8e16ae9	1	A	XP_032241932 CARD structured MDA5	Reject	false	Variant	XP_032241932.1	CARD	CARD	Other	death
@@ -1761,6 +1761,80 @@ e17422e2	f3478df4	ed3cc57019a0fa428400d0a0f1e56090	2	B	XP_032241932 CARD structu
 7ec670f9	5431aa8a	0f29c41dbff07ad7962a919f26b47d7c	2	B	XP_048581338 CARD structured PDZ GK	Reject	true	Atypical	XP_048581338.1	CARD	CARD	Other	death
 882fe9bc	b07a34de	356b4ac5f03d7c1038d0fca1e15c6b58	1	A	XP_001624845 CARD2 structured DD	Reject	true	Variant	XP_001624845.1	CARD2	CARD	Other	death
 882fe9bc	b07a34de	356b4ac5f03d7c1038d0fca1e15c6b58	2	B	XP_048587742 CARD structured	Reject	true	Variant	XP_048587742.1	CARD	CARD	Other	death
+88073f12	bf228968	0eecbb1362c5e35a4e9a22de2afe7ff8	1	A	zhou_005_ANKDD1A DD structured	Low	true	Variant	NP_874362.3	DD	DD	Stretch	death
+88073f12	bf228968	0eecbb1362c5e35a4e9a22de2afe7ff8	2	B	zhou_043_DAPK1 DD structured	Low	true	Variant	NP_004929.2	DD	DD	Stretch	death
+b34dcaa3	13291903	1bc8029e3d483cd5588c4e30a4622b80	1	A	zhou_005_ANKDD1A DD structured	Reject	true	Variant	NP_874362.3	DD	DD	Other	death
+b34dcaa3	13291903	1bc8029e3d483cd5588c4e30a4622b80	2	B	zhou_047_DTHD1 DD structured	Reject	true	Variant	NP_001164171.2	DD	DD	Other	death
+0b3286a1	7900ad28	513e5fe774ffc13019425e19c6bb77d6	1	A	zhou_005_ANKDD1A DD structured	Reject	true	Canonical	NP_874362.3	DD	DD	Other	death
+0b3286a1	7900ad28	513e5fe774ffc13019425e19c6bb77d6	2	B	zhou_058_IRAK1 DD structured	Reject	true	Canonical	NP_001560.2	DD	DD	Other	death
+3ea119a7	1e79609d	aea4d07aebf4d95d231014e60336f5f5	1	A	zhou_005_ANKDD1A DD structured	Reject	false		NP_874362.3	DD	DD	Other	death
+3ea119a7	1e79609d	aea4d07aebf4d95d231014e60336f5f5	2	B	zhou_103_RIPK1 DD structured C-term stable	Reject	false		NP_003795.2	DD	DD	Other	death
+9ef4e999	5d2b0fe1	5434b24f1eec75acac990a1e12842aea	1	A	zhou_005_ANKDD1A DD structured	Reject	false	Variant	NP_874362.3	DD	DD	Other	death
+9ef4e999	5d2b0fe1	5434b24f1eec75acac990a1e12842aea	2	B	zhou_108_TNFRSF1A DD structured	Reject	false	Variant	NP_001056.1	DD	DD	Other	death
+8c7eff33	315fcd74	3a075e75e0e223b26e0f00168fcd663b	1	A	zhou_005_ANKDD1A DD structured	Reject	false	Variant	NP_874362.3	DD	DD	Other	death
+8c7eff33	315fcd74	3a075e75e0e223b26e0f00168fcd663b	2	B	zhou_110_TNFRSF25 DD structured	Reject	false	Variant	NP_003781.1	DD	DD	Other	death
+d5d7aaaf	d0844107	822f7c400f7a3971e11279b993e80284	1	A	zhou_043_DAPK1 DD structured	Reject	true	Canonical	NP_004929.2	DD	DD	Other	death
+d5d7aaaf	d0844107	822f7c400f7a3971e11279b993e80284	2	B	zhou_050_FADD DD structured	Reject	true	Canonical	NP_003815.1	DD	DD	Other	death
+d12946ba	0bc5f71d	1129922cd84f7b05c67103ebcdefb4c4	1	A	zhou_043_DAPK1 DD structured	Reject	true	Canonical	NP_004929.2	DD	DD	Other	death
+d12946ba	0bc5f71d	1129922cd84f7b05c67103ebcdefb4c4	2	B	zhou_058_IRAK1 DD structured	Reject	true	Canonical	NP_001560.2	DD	DD	Other	death
+89a18bce	63afd977	4c40b23038daffc5fab361ff739b7271	1	A	zhou_043_DAPK1 DD structured	Reject	false		NP_004929.2	DD	DD	Other	death
+89a18bce	63afd977	4c40b23038daffc5fab361ff739b7271	2	B	NP_002459.3 DD structured short	Reject	false		NP_002459.3	DD	DD	Other	death
+ee3eb447	597a5052	9494186841dc2e1b91e36c46f91e5f1b	1	A	zhou_047_DTHD1 DD structured	High	true	Variant	NP_001164171.2	DD	DD	Likely	death
+ee3eb447	597a5052	9494186841dc2e1b91e36c46f91e5f1b	2	B	zhou_050_FADD DD structured	High	true	Variant	NP_003815.1	DD	DD	Likely	death
+a0fedfc8	5dff6d29	0e07a54847e052c96a12ed6f31e1e1a4	1	A	zhou_047_DTHD1 DD structured	Reject	true	Variant	NP_001164171.2	DD	DD	Other	death
+a0fedfc8	5dff6d29	0e07a54847e052c96a12ed6f31e1e1a4	2	B	zhou_058_IRAK1 DD structured	Reject	true	Variant	NP_001560.2	DD	DD	Other	death
+b029efa1	027e2cf4	098c61070e45fceb70884ca30502d780	1	A	zhou_047_DTHD1 DD structured	Reject	true	Variant	NP_001164171.2	DD	DD	Other	death
+b029efa1	027e2cf4	098c61070e45fceb70884ca30502d780	2	B	NP_001561.3 DD structured	Reject	true	Variant	NP_001561.3	DD	DD	Other	death
+7a21423d	9e8c37fa	1d2b692699969798a4761ca57b4cbbfa	1	A	zhou_047_DTHD1 DD structured	Reject	true	Atypical	NP_001164171.2	DD	DD	Other	death
+7a21423d	9e8c37fa	1d2b692699969798a4761ca57b4cbbfa	2	B	NP_002459.3 DD structured short	Reject	true	Atypical	NP_002459.3	DD	DD	Other	death
+5f3ddd46	f8dbe90b	0bbc8e6f476b4e9d6ad11189babfec76	1	A	zhou_047_DTHD1 DD structured	Reject	true		NP_001164171.2	DD	DD	Other	death
+5f3ddd46	f8dbe90b	0bbc8e6f476b4e9d6ad11189babfec76	2	B	zhou_111_TRADD DD structured	Reject	true		NP_003780.1	DD	DD	Other	death
+d8ac18a4	94dd837e	bad2f4dad2b04ed2fe4918ee926d7468	1	A	zhou_049_EDARADD DD structured	Reject	true		NP_665860.2	DD	DD	Other	death
+d8ac18a4	94dd837e	bad2f4dad2b04ed2fe4918ee926d7468	2	B	zhou_058_IRAK1 DD structured	Reject	true		NP_001560.2	DD	DD	Other	death
+97ff4b19	7341ec80	6c4e19aa85070829d599b4a1404bf9c6	1	A	zhou_049_EDARADD DD structured	Reject	false		NP_665860.2	DD	DD	Other	death
+97ff4b19	7341ec80	6c4e19aa85070829d599b4a1404bf9c6	2	B	zhou_103_RIPK1 DD structured C-term stable	Reject	false		NP_003795.2	DD	DD	Other	death
+380fd035	222d12f2	42ba26917c21ffc6c0710e3fe8a807c5	1	A	zhou_050_FADD DD structured	Reject	true	Canonical	NP_003815.1	DD	DD	Other	death
+380fd035	222d12f2	42ba26917c21ffc6c0710e3fe8a807c5	2	B	NP_057207.2 DD structured	Reject	true	Canonical	NP_057207.2	DD	DD	Other	death
+ea0d53eb	542b6e2b	017203e1615b68344745c576e4d9a708	1	A	zhou_050_FADD DD structured	Reject	true		NP_003815.1	DD	DD	Other	death
+ea0d53eb	542b6e2b	017203e1615b68344745c576e4d9a708	2	B	zhou_103_RIPK1 DD structured C-term stable	Reject	true		NP_003795.2	DD	DD	Other	death
+e5d673ea	b9e19877	807e183c762be2e777afca4eeab1f9e5	1	A	zhou_050_FADD DD structured	Reject	false	Canonical	NP_003815.1	DD	DD	Other	death
+e5d673ea	b9e19877	807e183c762be2e777afca4eeab1f9e5	2	B	zhou_110_TNFRSF25 DD structured	Reject	false	Canonical	NP_003781.1	DD	DD	Other	death
+8d0b577a	026d219f	86d0acf6de70eb807aeb2f2b09e9c5c4	1	A	zhou_050_FADD DD structured	Reject	false	Canonical	NP_003815.1	DD	DD	Other	death
+8d0b577a	026d219f	86d0acf6de70eb807aeb2f2b09e9c5c4	2	B	zhou_111_TRADD DD structured	Reject	false	Canonical	NP_003780.1	DD	DD	Other	death
+191646ea	07c8dccc	a4a218c21d53430b49471e8de0cc2118	1	A	zhou_058_IRAK1 DD structured	Reject	true	Canonical	NP_001560.2	DD	DD	Other	death
+191646ea	07c8dccc	a4a218c21d53430b49471e8de0cc2118	2	B	NP_001561.3 DD structured	Reject	true	Canonical	NP_001561.3	DD	DD	Other	death
+5fe4516f	8d31a1dc	3f00e399ec91235a48a77c7622846141	1	A	zhou_058_IRAK1 DD structured	Reject	true	Canonical	NP_001560.2	DD	DD	Other	death
+5fe4516f	8d31a1dc	3f00e399ec91235a48a77c7622846141	2	B	NP_057207.2 DD structured	Reject	true	Canonical	NP_057207.2	DD	DD	Other	death
+0736e3a8	7da0d9be	b0de777994d6cb704017b609bbcf826d	1	A	zhou_058_IRAK1 DD structured	Reject	true	Variant	NP_001560.2	DD	DD	Other	death
+0736e3a8	7da0d9be	b0de777994d6cb704017b609bbcf826d	2	B	NP_002459.3 DD structured short	Reject	true	Variant	NP_002459.3	DD	DD	Other	death
+5eac877a	65a717d9	2b977d916c7b876ce4bccb985c0dccfb	1	A	zhou_058_IRAK1 DD structured	Reject	true	Variant	NP_001560.2	DD	DD	Other	death
+5eac877a	65a717d9	2b977d916c7b876ce4bccb985c0dccfb	2	B	zhou_111_TRADD DD structured	Reject	true	Variant	NP_003780.1	DD	DD	Other	death
+a0b79be7	3c8da8ee	a4a0610e34a8857b728a322ddd86489c	1	A	NP_001561.3 DD structured	Reject	false	Canonical	NP_001561.3	DD	DD	Other	death
+a0b79be7	3c8da8ee	a4a0610e34a8857b728a322ddd86489c	2	B	zhou_108_TNFRSF1A DD structured	Reject	false	Canonical	NP_001056.1	DD	DD	Other	death
+774a13b7	5c680396	136dcef52324f78c4c8b8bb8939ca573	1	A	NP_002459.3 DD structured short	Reject	true		NP_002459.3	DD	DD	Other	death
+774a13b7	5c680396	136dcef52324f78c4c8b8bb8939ca573	2	B	zhou_103_RIPK1 DD structured C-term stable	Reject	true		NP_003795.2	DD	DD	Other	death
+176884b7	8c98272a	956a86cc005350e35334e6ea952b33aa	1	A	NP_002459.3 DD structured short	Reject	true		NP_002459.3	DD	DD	Other	death
+176884b7	8c98272a	956a86cc005350e35334e6ea952b33aa	2	B	zhou_111_TRADD DD structured	Reject	true		NP_003780.1	DD	DD	Other	death
+3184b442	a3f7e064	5283f8c6fbe6775cab90f4365ca48fde	1	A	zhou_103_RIPK1 DD structured C-term stable	Reject	false		NP_003795.2	DD	DD	Other	death
+3184b442	a3f7e064	5283f8c6fbe6775cab90f4365ca48fde	2	B	zhou_108_TNFRSF1A DD structured	Reject	false		NP_001056.1	DD	DD	Other	death
+f0d34eef	492d9f79	43bf7bc0fa62313c4f1f674178112bc1	1	A	zhou_103_RIPK1 DD structured C-term stable	Reject	false		NP_003795.2	DD	DD	Other	death
+f0d34eef	492d9f79	43bf7bc0fa62313c4f1f674178112bc1	2	B	zhou_110_TNFRSF25 DD structured	Reject	false		NP_003781.1	DD	DD	Other	death
+118d0497	6f8c7266	8c78ce12228c3bbeee20b842077198fb	1	A	zhou_103_RIPK1 DD structured C-term stable	Reject	false		NP_003795.2	DD	DD	Other	death
+118d0497	6f8c7266	8c78ce12228c3bbeee20b842077198fb	2	B	zhou_111_TRADD DD structured	Reject	false		NP_003780.1	DD	DD	Other	death
+f4d173eb	c5d0b3ab	00ee5004556c07498851f95a5559771b	1	A	zhou_042_CRADD DD structured	High	false	Canonical	NP_003796.1	DD	DD	Maybe	death
+f4d173eb	c5d0b3ab	00ee5004556c07498851f95a5559771b	2	B	zhou_095_PIDD1 DD structured	High	false	Canonical	NP_665893.2	DD	DD	Maybe	death
+51008b0e	d8ed19e2	40d083975e9b935122a76a755ad69b41	1	A	zhou_043_DAPK1 DD structured	Reject	false	Variant	NP_004929.2	DD	DD	Other	death
+51008b0e	d8ed19e2	40d083975e9b935122a76a755ad69b41	2	B	zhou_108_TNFRSF1A DD structured	Reject	false	Variant	NP_001056.1	DD	DD	Other	death
+b3d98094	ca01fc7c	2b4e3a306b46690c92a29c30bfc3b2b6	1	A	zhou_050_FADD DD structured	Reject	false	Variant	NP_003815.1	DD	DD	Other	death
+b3d98094	ca01fc7c	2b4e3a306b46690c92a29c30bfc3b2b6	2	B	zhou_053_FAS DD structured	Reject	false	Variant	NP_000034.1	DD	DD	Other	death
+96ea636c	b87cc227	125cef1a031372426a47d187eb0ad55b	1	A	NP_001561.3 DD structured	Reject	true	Canonical	NP_001561.3	DD	DD	Other	death
+96ea636c	b87cc227	125cef1a031372426a47d187eb0ad55b	2	B	zhou_111_TRADD DD structured	Reject	true	Canonical	NP_003780.1	DD	DD	Other	death
+e32c7c4d	74a6fbed	b845e0103e323de56b2add1bbfc95548	1	A	zhou_070_NGFR DD structured	Reject	false	Variant	NP_002498.1	DD	DD	Other	death
+e32c7c4d	74a6fbed	b845e0103e323de56b2add1bbfc95548	2	B	zhou_070_NGFR DD structured	Reject	false	Variant	NP_002498.1	DD	DD	Other	death
+ceb9213b	3f911611	6a826bcb8d8374ebc3448a219a49ee79	1	A	zhou_108_TNFRSF1A DD structured	Medium	false	Canonical	NP_001056.1	DD	DD	Stretch	death
+ceb9213b	3f911611	6a826bcb8d8374ebc3448a219a49ee79	2	B	zhou_111_TRADD DD structured	Medium	false	Canonical	NP_003780.1	DD	DD	Stretch	death
+f850f974	3c82aee6	4a8b0d0b47b2881d946d9274d2cdd88e	1	A	zhou_110_TNFRSF25 DD structured	Reject	false	Variant	NP_003781.1	DD	DD	Other	death
+f850f974	3c82aee6	4a8b0d0b47b2881d946d9274d2cdd88e	2	B	zhou_111_TRADD DD structured	Reject	false	Variant	NP_003780.1	DD	DD	Other	death
 17ff165e	1030bde1	6f2065410f64e7455be608a9382c03f5	1	A	Nv XP_032221863 coil_MATH	High	true	Atypical	XP_032221863.1	MATH	TRAF_MATH	Stretch	traf_slim
 17ff165e	1030bde1	6f2065410f64e7455be608a9382c03f5	2	D	Nv XP_001639077 motif iso	High	true	Atypical	XP_001639077.1	~~QEKAKEST~~	SLIM	Stretch	traf_slim
 17ff165e	1030bde1	c9fb8521ea2b182a767c5d5050d12be9	1	A	Nv XP_032221863 coil_MATH	NULL	false		XP_032221863.1	MATH	TRAF_MATH	Other	traf_slim
