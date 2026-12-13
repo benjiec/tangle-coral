@@ -71,13 +71,3 @@ tangle-py summarize_interactome.py \
 cut -f 10 interactome.tsv | tail -n +2 |\
   tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ../dd/protein_pfam.tsv > protein_pfam_interactome.tsv
 
-
-
-cut -f 1 sequence_zhou.tsv | grep -v Sequence\ Name |\
-  sieve-py ~/git/tangle/sieve/scripts/alphafold-find.py \
-    ../af_manifest.tsv - \
-    --cross --max-chains 2 --max-unique-inputs 2 --highest |\
-  sieve-py ~/git/tangle/sieve/scripts/alphafold-interface.py - \
-    --domain-file sequence_zhou.tsv \
-    --manifest ../af_manifest.tsv \
-    --output interactome_zhou.tsv

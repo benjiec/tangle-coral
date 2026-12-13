@@ -76,6 +76,23 @@ XP_032232352.1	disks large homolog 5 isoform X1
 XP_032241932.1	probable ATP-dependent RNA helicase DDX58 isoform X1
 XP_048581338.1	tight junction protein ZO-1 isoform X1
 XP_001629506.2	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog
+NP_004929.2	death-associated protein kinase 1
+NP_001056.1	tumor necrosis factor receptor superfamily member 1A isoform 1 precursor
+NP_003795.2	receptor-interacting serine/threonine-protein kinase 1 isoform 1
+NP_003795.2	receptor-interacting serine/threonine-protein kinase 1 isoform 1
+NP_665893.2	p53-induced death domain-containing protein 1 isoform 1
+NP_003796.1	death domain-containing protein CRADD isoform 1
+NP_001560.2	interleukin-1 receptor-associated kinase 1 isoform 1
+NP_001164171.2	death domain-containing protein 1 isoform 1
+NP_003780.1	tumor necrosis factor receptor type 1-associated DEATH domain protein
+NP_003781.1	tumor necrosis factor receptor superfamily member 25 isoform 2 precursor
+NP_874362.3	ankyrin repeat and death domain-containing protein 1A
+NP_002498.1	tumor necrosis factor receptor superfamily member 16 precursor
+NP_003815.1	FAS-associated death domain protein
+NP_000034.1	tumor necrosis factor receptor superfamily member 6 isoform 1 precursor
+NP_665860.2	ectodysplasin-A receptor-associated adapter protein isoform A
+NP_665893.2	p53-induced death domain-containing protein 1 isoform 1
+accession_id	protein_name
 NP_003291.2	TNF receptor-associated factor 3 isoform 1
 NP_004610.1	TNF receptor-associated factor 5 isoform b
 NP_004611.1	TNF receptor-associated factor 6
@@ -121,6 +138,7 @@ XP_001623880.2	uncharacterized protein LOC5502719 isoform X1
 XP_032219877.2	uncharacterized protein LOC5519167 isoform X3
 XP_032219877.2	uncharacterized protein LOC5519167 isoform X3
 XP_032233355.1	uncharacterized protein LOC5508685 isoform X2
+accession_id	protein_name
 XP_032222159.1	myeloid differentiation primary response protein MyD88 isoform X1
 XP_032229189.1	uncharacterized protein LOC5504951
 XP_001631379.1	uncharacterized protein LOC5510928
@@ -151,6 +169,7 @@ NP_002459.3	myeloid differentiation primary response protein MyD88 isoform 2
 NP_683708.1	toll/interleukin-1 receptor domain-containing adapter protein isoform b
 NP_067681.1	TIR domain-containing adapter molecule 2
 NP_002173.1	interleukin-1 receptor accessory protein isoform 1 precursor
+accession_id	protein_name
 NP_003339.1	ubiquitin-conjugating enzyme E2 N
 NP_004611.1	TNF receptor-associated factor 6
 NP_066961.2	TNF receptor-associated factor 2
@@ -159,7 +178,9 @@ XP_001623427.1	ubiquitin-conjugating enzyme E2 N
 XP_032221863.1	TNF receptor-associated factor 6 isoform X1
 XP_032235505.1	TNF receptor-associated factor 3 isoform X3
 XP_032229228.1	E3 ubiquitin-protein ligase pellino homolog 2
+accession_id	protein_name
 XP_001630637.1	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
 XP_032227830.1	polyubiquitin-C isoform X2
+accession_id	protein_name
 XP_001630637.1	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
 XP_001639207.2	mitogen-activated protein kinase kinase kinase 7
