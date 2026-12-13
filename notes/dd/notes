@@ -18,6 +18,5 @@ docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/dd.faa 
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py dd_cluster.tsv dd_cluster.tsv.h
 mv dd_cluster.tsv.h dd_cluster.tsv
 
-
-sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py nv_dth.3line - > sequence_deeptm.tsv
 tangle-py ../traf6/motifs.py res-pf00531.faa sequence_motifs.tsv
+sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py nv_dth.3line - > sequence_deeptm.tsv
