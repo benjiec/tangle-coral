@@ -6,7 +6,7 @@ sieve-py ~/git/tangle/sieve/scripts/pfam-find-matches.py PF01335 \
 
 tangle-py ../traf6/motifs.py res-pf01335.faa candidate_motifs.tsv
 
-sieve-py ~/git/tangle/sieve/scripts/detected-extract-region.py res-pf01335.faa protein_pfam.tsv PF01335 1 2 ded.faa --domain-only
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py res-pf01335.faa protein_pfam.tsv PF01335 1 2 ded.faa --domain-only
 
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/res-pf01335.faa /work/candidate /tmp
 echo "Cluster Repr\tCluster Member" | cat - candidate_cluster.tsv > candidate_cluster.tsv.h

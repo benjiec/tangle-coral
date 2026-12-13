@@ -1,5 +1,5 @@
 
-sieve-py ~/git/tangle/sieve/scripts/merge-cluster-tsvs.py --output clusters.tsv clusters/*.tsv --cluster-fasta clusters/*_all_seqs.fasta
+tangle-py ~/git/tangle/tangle/scripts/merge-cluster-tsvs.py --output clusters.tsv clusters/*.tsv --cluster-fasta clusters/*_all_seqs.fasta
 
 cut -f 1 sequence_death.tsv | grep -v Sequence\ Name |\
   sieve-py ~/git/tangle/sieve/scripts/alphafold-find.py \

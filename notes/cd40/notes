@@ -25,9 +25,9 @@ sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth3.3line - | grep -v
 sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth4.3line - | grep -v detection_method >> candidate_deeptm.tsv
 
 # get inside sequence
-sieve-py ~/git/tangle/sieve/scripts/detected-extract-region.py \
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py \
   res-pf00020.faa candidate_deeptm.tsv inside 1 1 candidate_inside.faa
-sieve-py ~/git/tangle/sieve/scripts/detected-extract-region.py \
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py \
   res-pf00020_hs.faa candidate_deeptm.tsv inside 1 1 candidate_inside_hs.faa
 cat candidate_inside.faa candidate_inside_hs.faa > z
 mv z candidate_inside.faa

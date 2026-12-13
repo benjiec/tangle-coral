@@ -25,8 +25,8 @@ mv res-card.faa.u res-card.faa
 
 tangle-py ../traf6/motifs.py res-card.faa candidate_motifs.tsv
 
-sieve-py ~/git/tangle/sieve/scripts/detected-extract-region.py res-card.faa protein_pfam.tsv PF00619 1 2 card_00619.faa --domain-only
-sieve-py ~/git/tangle/sieve/scripts/detected-extract-region.py res-card.faa protein_pfam.tsv PF16739 1 2 card_16739.faa --domain-only
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py res-card.faa protein_pfam.tsv PF00619 1 2 card_00619.faa --domain-only
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py res-card.faa protein_pfam.tsv PF16739 1 2 card_16739.faa --domain-only
 cat card_00619.faa card_16739.faa > card.faa
 rm card_00619.faa card_16739.faa
 
