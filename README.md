@@ -611,7 +611,6 @@ files
   * `sequence_ko.tsv`
   * `sequence_pfam.tsv`
   * `sequence_fs.tsv`
-  * `sequence_3di_ko.tsv`
   * `transcript_genes.tsv`
   * `gene_counts.tsv.gz`
   * `transcript_counts.tsv.gz`
@@ -634,9 +633,6 @@ tangle-py tangle/scripts/bq-schema.py \
   tangle.detected
 tangle-py tangle/scripts/bq-schema.py \
   --check `tangle-py tangle/scripts/defaults.py -m area_experiment PM34593802`/sequence_fs.tsv \
-  tangle.detected
-tangle-py tangle/scripts/bq-schema.py \
-  --check `tangle-py tangle/scripts/defaults.py -m area_experiment PM34593802`/sequence_3di_ko.tsv \
   tangle.detected
 tangle-py tangle/scripts/bq-schema.py \
   --check `tangle-py tangle/scripts/defaults.py -m area_experiment PM34593802`/gene_counts.tsv.gz \
@@ -702,14 +698,6 @@ bq load \
   tangle_coral.experiment_detected \
   `tangle-py tangle/scripts/defaults.py -m area_experiment PM34593802`/sequence_fs.tsv \
   ./tangle_detected.schema.json
-
-bq load \
-  --source_format=CSV \
-  --field_delimiter='\t' \
-  --skip_leading_rows=1 \
-  tangle_coral.experiment_detected \
-  `tangle-py tangle/scripts/defaults.py -m area_experiment PM34593802`/sequence_3di_ko.tsv \
-  ./tangle_detected.schema.json 
 
 bq load \
   --source_format=CSV \

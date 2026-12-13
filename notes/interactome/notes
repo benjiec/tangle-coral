@@ -73,24 +73,11 @@ cut -f 10 interactome.tsv | tail -n +2 |\
 
 
 
-# generating list of folds with interested sequence, collapse by rmsd
-sieve-py ~/git/tangle/sieve/scripts/alphafold-domain-poses.py \
-  --manifest ../af_manifest.tsv \
-  --domain-file sequence_death.tsv \
-  --domain DD \
-  --rmsd-cutoff 1.5 \
-  --output nv_dd_pose_manifest.tsv
-
-# generating list of DD sequences that align to various chains of 3mop
-sieve-py ~/git/tangle/sieve/scripts/alphafold-align-reference.py \
-    --manifest nv_dd_pose_manifest.tsv \
-    --reference 3mop/3mop-source.cif.gz \
-    --output 3mop/nv-dd-alignments.tsv
-
-# generating pairs of DD sequences that can come together under 3mop
-sieve-py ~/git/tangle/sieve/scripts/alphafold-pair-reference.py \
-  --alignments 3mop/nv-dd-alignments.tsv \
-  --reference 3mop/3mop-source.cif.gz \
-  --output 3mop/nv-dd-pair-placements.tsv
-
-
+cut -f 1 sequence_zhou.tsv | grep -v Sequence\ Name |\
+  sieve-py ~/git/tangle/sieve/scripts/alphafold-find.py \
+    ../af_manifest.tsv - \
+    --cross --max-chains 2 --max-unique-inputs 2 --highest |\
+  sieve-py ~/git/tangle/sieve/scripts/alphafold-interface.py - \
+    --domain-file sequence_zhou.tsv \
+    --manifest ../af_manifest.tsv \
+    --output interactome_zhou.tsv

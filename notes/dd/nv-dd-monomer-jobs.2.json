@@ -1,0 +1,58 @@
+[
+  {
+    "name": "XP_048578792 DD monomer",
+    "modelSeeds": [],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "VGIEDIACILTTSHKPEAWKSVARCLTKETLIESCVHDYRDTLEQCTQVLLAWTRKEGRGATLRRVFNALRRCQERQKMPEVAYSHIYEKLARFVTG",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "XP_048590151 DD monomer",
+    "modelSeeds": [],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ISEELLVTVSGLIGERDWKPLAVQLGICDDVIQAASLRYPNRSREQLYHVMRQWNAGPGASKQNLVNALKKCGFTETASSISQRQMSQQ",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "XP_001639065 DD monomer",
+    "modelSeeds": [],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "RPTVDDMSLLAREVGSLWKRLGRALGLDEPELEQLEADKTQLYERCYGVLKRWTEIQASAATYESLGRALLHATVMKRDLYLEFC",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "XP_001629506 DD monomer",
+    "modelSeeds": [],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "PYSIIHKLSAMLDDPYNRTLNWQGLISVMPEGSYSQLQVSQFGLAAMRMGGSPTECLLQDMRTKCRTVKQLVSYLELMEHSEALELLK",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]
