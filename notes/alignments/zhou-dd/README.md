@@ -44,6 +44,20 @@ To run all templates at once, pass a directory of `*.cif.gz` references as `--re
 4. Count each assay pair once. A passing assay positive is a TP and a passing assay negative is an FP. A pair with no qualifying placement is a screen negative. Report how many pairs had any placement before filtering, since a screen negative can reflect missing coverage.
 5. Report the seven structure-backed controls separately. For pose recovery, compare the placement with contacts in the cognate PDB interface. An assay-positive pair may still be retrieved by placement on a template from a different pair.
 
+## Expanded reference search with monomer and multimer poses
+
+The regenerated `zhou_dd_multimer_pairs.tsv` uses **46 query poses** (18 monomer folds and 28 chains extracted from multimer folds) and **15 experimental references**, with 70% minimum Cα coverage and 3.0 Å maximum alignment RMSD. It contains **39,036 placement rows** from 14 references. Across **645 reference chain pairs**, the total placement counts and the counts of placements recovering at least one reference contact matched the earlier runs for individual PDBs. The clash-free and backbone-clear counts among those recovering a contact matched as well.
+
+After excluding placements that used chains from an AF job of the test pair, **11 of 18 assay positives, 5 of 18 assay negatives, and all 7 structure-backed controls** had placement rows before geometry filtering. The placement filters above reproduced the earlier pair-level results.
+
+| Maximum overlap | TP | FP | FN | TN | Structure-backed controls passing |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 0.8 Å | 9 | 1 | 9 | 17 | 5/7 |
+| 1.0 Å (strict) | 9 | 2 | 9 | 16 | 5/7 |
+| 2.0 Å (relaxed) | 11 | 3 | 7 | 15 | 6/7 |
+
+At 1.0 Å, the false positives were DTHD1–TRADD and FADD–TNFRSF25. At 2.0 Å, the additional true positives were IRAK1–IRAK2 and IRAK1–IRAK4, the additional false positive was DTHD1–FADD, and the additional structure-backed control was p75NTR–p75NTR. Allowing chains from the test pair's own AF run also recovered MyD88–IRAK4 at 2.0 Å, bringing the controls to 7/7 with the same assay counts.
+
 ## Matched assay panel
 
 - **Positive.** Both orientations exceed 1,000 RLU. Of the 19 heterodimers meeting the raw-signal rule, 18 meet the construct-control rule below. Zhou's Table 1 cites prior association papers for 11 of the 18. Those citations vary in evidence type and can include full-protein or complex association.

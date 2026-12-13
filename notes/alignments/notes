@@ -1,34 +1,37 @@
 
+# Zhou-DD panel calibration
+
 sieve-py ~/git/tangle/sieve/scripts/alphafold-domain-poses.py \
   --manifest ../af_manifest.tsv \
   --domain-file sequence_zhou.tsv \
   --domain DD \
   --rmsd-cutoff 1.5 \
-  --output zhou_dd_multimer_manifest.tsv
+  --output zhou-dd/zhou_dd_multimer_manifest.tsv
 
 # generate zhou_dd_monomer_manifest.tsv manually from above
 
 sieve-py ~/git/tangle/sieve/scripts/alphafold-align-reference.py \
-  --manifest zhou_dd_multimer_manifest.tsv \
+  --manifest zhou-dd/zhou_dd_multimer_manifest.tsv \
   --reference ../pdb \
-  --output zhou_dd_multimer_alignments.tsv
+  --output zhou-dd/zhou_dd_multimer_alignments.tsv
 
 sieve-py ~/git/tangle/sieve/scripts/alphafold-pair-reference.py \
-  --alignments zhou_dd_multimer_alignments.tsv \
+  --alignments zhou-dd/zhou_dd_multimer_alignments.tsv \
   --reference ../pdb \
-  --output zhou_dd_multimer_pairs.tsv
+  --output zhou-dd/zhou_dd_multimer_pairs.tsv
 
 sieve-py ~/git/tangle/sieve/scripts/alphafold-align-reference.py \
-  --manifest zhou_dd_monomer_manifest.tsv \
+  --manifest zhou-dd/zhou_dd_monomer_manifest.tsv \
   --reference ../pdb \
-  --output zhou_dd_monomer_alignments.tsv
+  --output zhou-dd/zhou_dd_monomer_alignments.tsv
 
 sieve-py ~/git/tangle/sieve/scripts/alphafold-pair-reference.py \
-  --alignments zhou_dd_monomer_alignments.tsv \
+  --alignments zhou-dd/zhou_dd_monomer_alignments.tsv \
   --reference ../pdb \
-  --output zhou_dd_monomer_pairs.tsv
+  --output zhou-dd/zhou_dd_monomer_pairs.tsv
 
 
+# Nv DD search
 
 sieve-py ~/git/tangle/sieve/scripts/alphafold-domain-poses.py \
   --manifest ../af_manifest.tsv \
