@@ -17,11 +17,11 @@
     <preference name='ui.shelf.height' value='26' />
   </preferences>
   <datasources>
-    <datasource caption='candidate_cluster.tsv+ (Multiple Connections)' inline='true' name='federated.078l4cf02qne3x1elwm2318jvpf3' version='18.1'>
+    <datasource caption='sequences.tsv+ (Multiple Connections)' inline='true' name='federated.078l4cf02qne3x1elwm2318jvpf3' version='18.1'>
       <connection class='federated'>
         <named-connections>
-          <named-connection caption='candidate_cluster' name='textscan.0mfv4c50aqc07217eggdm05e8ce6'>
-            <connection class='textscan' directory='/Users/benjie/git/tangle/coral/notes/dd' filename='candidate_cluster.tsv' password='' server='' />
+          <named-connection caption='sequences' name='textscan.0mfv4c50aqc07217eggdm05e8ce6'>
+            <connection class='textscan' directory='/Users/benjie/git/tangle/coral/notes/dd' filename='sequence.tsv' password='' server='' />
           </named-connection>
           <named-connection caption='protein_pfam' name='textscan.0lm1k6x0i4zgq51gzdmlu16583s2'>
             <connection class='textscan' directory='/Volumes/Extreme_Pro/play/assets' filename='protein_pfam.tsv' password='' server='' />
@@ -37,7 +37,7 @@
               <column datatype='integer' name='sequence_length' ordinal='4' />
             </columns>
           </relation>
-          <relation connection='textscan.0mfv4c50aqc07217eggdm05e8ce6' name='dd_cluster.tsv' table='[dd_cluster#tsv]' type='table'>
+          <relation connection='textscan.0mfv4c50aqc07217eggdm05e8ce6' name='domain_cluster.tsv' table='[domain_cluster#tsv]' type='table'>
             <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
               <column datatype='string' name='Cluster Repr' ordinal='0' />
               <column datatype='string' name='Cluster Member' ordinal='1' />
@@ -166,8 +166,8 @@
         <cols>
           <map key='[Clan ID]' value='[Pfam-A.clans.tsv].[Clan ID]' />
           <map key='[Class]' value='[genomes.tsv].[Class]' />
-          <map key='[Cluster Member]' value='[dd_cluster.tsv].[Cluster Member]' />
-          <map key='[Cluster Repr (dd_cluster.tsv)]' value='[dd_cluster.tsv].[Cluster Repr]' />
+          <map key='[Cluster Member]' value='[domain_cluster.tsv].[Cluster Member]' />
+          <map key='[Cluster Repr (domain_cluster.tsv)]' value='[domain_cluster.tsv].[Cluster Repr]' />
           <map key='[Description]' value='[Pfam-A.clans.tsv].[Description]' />
           <map key='[Domain]' value='[genomes.tsv].[Domain]' />
           <map key='[Family]' value='[genomes.tsv].[Family]' />
@@ -181,7 +181,7 @@
           <map key='[Organism]' value='[genomes.tsv].[Organism]' />
           <map key='[Pfam ID]' value='[Pfam-A.clans.tsv].[Pfam ID]' />
           <map key='[Phylum]' value='[genomes.tsv].[Phylum]' />
-          <map key='[Protein Accession]' value='[dd_cluster.tsv].[Protein Accession]' />
+          <map key='[Protein Accession]' value='[domain_cluster.tsv].[Protein Accession]' />
           <map key='[Species]' value='[genomes.tsv].[Species]' />
           <map key='[Table Name]' value='[protein_pfam.tsv+].[Table Name]' />
           <map key='[TaxID]' value='[genomes.tsv].[TaxID]' />
@@ -249,7 +249,7 @@
           <metadata-record class='capability'>
             <remote-name />
             <remote-type>0</remote-type>
-            <parent-name>[dd_cluster.tsv]</parent-name>
+            <parent-name>[domain_cluster.tsv]</parent-name>
             <remote-alias />
             <aggregation>Count</aggregation>
             <contains-null>true</contains-null>
@@ -393,8 +393,8 @@
           <metadata-record class='column'>
             <remote-name>Cluster Repr</remote-name>
             <remote-type>129</remote-type>
-            <local-name>[Cluster Repr (dd_cluster.tsv)]</local-name>
-            <parent-name>[dd_cluster.tsv]</parent-name>
+            <local-name>[Cluster Repr (domain_cluster.tsv)]</local-name>
+            <parent-name>[domain_cluster.tsv]</parent-name>
             <remote-alias>Cluster Repr</remote-alias>
             <ordinal>5</ordinal>
             <local-type>string</local-type>
@@ -403,13 +403,13 @@
             <width>1073741823</width>
             <contains-null>true</contains-null>
             <collation flag='0' name='LEN_RUS' />
-            <object-id>[dd_cluster.tsv_72E1A03C1357420B81F5F1D8473BCAB3]</object-id>
+            <object-id>[domain_cluster.tsv_72E1A03C1357420B81F5F1D8473BCAB3]</object-id>
           </metadata-record>
           <metadata-record class='column'>
             <remote-name>Cluster Member</remote-name>
             <remote-type>129</remote-type>
             <local-name>[Cluster Member]</local-name>
-            <parent-name>[dd_cluster.tsv]</parent-name>
+            <parent-name>[domain_cluster.tsv]</parent-name>
             <remote-alias>Cluster Member</remote-alias>
             <ordinal>6</ordinal>
             <local-type>string</local-type>
@@ -418,13 +418,13 @@
             <width>1073741823</width>
             <contains-null>true</contains-null>
             <collation flag='0' name='LEN_RUS' />
-            <object-id>[dd_cluster.tsv_72E1A03C1357420B81F5F1D8473BCAB3]</object-id>
+            <object-id>[domain_cluster.tsv_72E1A03C1357420B81F5F1D8473BCAB3]</object-id>
           </metadata-record>
           <metadata-record class='column'>
             <remote-name>Protein Accession</remote-name>
             <remote-type>129</remote-type>
             <local-name>[Protein Accession]</local-name>
-            <parent-name>[dd_cluster.tsv]</parent-name>
+            <parent-name>[domain_cluster.tsv]</parent-name>
             <remote-alias>Protein Accession</remote-alias>
             <ordinal>7</ordinal>
             <local-type>string</local-type>
@@ -433,7 +433,7 @@
             <width>1073741823</width>
             <contains-null>true</contains-null>
             <collation flag='0' name='LEN_RUS' />
-            <object-id>[dd_cluster.tsv_72E1A03C1357420B81F5F1D8473BCAB3]</object-id>
+            <object-id>[domain_cluster.tsv_72E1A03C1357420B81F5F1D8473BCAB3]</object-id>
           </metadata-record>
           <metadata-record class='column'>
             <remote-name>detection_type</remote-name>
@@ -1230,7 +1230,7 @@
         <calculation class='tableau' formula='{FIXED [sequence_accession]: MAX([Organism])}' />
       </column>
       <column caption='Class1' datatype='string' name='[Class]' role='dimension' type='nominal' />
-      <column caption='Domain Cluster Repr' datatype='string' name='[Cluster Repr (dd_cluster.tsv)]' role='dimension' type='nominal' />
+      <column caption='Domain Cluster Repr' datatype='string' name='[Cluster Repr (domain_cluster.tsv)]' role='dimension' type='nominal' />
       <column caption='Description1' datatype='string' name='[Description]' role='dimension' type='nominal' />
       <column caption='Name11' datatype='string' name='[Name1]' role='dimension' type='nominal' />
       <column caption='Name21' datatype='string' name='[Name2]' role='dimension' type='nominal' />
@@ -1249,7 +1249,7 @@
         <calculation class='tableau' formula='{FIXED [sequence_accession]: MAX([Genome Accession])}' />
       </column>
       <column caption='Pfam-A.clans.tsv' datatype='table' name='[__tableau_internal_object_id__].[Pfam-A.clans.tsv_F39D84D00B06454791885F26D7662C7B]' role='measure' type='quantitative' />
-      <column caption='dd_cluster.tsv' datatype='table' name='[__tableau_internal_object_id__].[dd_cluster.tsv_72E1A03C1357420B81F5F1D8473BCAB3]' role='measure' type='quantitative' />
+      <column caption='domain_cluster.tsv' datatype='table' name='[__tableau_internal_object_id__].[domain_cluster.tsv_72E1A03C1357420B81F5F1D8473BCAB3]' role='measure' type='quantitative' />
       <column caption='genomes.tsv' datatype='table' name='[__tableau_internal_object_id__].[genomes.tsv_48CE9D86D796431C80CF5B770A5B91FB]' role='measure' type='quantitative' />
       <column caption='protein_ko_assigned.tsv' datatype='table' name='[__tableau_internal_object_id__].[protein_ko_assigned.tsv_F8F3666FB04641E3A8124D2F38DE266D]' role='measure' type='quantitative' />
       <column caption='protein_pfam.tsv' datatype='table' name='[__tableau_internal_object_id__].[protein_pfam.tsv_D571583CAAC6450EA332AFF540FF599C]' role='measure' type='quantitative' />
@@ -1946,9 +1946,9 @@
               </relation>
             </properties>
           </object>
-          <object caption='dd_cluster.tsv' id='dd_cluster.tsv_72E1A03C1357420B81F5F1D8473BCAB3'>
+          <object caption='domain_cluster.tsv' id='domain_cluster.tsv_72E1A03C1357420B81F5F1D8473BCAB3'>
             <properties context=''>
-              <relation connection='textscan.0mfv4c50aqc07217eggdm05e8ce6' name='dd_cluster.tsv' table='[dd_cluster#tsv]' type='table'>
+              <relation connection='textscan.0mfv4c50aqc07217eggdm05e8ce6' name='domain_cluster.tsv' table='[domain_cluster#tsv]' type='table'>
                 <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
                   <column datatype='string' name='Cluster Repr' ordinal='0' />
                   <column datatype='string' name='Cluster Member' ordinal='1' />
@@ -2107,7 +2107,7 @@
               <expression op='[Protein Accession]' />
             </expression>
             <first-end-point object-id='sequences.tsv_F0CB8BAF95CF41E089013147DEF8A867' />
-            <second-end-point object-id='dd_cluster.tsv_72E1A03C1357420B81F5F1D8473BCAB3' />
+            <second-end-point object-id='domain_cluster.tsv_72E1A03C1357420B81F5F1D8473BCAB3' />
           </relationship>
           <relationship>
             <expression op='='>
@@ -2154,7 +2154,7 @@
       <table>
         <view>
           <datasources>
-            <datasource caption='candidate_cluster.tsv+ (Multiple Connections)' name='federated.078l4cf02qne3x1elwm2318jvpf3' />
+            <datasource caption='sequences.tsv+ (Multiple Connections)' name='federated.078l4cf02qne3x1elwm2318jvpf3' />
           </datasources>
           <datasource-dependencies datasource='federated.078l4cf02qne3x1elwm2318jvpf3'>
             <column caption='Feature Description' datatype='string' name='[Calculation_0808744380219393]' role='dimension' type='nominal'>
@@ -2170,7 +2170,7 @@
               <calculation class='tableau' formula='{FIXED [sequence_accession]: MAX([Organism])}' />
             </column>
             <column caption='Class1' datatype='string' name='[Class]' role='dimension' type='nominal' />
-            <column caption='Domain Cluster Repr' datatype='string' name='[Cluster Repr (dd_cluster.tsv)]' role='dimension' type='nominal' />
+            <column caption='Domain Cluster Repr' datatype='string' name='[Cluster Repr (domain_cluster.tsv)]' role='dimension' type='nominal' />
             <column caption='Description1' datatype='string' name='[Description]' role='dimension' type='nominal' />
             <column datatype='string' name='[Genome Accession]' role='dimension' type='nominal' />
             <column datatype='string' name='[Genus]' role='dimension' type='nominal' />
@@ -2193,7 +2193,7 @@
             <column-instance column='[Calculation_0808753332432898]' derivation='None' name='[none:Calculation_0808753332432898:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calculation_4407924460019712]' derivation='None' name='[none:Calculation_4407924460019712:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calculation_4407924494729225]' derivation='None' name='[none:Calculation_4407924494729225:nk]' pivot='key' type='nominal' />
-            <column-instance column='[Cluster Repr (dd_cluster.tsv)]' derivation='None' name='[none:Cluster Repr (dd_cluster.tsv):nk]' pivot='key' type='nominal' />
+            <column-instance column='[Cluster Repr (domain_cluster.tsv)]' derivation='None' name='[none:Cluster Repr (domain_cluster.tsv):nk]' pivot='key' type='nominal' />
             <column-instance column='[Taxa - Class (copy)_5263688543281152]' derivation='None' name='[none:Taxa - Class (copy)_5263688543281152:nk]' pivot='key' type='nominal' />
             <column-instance column='[Taxa - Genus (copy)_4407924494950411]' derivation='None' name='[none:Taxa - Genus (copy)_4407924494950411:nk]' pivot='key' type='nominal' />
             <column-instance column='[Taxa - Organism (copy)_4407924494876682]' derivation='None' name='[none:Taxa - Organism (copy)_4407924494876682:nk]' pivot='key' type='nominal' />
@@ -2246,7 +2246,7 @@
             </encodings>
           </pane>
         </panes>
-        <rows>([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr (dd_cluster.tsv):nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Genus (copy)_4407924494950411:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Class (copy)_5263688543281152:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Organism (copy)_4407924494876682:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Calculation_4407924494729225:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Organism (copy)_4560962859089921:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:sequence_accession:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:sequence_length:ok] / [federated.078l4cf02qne3x1elwm2318jvpf3].[none:target_database:nk]))))))))</rows>
+        <rows>([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr (domain_cluster.tsv):nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Genus (copy)_4407924494950411:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Class (copy)_5263688543281152:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Organism (copy)_4407924494876682:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Calculation_4407924494729225:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Organism (copy)_4560962859089921:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:sequence_accession:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:sequence_length:ok] / [federated.078l4cf02qne3x1elwm2318jvpf3].[none:target_database:nk]))))))))</rows>
         <cols>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:query_start:qk]</cols>
       </table>
       <simple-id uuid='{53F67784-93C1-499A-9511-4DCEA88C616B}' />
@@ -2255,7 +2255,7 @@
       <table>
         <view>
           <datasources>
-            <datasource caption='candidate_cluster.tsv+ (Multiple Connections)' name='federated.078l4cf02qne3x1elwm2318jvpf3' />
+            <datasource caption='sequences.tsv+ (Multiple Connections)' name='federated.078l4cf02qne3x1elwm2318jvpf3' />
           </datasources>
           <datasource-dependencies datasource='federated.078l4cf02qne3x1elwm2318jvpf3'>
             <column caption='Feature Description' datatype='string' name='[Calculation_0808744380219393]' role='dimension' type='nominal'>
@@ -2268,7 +2268,7 @@
               <calculation class='tableau' formula='{FIXED [sequence_accession]: MAX([Organism])}' />
             </column>
             <column caption='Class1' datatype='string' name='[Class]' role='dimension' type='nominal' />
-            <column caption='Domain Cluster Repr' datatype='string' name='[Cluster Repr (dd_cluster.tsv)]' role='dimension' type='nominal' />
+            <column caption='Domain Cluster Repr' datatype='string' name='[Cluster Repr (domain_cluster.tsv)]' role='dimension' type='nominal' />
             <column caption='Description1' datatype='string' name='[Description]' role='dimension' type='nominal' />
             <column datatype='string' name='[Genome Accession]' role='dimension' type='nominal' />
             <column datatype='string' name='[Genus]' role='dimension' type='nominal' />
@@ -2290,7 +2290,7 @@
             <column-instance column='[Calculation_0808744380219393]' derivation='None' name='[none:Calculation_0808744380219393:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calculation_4407924460019712]' derivation='None' name='[none:Calculation_4407924460019712:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calculation_4407924494729225]' derivation='None' name='[none:Calculation_4407924494729225:nk]' pivot='key' type='nominal' />
-            <column-instance column='[Cluster Repr (dd_cluster.tsv)]' derivation='None' name='[none:Cluster Repr (dd_cluster.tsv):nk]' pivot='key' type='nominal' />
+            <column-instance column='[Cluster Repr (domain_cluster.tsv)]' derivation='None' name='[none:Cluster Repr (domain_cluster.tsv):nk]' pivot='key' type='nominal' />
             <column-instance column='[Taxa - Class (copy)_5263688543281152]' derivation='None' name='[none:Taxa - Class (copy)_5263688543281152:nk]' pivot='key' type='nominal' />
             <column-instance column='[Taxa - Genus (copy)_4407924494950411]' derivation='None' name='[none:Taxa - Genus (copy)_4407924494950411:nk]' pivot='key' type='nominal' />
             <column-instance column='[Taxa - Organism (copy)_4407924494876682]' derivation='None' name='[none:Taxa - Organism (copy)_4407924494876682:nk]' pivot='key' type='nominal' />
@@ -2332,7 +2332,7 @@
             </encodings>
           </pane>
         </panes>
-        <rows>([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr (dd_cluster.tsv):nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Genus (copy)_4407924494950411:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Class (copy)_5263688543281152:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Organism (copy)_4407924494876682:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Calculation_4407924494729225:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Organism (copy)_4560962859089921:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:sequence_accession:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:sequence_length:ok] / [federated.078l4cf02qne3x1elwm2318jvpf3].[none:target_database:nk]))))))))</rows>
+        <rows>([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr (domain_cluster.tsv):nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Genus (copy)_4407924494950411:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Class (copy)_5263688543281152:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Organism (copy)_4407924494876682:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Calculation_4407924494729225:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:Taxa - Organism (copy)_4560962859089921:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:sequence_accession:nk] / ([federated.078l4cf02qne3x1elwm2318jvpf3].[none:sequence_length:ok] / [federated.078l4cf02qne3x1elwm2318jvpf3].[none:target_database:nk]))))))))</rows>
         <cols>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:query_start:qk]</cols>
       </table>
       <simple-id uuid='{0346DCF9-9D97-406F-BF2B-9C0E7BA3C717}' />
@@ -2377,10 +2377,10 @@
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Calculation_4407924490440709:qk]</field>
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Calculation_4407924494729225:nk]</field>
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Class:nk]</field>
-            <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Member (candidate_cluster.tsv):nk]</field>
+            <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Member (sequences.tsv):nk]</field>
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Member:nk]</field>
-            <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr (candidate_cluster.tsv):nk]</field>
-            <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr (dd_cluster.tsv):nk]</field>
+            <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr (sequences.tsv):nk]</field>
+            <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr (domain_cluster.tsv):nk]</field>
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr:nk]</field>
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Description:nk]</field>
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Domain:nk]</field>
@@ -2448,10 +2448,10 @@
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Calculation_4407924490440709:qk]</field>
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Calculation_4407924494729225:nk]</field>
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Class:nk]</field>
-            <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Member (candidate_cluster.tsv):nk]</field>
+            <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Member (sequences.tsv):nk]</field>
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Member:nk]</field>
-            <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr (candidate_cluster.tsv):nk]</field>
-            <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr (dd_cluster.tsv):nk]</field>
+            <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr (sequences.tsv):nk]</field>
+            <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr (domain_cluster.tsv):nk]</field>
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Cluster Repr:nk]</field>
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Description:nk]</field>
             <field>[federated.078l4cf02qne3x1elwm2318jvpf3].[none:Domain:nk]</field>
