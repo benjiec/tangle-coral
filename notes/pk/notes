@@ -15,7 +15,7 @@ tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py res-pf00069.faa --output 
 tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py res-pf00069.faa protein_pfam.tsv PF00069 1 4 pk.faa --domain-only
 
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/pk.faa /work/pk /tmp --min-seq-id 0.9 -c 0.9 --cov-mode 0
-tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py pk_cluster.tsv pk_cluster.tsv.h
-mv pk_cluster.tsv.h domain_cluster.tsv
+tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain PK pk_cluster.tsv domain_cluster.tsv
+rm pk_*
 
 tangle-py ../traf6/motifs.py res-pf00069.faa sequence_motifs.tsv

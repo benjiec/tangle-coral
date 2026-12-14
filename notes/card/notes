@@ -31,8 +31,8 @@ cat card_00619.faa card_16739.faa > card.faa
 rm card_00619.faa card_16739.faa
 
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/card.faa /work/card /tmp --min-seq-id 0.9 -c 0.9 --cov-mode 0
-tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py card_cluster.tsv card_cluster.tsv.h
-mv card_cluster.tsv.h domain_cluster.tsv
+tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain CARD card_cluster.tsv domain_cluster.tsv
+rm card_*
 
 tangle-py ../traf6/motifs.py res-card.faa sequence_motifs.tsv
 

@@ -12,9 +12,8 @@ tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py res-pf00020.faa --output 
 tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py res-pf00020.faa protein_pfam.tsv PF00020 1 4 tnfr.faa --domain-only
 
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/tnfr.faa /work/tnfr /tmp --min-seq-id 0.9 -c 0.9 --cov-mode 0
-tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py tnfr_cluster.tsv tnfr_cluster.tsv.h
-mv tnfr_cluster.tsv.h domain_cluster.tsv
-
+tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain TNFR tnfr_cluster.tsv domain_cluster.tsv
+rm tnfr_*
 
 sieve-py ../traf6/motifs.py res-pf00020.faa sequence_motifs.tsv
 
