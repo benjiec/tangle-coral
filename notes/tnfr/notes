@@ -7,7 +7,7 @@ tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py res-pf00020.faa 
 mv z res-pf00020.faa
 mv res-pf00020.faa sequences_all.faa
 
-tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ../sequences/protein_pfam.tsv PF00020 1 4 tnfr.faa --domain-only
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF00020 1 4 tnfr.faa --domain-only
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/tnfr.faa /work/tnfr /tmp
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain TNFR tnfr_cluster.tsv domain_cluster.tsv
 rm tnfr_*

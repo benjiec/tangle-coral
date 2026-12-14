@@ -23,8 +23,8 @@ cat res-pf00619_an.faa res-pf00619_hs.faa res-pf16739_an.faa res-pf16739_hs.faa 
 tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py sequences_all.faa sequences_all.faa.u
 mv sequences_all.faa.u sequences_all.faa
 
-tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ../sequences/protein_pfam.tsv PF00619 1 2 card_00619.faa --domain-only
-tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ../sequences/protein_pfam.tsv PF16739 1 2 card_16739.faa --domain-only
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF00619 1 2 card_00619.faa --domain-only
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF16739 1 2 card_16739.faa --domain-only
 cat card_00619.faa card_16739.faa > card.faa
 rm card_00619.faa card_16739.faa
 
