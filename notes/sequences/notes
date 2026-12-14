@@ -1,0 +1,46 @@
+dd
+
+tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py res-pf00531.faa --output sequences.tsv
+tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py res-pf00531.faa domain_cluster.tsv --protein > sequences_repr.faa
+tangle-py ../traf6/motifs.py sequences_all.faa sequence_motifs.tsv
+
+ded
+
+tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py res-pf01335.faa --output sequences.tsv
+tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py res-pf01335.faa domain_cluster.tsv --protein > sequences_repr.faa
+
+tangle-py ../traf6/motifs.py res-pf01335.faa sequence_motifs.tsv
+sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py nv_dth.3line - > sequence_deeptm.tsv
+
+card
+
+
+tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py res-card.faa --output sequences.tsv
+tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py res-card.faa domain_cluster.tsv --protein > sequences_repr.faa
+tangle-py ../traf6/motifs.py res-card.faa sequence_motifs.tsv
+
+tir
+
+tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py res-card.faa --output sequences.tsv
+tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py res-card.faa domain_cluster.tsv --protein > sequences_repr.faa
+tangle-py ../traf6/motifs.py res-card.faa sequence_motifs.tsv
+
+pk
+
+tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py res-card.faa --output sequences.tsv
+tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py res-card.faa domain_cluster.tsv --protein > sequences_repr.faa
+tangle-py ../traf6/motifs.py res-card.faa sequence_motifs.tsv
+
+tnfr
+
+tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py res-pf00020.faa domain_cluster.tsv --protein > sequences_repr.faa
+tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py res-pf00020.faa --output sequences.tsv
+sieve-py ../traf6/motifs.py res-pf00020.faa sequence_motifs.tsv
+
+# make 4 .faa files for submisson to DeepTHHMM, no _K sequences, max 250 sequences each file
+# include both _hs references and anthozoa sequences
+
+sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth1.3line - > sequence_deeptm.tsv
+sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth2.3line - | grep -v detection_method >> sequence_deeptm.tsv
+sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth3.3line - | grep -v detection_method >> sequence_deeptm.tsv
+sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth4.3line - | grep -v detection_method >> sequence_deeptm.tsv

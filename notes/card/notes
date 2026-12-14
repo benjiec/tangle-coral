@@ -19,20 +19,15 @@ sieve-py ~/git/tangle/sieve/scripts/pfam-find-matches.py PF16739 \
   --taxon homo \
   -o res-pf16739_hs.faa
 
-cat res-pf00619_an.faa res-pf00619_hs.faa res-pf16739_an.faa res-pf16739_hs.faa > res-card.faa
-sieve-py ~/git/tangle/sieve/scripts/fasta-unique-sequences.py res-card.faa res-card.faa.u
-mv res-card.faa.u res-card.faa
-tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py res-card.faa --output sequences.tsv
+cat res-pf00619_an.faa res-pf00619_hs.faa res-pf16739_an.faa res-pf16739_hs.faa > sequences_all.faa
+sieve-py ~/git/tangle/sieve/scripts/fasta-unique-sequences.py sequences_all.faa sequences_all.faa.u
+mv sequences_all.faa.u sequences_all.faa
 
-tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py res-card.faa protein_pfam.tsv PF00619 1 2 card_00619.faa --domain-only
-tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py res-card.faa protein_pfam.tsv PF16739 1 2 card_16739.faa --domain-only
-
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ../sequences/protein_pfam.tsv PF00619 1 2 card_00619.faa --domain-only
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ../sequences/protein_pfam.tsv PF16739 1 2 card_16739.faa --domain-only
 cat card_00619.faa card_16739.faa > card.faa
 rm card_00619.faa card_16739.faa
 
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/card.faa /work/card /tmp --min-seq-id 0.9 -c 0.9 --cov-mode 0
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain CARD card_cluster.tsv domain_cluster.tsv
 rm card_*
-
-tangle-py ../traf6/motifs.py res-card.faa sequence_motifs.tsv
-

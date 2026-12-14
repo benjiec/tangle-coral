@@ -9,13 +9,9 @@ sieve-py ~/git/tangle/sieve/scripts/pfam-find-matches.py PF00069 \
   --taxon homo \
   -o res-pf00069_hs.faa
 
-cat res-pf00069_an.faa res-pf00069_hs.faa > res-pf00069.faa
-tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py res-pf00069.faa --output sequences.tsv
+cat res-pf00069_an.faa res-pf00069_hs.faa > sequences_all.faa
 
-tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py res-pf00069.faa protein_pfam.tsv PF00069 1 4 pk.faa --domain-only
-
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ../sequences/protein_pfam.tsv PF00069 1 4 pk.faa --domain-only
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/pk.faa /work/pk /tmp --min-seq-id 0.9 -c 0.9 --cov-mode 0
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain PK pk_cluster.tsv domain_cluster.tsv
 rm pk_*
-
-tangle-py ../traf6/motifs.py res-pf00069.faa sequence_motifs.tsv
