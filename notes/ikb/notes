@@ -354,3 +354,20 @@ sieve-py ~/git/tangle/sieve/scripts/align-transcripts-to-loci.py loci_aten.fna r
 sieve-py ~/git/tangle/sieve/scripts/align-transcripts-to-loci.py loci_ocul.fna rnaseq_ocul_cds.fna rnaseq_loci_mapping.tsv
 sieve-py ~/git/tangle/sieve/scripts/align-transcripts-to-loci.py loci_pseu.fna rnaseq_pseu_cds.fna rnaseq_loci_mapping.tsv
 sieve-py ~/git/tangle/sieve/scripts/align-transcripts-to-loci.py loci_side.fna rnaseq_side_cds.fna rnaseq_loci_mapping.tsv
+
+
+# manifests
+
+cat IkB-like-1_anthozoa.faa IkB-like-2_anthozoa.faa IkBa-like_anthozoa.faa > sequences_all.faa
+
+tangle-py ~/git/tangle/tangle/scripts/create-profile-tsv.py \
+  --profile IkB-like-1 \
+  IkB-like-1_anthozoa.faa profile_IkB-like-1.tsv
+
+tangle-py ~/git/tangle/tangle/scripts/create-profile-tsv.py \
+  --profile IkB-like-2 \
+  IkB-like-2_anthozoa.faa profile_IkB-like-2.tsv
+
+tangle-py ~/git/tangle/tangle/scripts/create-profile-tsv.py \
+  --profile IkBa-like \
+  IkBa-like_anthozoa.faa profile_IkBa-like.tsv

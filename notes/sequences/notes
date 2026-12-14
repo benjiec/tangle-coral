@@ -13,7 +13,13 @@ cat ../tnfr/sequences_all.faa >> sequences_all.faa
 cat ../traf/sequences_all.faa >> sequences_all.faa
 
 # profiles
+cat ../p62/sequences_all.faa >> sequences_all.faa
+cat ../birc2/sequences_all.faa >> sequences_all.faa
+cat ../tak1/sequences_all.faa >> sequences_all.faa
 cat ../ikk/sequences_all.faa >> sequences_all.faa
+cat ../ikb/sequences_all.faa >> sequences_all.faa
+cat ../nfkb/sequences_all.faa >> sequences_all.faa
+cat ../sod2/sequences_all.faa >> sequences_all.faa
 
 tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py sequences_all.faa sequences_all_unique.faa
 tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py sequences_all_unique.faa > sequences.tsv
@@ -43,7 +49,12 @@ mv domain_cluster.tsv.tmp domain_cluster.tsv
 
 # Profiles
 rm profiles.tsv
-cat ../ikk/profile*.tsv >> profiles.tsv
+cat ../birc2/profile_*.tsv >> profiles.tsv
+cat ../tak1/profile_*.tsv >> profiles.tsv
+cat ../ikk/profile_*.tsv >> profiles.tsv
+cat ../ikb/profile_*.tsv >> profiles.tsv
+cat ../nfkb/profile_*.tsv >> profiles.tsv
+cat ../sod2/profile_*.tsv >> profiles.tsv
 
 head -1 profiles.tsv > profiles.tsv.tmp
 grep -v "Protein Accession" profiles.tsv >> profiles.tsv.tmp
@@ -64,6 +75,7 @@ sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth2.3line - | grep -v
 sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth3.3line - | grep -v detection_method >> sequence_deeptm.tsv
 sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth4.3line - | grep -v detection_method >> sequence_deeptm.tsv
 
+
 # DeepLoc
 # make multiple .faa files from sequences_repr.faa to submit to DeepLoc, max
 # 500 sequences per file
@@ -71,4 +83,12 @@ sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth4.3line - | grep -v
 rm sequence_deeploc.tsv
 head -1 results_6B1FF74300256CE91B05E83E.csv > sequence_deeploc.tsv
 grep -v Protein_ID results* >> sequence_deeploc.tsv
+
+
+# Pfam, KO
+
+cut -f 1 sequences.tsv | \
+  tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ~/git/tangle/play/assets/protein_pfam.tsv > protein_pfam.tsv
+cut -f 1 sequences.tsv | \
+  tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ~/git/tangle/play/assets/protein_ko_assigned.tsv > protein_ko_assigned.tsv
 

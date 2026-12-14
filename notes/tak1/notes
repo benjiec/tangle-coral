@@ -93,4 +93,19 @@ sieve-py ~/git/tangle/sieve/scripts/hmmsearch-threshold.py \
   --output x
 
 
+# manifests
+
+cat cn_K04427.faa cn_K04403.faa cn_TAB2.faa > sequences_all.faa
+
+tangle-py ~/git/tangle/tangle/scripts/create-profile-tsv.py \
+  --profile TAK1 \
+  cn_K04427.faa profile_TAK1.tsv
+
+tangle-py ~/git/tangle/tangle/scripts/create-profile-tsv.py \
+  --profile TAB1 \
+  cn_K04403.faa profile_TAB1.tsv
+
+tangle-py ~/git/tangle/tangle/scripts/create-profile-tsv.py \
+  --profile TAB2_3-like \
+  cn_TAB2.faa profile_TAB2_3-like.tsv
 

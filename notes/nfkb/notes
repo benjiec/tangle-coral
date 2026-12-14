@@ -56,3 +56,17 @@ PYTHONPATH=../coral sieve-py ../sieve/scripts/hmmsearch-threshold.py \
   --positive-fasta p52-like_anthozoa.faa \
   --all-fasta cn_PF00554.faa \
   --output p52-like_anthozoa_thresholds.tsv
+
+
+# manifests
+
+cat p100-like_anthozoa.faa p52-like_anthozoa.faa > sequences_all.faa
+
+tangle-py ~/git/tangle/tangle/scripts/create-profile-tsv.py \
+  --profile p100-like \
+  p100-like_anthozoa.faa profile_p100-like.tsv
+
+tangle-py ~/git/tangle/tangle/scripts/create-profile-tsv.py \
+  --profile p52-like \
+  p52-like_anthozoa.faa profile_p52-like.tsv
+

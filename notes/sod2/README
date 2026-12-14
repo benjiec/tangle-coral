@@ -35,6 +35,18 @@ PYTHONPATH=../coral sieve-py ../sieve/scripts/hmmsearch-threshold.py \
   --artifacts-dir res-mt_MnSOD_cnidaria \
   --output mt_MnSOD_cnidaria_thresholds.tsv
 
+cat mt_MnSOD_cnidaria_all.faa sp_MnFeSOD_cnidaria_all.faa > sequences_all.faa
+
+tangle-py ~/git/tangle/tangle/scripts/create-profile-tsv.py \
+  --profile mt_MnSOD \
+  mt_MnSOD_cnidaria_all.faa profile_mt_MnSOD.tsv
+
+tangle-py ~/git/tangle/tangle/scripts/create-profile-tsv.py \
+  --profile sp_MnFeSOD \
+  sp_MnFeSOD_cnidaria_all.faa profile_sp_MnFeSOD.tsv
+
+
+
 
 ## sp_ctp_MnFeSOD and sp_MnFeSOD (please update names)
 
