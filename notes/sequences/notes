@@ -11,7 +11,12 @@ cat ../tnfr/sequences_all.faa >> sequences_all.faa
 
 tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py sequences_all.faa sequences_all_unique.faa
 tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py sequences_all_unique.faa > sequences.tsv
-rm sequences_all.faa sequences_all_unique.faa
+
+docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/sequences_all_unique.faa /work/seqs /tmp
+echo "Cluster Repr\tCluster Member" > sequence_cluster.tsv
+cat seqs_cluster.tsv >> sequence_cluster.tsv
+mv seqs_rep_seq.fasta sequences_repr.faa
+rm sequences_all.faa sequences_all_unique.faa seqs_*
 
 
 # Domain clusters
@@ -28,41 +33,12 @@ grep -v "Cluster Repr" domain_cluster.tsv >> domain_cluster.tsv.tmp
 mv domain_cluster.tsv.tmp domain_cluster.tsv
 
 
-# Repr sequences
-
-tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py ../dd/sequences_all.faa ../dd/domain_cluster.tsv --protein >> sequences_repr.faa
-tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py ../ded/sequences_all.faa ../ded/domain_cluster.tsv --protein >> sequences_repr.faa
-tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py ../card/sequences_all.faa ../card/domain_cluster.tsv --protein >> sequences_repr.faa
-tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py ../tir/sequences_all.faa ../tir/domain_cluster.tsv --protein >> sequences_repr.faa
-tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py ../pk/sequences_all.faa ../pk/domain_cluster.tsv --protein >> sequences_repr.faa
-tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py ../tnfr/sequences_all.faa ../tnfr/domain_cluster.tsv --protein >> sequences_repr.faa
-tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py sequences_repr.faa sequences_repr_unique.faa
-
-# do something with repr sequences
-
-rm sequences_repr.faa sequences_repr_unique.faa
-
-
 # Traf6 SLIMS
-
-rm -f sequences_slim.faa
-cat ../dd/sequences_all.faa >> sequences_slim.faa
-cat ../tir/sequences_all.faa >> sequences_slim.faa
-cat ../tnfr/sequences_all.faa >> sequences_slim.faa
-tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py sequences_slim.faa sequences_slim_unique.faa
-tangle-py ../traf6/motifs.py sequences_slim_unique.faa sequence_motifs.tsv
-rm sequences_slim.faa sequences_slim_unique.faa
+tangle-py ../traf6/motifs.py sequences_repr.faa sequence_motifs.tsv
 
 
 # DeepTHHMM
-
-rm -f sequences_deeptm.faa
-tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py ../dd/sequences_all.faa ../dd/domain_cluster.tsv --protein >> sequences_deeptm.faa
-tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py ../tir/sequences_all.faa ../tir/domain_cluster.tsv --protein >> sequences_deeptm.faa
-tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py ../tnfr/sequences_all.faa ../tnfr/domain_cluster.tsv --protein >> sequences_deeptm.faa
-tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py sequences_deeptm.faa sequences_deeptm_unique.faa
-
-# make multiple .faa files for submisson to DeepTHHMM from sequences_deeptm_unique.faa,
+# make multiple .faa files for submisson to DeepTHHMM from sequences_repr.faa,
 # no _K sequences, max 250 sequences each file include both _hs references and
 # anthozoa sequences
 
@@ -71,5 +47,3 @@ sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth1.3line - > sequenc
 sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth2.3line - | grep -v detection_method >> sequence_deeptm.tsv
 sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth3.3line - | grep -v detection_method >> sequence_deeptm.tsv
 sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth4.3line - | grep -v detection_method >> sequence_deeptm.tsv
-
-rm sequences_deeptm.faa sequences_deeptm_unique.faa
