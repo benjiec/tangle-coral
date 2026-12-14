@@ -3,11 +3,11 @@ sieve-py ~/git/tangle/sieve/scripts/pfam-find-matches.py PF00020 --taxon homo -o
 sieve-py ~/git/tangle/sieve/scripts/pfam-find-matches.py PF00020 --taxon anthozoa -o res-pf00020.faa
 
 cat res-pf00020_hs.faa >> res-pf00020.faa
-sieve-py ~/git/tangle/sieve/scripts/fasta-unique-sequences.py res-pf00020.faa z 
+tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py res-pf00020.faa z
 mv z res-pf00020.faa
 mv res-pf00020.faa sequences_all.faa
 
 tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ../sequences/protein_pfam.tsv PF00020 1 4 tnfr.faa --domain-only
-docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/tnfr.faa /work/tnfr /tmp --min-seq-id 0.9 -c 0.9 --cov-mode 0
+docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/tnfr.faa /work/tnfr /tmp
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain TNFR tnfr_cluster.tsv domain_cluster.tsv
 rm tnfr_*

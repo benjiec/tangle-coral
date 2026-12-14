@@ -20,7 +20,7 @@ sieve-py ~/git/tangle/sieve/scripts/pfam-find-matches.py PF16739 \
   -o res-pf16739_hs.faa
 
 cat res-pf00619_an.faa res-pf00619_hs.faa res-pf16739_an.faa res-pf16739_hs.faa > sequences_all.faa
-sieve-py ~/git/tangle/sieve/scripts/fasta-unique-sequences.py sequences_all.faa sequences_all.faa.u
+tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py sequences_all.faa sequences_all.faa.u
 mv sequences_all.faa.u sequences_all.faa
 
 tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ../sequences/protein_pfam.tsv PF00619 1 2 card_00619.faa --domain-only
@@ -28,6 +28,6 @@ tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.f
 cat card_00619.faa card_16739.faa > card.faa
 rm card_00619.faa card_16739.faa
 
-docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/card.faa /work/card /tmp --min-seq-id 0.9 -c 0.9 --cov-mode 0
+docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/card.faa /work/card /tmp
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain CARD card_cluster.tsv domain_cluster.tsv
 rm card_*

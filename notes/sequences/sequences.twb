@@ -21,7 +21,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='sequences' name='textscan.0mfv4c50aqc07217eggdm05e8ce6'>
-            <connection class='textscan' directory='/Users/benjie/git/tangle/coral/notes/dd' filename='sequence.tsv' password='' server='' />
+            <connection class='textscan' directory='/Users/benjie/git/tangle/coral/notes/sequences' filename='sequence.tsv' password='' server='' />
           </named-connection>
           <named-connection caption='protein_pfam' name='textscan.0lm1k6x0i4zgq51gzdmlu16583s2'>
             <connection class='textscan' directory='/Volumes/Extreme_Pro/play/assets' filename='protein_pfam.tsv' password='' server='' />

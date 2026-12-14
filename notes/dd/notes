@@ -12,6 +12,6 @@ sieve-py ~/git/tangle/sieve/scripts/pfam-find-matches.py PF00531 \
 cat res-pf00531_an.faa res-pf00531_hs.faa > sequences_all.faa
 
 tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ../sequences/protein_pfam.tsv PF00531 1 4 dd.faa --domain-only
-docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/dd.faa /work/dd /tmp --min-seq-id 0.9 -c 0.9 --cov-mode 0
+docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/dd.faa /work/dd /tmp
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain DD dd_cluster.tsv domain_cluster.tsv
 rm dd_*

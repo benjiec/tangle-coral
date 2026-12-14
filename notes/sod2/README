@@ -26,7 +26,7 @@ PYTHONPATH=../coral python3 ../sieve/scripts/check-artifacts-by-rules.py \
   --artifacts-dir res-mt_MnSOD_cnidaria \
   --output mt_MnSOD_cnidaria_all.faa
 
-python3 ../sieve/scripts/fasta-unique-sequences.py mt_MnSOD_cnidaria_all.faa mt_MnSOD_cnidaria.faa
+tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py mt_MnSOD_cnidaria_all.faa mt_MnSOD_cnidaria.faa
 docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/mt_MnSOD_cnidaria.faa -out /app/mt_MnSOD_cnidaria.msa
 hmmbuild mt_MnSOD_cnidaria.hmm mt_MnSOD_cnidaria.msa
 
@@ -67,7 +67,7 @@ PYTHONPATH=../coral python3 ../sieve/scripts/check-artifacts-by-rules.py \
   --artifacts-dir res-sp_ctp_MnFeSOD_algae \
   --output sp_ctp_MnFeSOD_algae_all.faa
 
-python3 ../sieve/scripts/fasta-unique-sequences.py sp_ctp_MnFeSOD_algae_all.faa sp_ctp_MnFeSOD_algae.faa
+tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py sp_ctp_MnFeSOD_algae_all.faa sp_ctp_MnFeSOD_algae.faa
 docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/sp_ctp_MnFeSOD_algae.faa -out /app/sp_ctp_MnFeSOD_algae.msa
 hmmbuild sp_ctp_MnFeSOD_algae.hmm sp_ctp_MnFeSOD_algae.msa
 
