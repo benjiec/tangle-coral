@@ -38,12 +38,20 @@ tangle-py ../traf6/motifs.py sequences_repr.faa sequence_motifs.tsv
 
 
 # DeepTHHMM
-# make multiple .faa files for submisson to DeepTHHMM from sequences_repr.faa,
-# no _K sequences, max 250 sequences each file include both _hs references and
-# anthozoa sequences
+# make multiple .faa files from sequences_repr.faa to submit to DeepTHHMM, max
+# 250 sequences per file
 
 rm sequence_deeptm.tsv
 sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth1.3line - > sequence_deeptm.tsv
 sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth2.3line - | grep -v detection_method >> sequence_deeptm.tsv
 sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth3.3line - | grep -v detection_method >> sequence_deeptm.tsv
 sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth4.3line - | grep -v detection_method >> sequence_deeptm.tsv
+
+# DeepLoc
+# make multiple .faa files from sequences_repr.faa to submit to DeepLoc, max
+# 500 sequences per file
+
+rm sequence_deeploc.tsv
+head -1 results_6B1FF74300256CE91B05E83E.csv > sequence_deeploc.tsv
+grep -v Protein_ID results* >> sequence_deeploc.tsv
+
