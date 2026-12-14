@@ -1,13 +1,19 @@
 
-# Gather sequences from domains
+# Gather sequences from domains and profiles
 
 rm -f sequences_all.faa
+
+# domains
 cat ../dd/sequences_all.faa >> sequences_all.faa
 cat ../ded/sequences_all.faa >> sequences_all.faa
 cat ../card/sequences_all.faa >> sequences_all.faa
 cat ../tir/sequences_all.faa >> sequences_all.faa
 cat ../pk/sequences_all.faa >> sequences_all.faa
 cat ../tnfr/sequences_all.faa >> sequences_all.faa
+cat ../traf/sequences_all.faa >> sequences_all.faa
+
+# profiles
+cat ../ikk/sequences_all.faa >> sequences_all.faa
 
 tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py sequences_all.faa sequences_all_unique.faa
 tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py sequences_all_unique.faa > sequences.tsv
@@ -28,9 +34,20 @@ cat ../card/domain_cluster.tsv >> domain_cluster.tsv
 cat ../tir/domain_cluster.tsv >> domain_cluster.tsv
 cat ../pk/domain_cluster.tsv >> domain_cluster.tsv
 cat ../tnfr/domain_cluster.tsv >> domain_cluster.tsv
+cat ../traf/domain_cluster.tsv >> domain_cluster.tsv
+
 head -1 domain_cluster.tsv > domain_cluster.tsv.tmp
 grep -v "Cluster Repr" domain_cluster.tsv >> domain_cluster.tsv.tmp
 mv domain_cluster.tsv.tmp domain_cluster.tsv
+
+
+# Profiles
+rm profiles.tsv
+cat ../ikk/profile*.tsv >> profiles.tsv
+
+head -1 profiles.tsv > profiles.tsv.tmp
+grep -v "Protein Accession" profiles.tsv >> profiles.tsv.tmp
+mv profiles.tsv.tmp profiles.tsv
 
 
 # Traf6 SLIMS
