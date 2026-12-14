@@ -35,15 +35,28 @@ PYTHONPATH=../coral sieve-py ../sieve/scripts/hmmsearch-threshold.py \
   --artifacts-dir res-mt_MnSOD_cnidaria \
   --output mt_MnSOD_cnidaria_thresholds.tsv
 
-cat mt_MnSOD_cnidaria_all.faa sp_MnFeSOD_cnidaria_all.faa > sequences_all.faa
+
+# manifests
+
+sieve-py ~/git/tangle/sieve/scripts/rule-results-to-fasta.py \
+  --artifacts-dir res-mt_MnSOD_cnidaria \
+  --original-protein \
+  --output mt_MnSOD_cnidaria_orig.faa
+
+sieve-py ~/git/tangle/sieve/scripts/rule-results-to-fasta.py \
+  --artifacts-dir res-sp_MnFeSOD_cnidaria \
+  --original-protein \
+  --output sp_MnFeSOD_cnidaria_orig.faa
+
+cat mt_MnSOD_cnidaria_orig.faa sp_MnFeSOD_cnidaria_orig.faa > sequences_all.faa
 
 tangle-py ~/git/tangle/tangle/scripts/create-profile-tsv.py \
   --profile mt_MnSOD \
-  mt_MnSOD_cnidaria_all.faa profile_mt_MnSOD.tsv
+  mt_MnSOD_cnidaria_orig.faa profile_mt_MnSOD.tsv
 
 tangle-py ~/git/tangle/tangle/scripts/create-profile-tsv.py \
   --profile sp_MnFeSOD \
-  sp_MnFeSOD_cnidaria_all.faa profile_sp_MnFeSOD.tsv
+  sp_MnFeSOD_cnidaria_orig.faa profile_sp_MnFeSOD.tsv
 
 
 

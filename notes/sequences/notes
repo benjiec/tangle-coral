@@ -49,6 +49,7 @@ mv domain_cluster.tsv.tmp domain_cluster.tsv
 
 # Profiles
 rm profiles.tsv
+cat ../p62/profile_*.tsv >> profiles.tsv
 cat ../birc2/profile_*.tsv >> profiles.tsv
 cat ../tak1/profile_*.tsv >> profiles.tsv
 cat ../ikk/profile_*.tsv >> profiles.tsv
@@ -88,7 +89,17 @@ grep -v Protein_ID results* >> sequence_deeploc.tsv
 # Pfam, KO
 
 cut -f 1 sequences.tsv | \
-  tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ~/git/tangle/play/assets/protein_pfam.tsv > protein_pfam.tsv
+  grep -v sequence_accession | tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ~/git/tangle/play/assets/protein_pfam.tsv > protein_pfam.tsv
 cut -f 1 sequences.tsv | \
-  tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ~/git/tangle/play/assets/protein_ko_assigned.tsv > protein_ko_assigned.tsv
+  grep -v sequence_accession | tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ~/git/tangle/play/assets/protein_ko_assigned.tsv > protein_ko_assigned.tsv
+
+# Assigned names
+
+cut -f 1 sequences.tsv | \
+  grep -v sequence_accession | sieve-py ~/git/tangle/sieve/scripts/protein-names.py --ignore-missing --allow-multiple - > sequence_assigned_names.tsv
+
+head -1 sequence_assigned_names.tsv > sequence_assigned_names.tsv.tmp
+grep -v accession_id sequence_assigned_names.tsv | sort | uniq >> sequence_assigned_names.tsv.tmp
+mv sequence_assigned_names.tsv.tmp sequence_assigned_names.tsv
+
 

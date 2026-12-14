@@ -3,3 +3,7 @@
 sieve-py ~/git/tangle/sieve/scripts/ko-find-matches.py K14381 --taxon anthozoa -o res-k14381.faa
 sieve-py ~/git/tangle/sieve/scripts/ko-find-matches.py K14381 --taxon homo -o res-k14381_hs.faa
 cat res-*.faa > sequences_all.faa
+
+tangle-py ~/git/tangle/tangle/scripts/create-profile-tsv.py \
+  --profile K14381_p62 \
+  sequences_all.faa profile_K14381_p62.tsv
