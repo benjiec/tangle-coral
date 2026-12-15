@@ -1,0 +1,22 @@
+
+Please review the README file to understand how the files in this directory are
+related.
+
+The goal of the Codex/AI based annotation effort is to populate rows for each
+sequence cluster in the sequence_cluster_annotation.tsv file, with a member of
+the cluster, likely a good representative from a non-human species, as Cluster
+Member. AI efforts should populate rows with "Codex Curated Name" and "Codex
+Annotation" as Annotation Type. If it is very clear the row of this protein,
+"Receptor Signaling Role" (as Annotation Type) can be added, but please use the
+controlled vocabulary.
+
+Only one member from each sequence cluster needs to be populated. If a sequence
+cluster already has a member in the table, unless explicitly asked to review
+the annotation, that cluster should be skipped.
+
+Annotations should be reasonably confident, e.g. above 80% confident (this is a
+bit arbitrary w/o calibration, but please use this value as a gauge). If an
+annotation cannot be produced confidently, a row should be added to the file
+with "Codex Comment" as the Annotation Type, with what information would be
+needed to enable an annotation as the Annotatino Value.
+

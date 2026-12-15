@@ -1,0 +1,67 @@
+
+This directory contains set of relational tables to describe proteins.
+
+sequences.tsv: Base table, sequence_accession is protein accession, and
+sequence_database is genome accession. Includes length of protein.
+
+sequence_cluster.tsv: How protein sequences cluster together. Cluster Member
+joins with sequence_accession of sequences.tsv
+
+domain_cluster.tsv: How domains within proteins are clustered together, and
+what type of domain. Protein Accession column joins with sequence_accession of
+sequences.tsv.
+
+profiles.tsv: Which sequences belong to established HMM profiles. Protein
+Accession column joins with sequence_accession of sequences.tsv. These profiles
+are Anthozoa specific.
+
+genomes.tsv: Genome and taxonomy information. Genome Accession column joins
+with sequence_database of sequences.tsv.
+
+genomic_loci.tsv: Protein accession to genomic locus (contig accession, contig
+start, contig end) table. "sequence accession" and "genome accession" columns
+join with sequence_accession and sequence_database of sequences.tsv.
+
+protein_pfam.tsv: What Pfam domains are within a protein, and where.
+query_accession and query_database join sequence_accession and
+sequence_database of sequences.tsv.
+
+Pfam-A.clans.tsv: reference file for Pfam IDs.
+
+protein_ko_assigned.tsv: Current KEGG ortholog assignment for proteins.
+query_accession and query_database join sequence_accession and
+sequence_database of sequences.tsv. KO assignments are putative as KO profiles
+are pan-metagenomic and matches may not always be specific/accurate.
+
+sequence_assigned_names.tsv: names of proteins from NCBI records. Should be
+taken with very big pinch of salt. accession_id column joins sequence_accession
+of sequences.tsv.
+
+sequence_deeploc.tsv: DeepLoc results for proteins. Protein_ID column is in the
+format of deeploc_submission_file_name:protein_accession, and protein_accession
+can join with sequence_accession of sequences.tsv.
+
+sequence_deeptm.tsv: DeepTHHMM results for proteins. query_accession joins
+sequence_accession of sequences.tsv.
+
+sequence_motifs.tsv: some motifs found within proteins. query_accession joins
+sequence_accession of sequences.tsv. Note that the location of a motif may be
+within a domain or secondary structure, so to look for motifs in disordered
+regions, domain and other structural information may be needed.
+
+locus_rnaseq_evidence.tsv: RNAseq evidence for protein transcription.
+genome_accession and protein_accession columns join sequence_database and
+sequence_accession columns of sequences.tsv.
+
+Annotations should be stored in sequence_cluster_annotation.tsv. Cluster Member
+joins with sequence_accession of sequences.tsv or Cluster Member of
+sequence_cluster.tsv. Because cluster membership can change, Cluster Member
+accessions are used for annotation. This is a three column tall table.
+Annotation Type and Annotation Value use the following controlled vocabularies
+
+  Receptor Signaling Role: Receptor, Adaptor/Bridge, Inhibitor, Effector
+  Human Curated Name: any
+  Codex Curated Name: any
+  Codex Annotation: any, description of what the protein does
+  Codex Comment: any
+
