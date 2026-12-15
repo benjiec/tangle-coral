@@ -60,6 +60,7 @@ accessions are used for annotation. This is a three column tall table.
 Annotation Type and Annotation Value use the following controlled vocabularies
 
   Receptor Signaling Role: Receptor, Adaptor/Bridge, Inhibitor, Effector
+  Immune System Role: Pro-inflammatory, Apoptotic
   Human Curated Name: any
   Codex Curated Name: any
   Codex Annotation: any, description of what the protein does

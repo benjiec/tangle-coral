@@ -8,15 +8,27 @@ the cluster, likely a good representative from a non-human species, as Cluster
 Member. AI efforts should populate rows with "Codex Curated Name" and "Codex
 Annotation" as Annotation Type. If it is very clear the row of this protein,
 "Receptor Signaling Role" (as Annotation Type) can be added, but please use the
-controlled vocabulary.
+controlled vocabulary. If it is clear based on which other proteins a protein
+may interact with, also add a "Immune System Role" with "Pro-inflammatory" or
+"Apoptotic" as values.
 
 Only one member from each sequence cluster needs to be populated. If a sequence
 cluster already has a member in the table, unless explicitly asked to review
 the annotation, that cluster should be skipped.
 
 Annotations should be reasonably confident, e.g. above 80% confident (this is a
-bit arbitrary w/o calibration, but please use this value as a gauge). If an
-annotation cannot be produced confidently, a row should be added to the file
-with "Codex Comment" as the Annotation Type, with what information would be
-needed to enable an annotation as the Annotatino Value.
+bit arbitrary w/o calibration, but please use this value as a gauge). At this
+level of confidence, you should be able to assign a protein family name, e.g.
+IRAK-like (not IRAK2 or IRAK4 because that specificity is probably not
+available unless we have interaction data), or TRAF6 (if homology to human
+protein can backup this level of specificity). Names assigned to human proteins
+can be trusted at 80% confidence level already. Other assigned names from NCBI
+should not be trusted.
+
+Please consider domain level conservation (domain clusters) and sequence level
+conservation across species when making a call.
+
+If an annotation cannot be produced confidently, a row should be added to the
+file with "Codex Comment" as the Annotation Type, with what information would
+be needed to enable an annotation as the Annotatino Value.
 
