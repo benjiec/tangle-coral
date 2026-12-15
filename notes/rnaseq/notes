@@ -1,6 +1,14 @@
 
 Use the following workflow to align transcripts to RNA fasta downloaded from
-NCBI, which includes UTRs
+NCBI, which includes UTRs.
+
+Note: this is a GLOBAL end-to-end alignment aimed to generate evidence for
+protein transcription. It is not intended for comparing counts. Counts across
+conditions and samples are tallied together. Counts from assembled transcripts
+that have ends that don't match a RNA entry in the NCBI RNA file will be
+ignored. So lack of a count or low count DOES NOT indicate no transcription,
+just no clear, available evidence of one.
+
 
 For example, we need these files
 
