@@ -30,5 +30,6 @@ conservation across species when making a call.
 
 If an annotation cannot be produced confidently, a row should be added to the
 file with "Codex Comment" as the Annotation Type, with what information would
-be needed to enable an annotation as the Annotatino Value.
+be needed to enable an annotation as the Annotatino Value. Don't need to spell
+out what information you already have.
 
