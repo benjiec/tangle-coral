@@ -105,5 +105,4 @@ mv sequence_assigned_names.tsv.tmp sequence_assigned_names.tsv
 # Loci and CDS
 
 sieve-py ~/git/tangle/sieve/scripts/manifest-to-genomic-loci.py \
-  sequences.tsv genomic_loci.tsv \
-  --cds-fasta loci_cds.fna
+  sequences.tsv genomic_loci.tsv
