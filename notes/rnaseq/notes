@@ -1,0 +1,21 @@
+
+Use the following workflow to align transcripts to RNA fasta downloaded from
+NCBI, which includes UTRs
+
+For example, we need these files
+
+  * rna.fna from GCF_002042975.1
+  * transcripts for Orbicella from PM34593802; clustered, if counts were based on that
+  * counts for Orbicella from PM34593802
+
+Run
+
+bowtie2-build rna.fna rna
+bowtie2 -f -x rna -U orbicella_host.fna.gz_rep_seq.fna.gz -S alignment.sam
+
+tangle-py ~/git/tangle/tangle/scripts/transcript-count-tally-locus-evidence.py \
+  --sam alignment.sam \
+  --counts orbicella_counts.tsv \
+  --genome-accession GCF_002042975.1 \
+  --min-mapq 10 > locus_tx_evidence.tsv
+
