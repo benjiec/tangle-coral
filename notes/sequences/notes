@@ -102,4 +102,8 @@ head -1 sequence_assigned_names.tsv > sequence_assigned_names.tsv.tmp
 grep -v accession_id sequence_assigned_names.tsv | sort | uniq >> sequence_assigned_names.tsv.tmp
 mv sequence_assigned_names.tsv.tmp sequence_assigned_names.tsv
 
+# Loci and CDS
 
+sieve-py ~/git/tangle/sieve/scripts/manifest-to-genomic-loci.py \
+  sequences.tsv genomic_loci.tsv \
+  --cds-fasta loci_cds.fna
