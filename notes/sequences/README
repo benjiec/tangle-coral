@@ -47,7 +47,9 @@ sequence_accession of sequences.tsv.
 sequence_motifs.tsv: some motifs found within proteins. query_accession joins
 sequence_accession of sequences.tsv. Note that the location of a motif may be
 within a domain or secondary structure, so to look for motifs in disordered
-regions, domain and other structural information may be needed.
+regions, domain and other structural information may be needed. Some motifs
+should appear within domains, and correlating the coordinates of the motifs
+with coordinates of the domains is useful.
 
 locus_rnaseq_evidence.tsv: RNAseq evidence for protein transcription.
 genome_accession and protein_accession columns join sequence_database and

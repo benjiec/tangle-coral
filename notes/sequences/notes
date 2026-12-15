@@ -62,8 +62,8 @@ grep -v "Protein Accession" profiles.tsv >> profiles.tsv.tmp
 mv profiles.tsv.tmp profiles.tsv
 
 
-# Traf6 SLIMS
-tangle-py ../traf6/motifs.py sequences_repr.faa sequence_motifs.tsv
+# TRAF, kinase, and caspase sequence motifs
+sieve-py ~/git/tangle/sieve/scripts/motifs.py sequences_repr.faa sequence_motifs.tsv
 
 
 # DeepTHHMM

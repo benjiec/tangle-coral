@@ -14,7 +14,8 @@ may interact with, also add a "Immune System Role" with "Pro-inflammatory" or
 
 Only one member from each sequence cluster needs to be populated. If a sequence
 cluster already has a member in the table, unless explicitly asked to review
-the annotation, that cluster should be skipped.
+the annotation, that cluster should be skipped. Otherwise, it is best to use
+the cluster representative sequence for annotation.
 
 Annotations should be reasonably confident, e.g. above 80% confident (this is a
 bit arbitrary w/o calibration, but please use this value as a gauge). At this
@@ -32,4 +33,12 @@ If an annotation cannot be produced confidently, a row should be added to the
 file with "Codex Comment" as the Annotation Type, with what information would
 be needed to enable an annotation as the Annotatino Value. Don't need to spell
 out what information you already have.
+
+The curated name should be specific enough to infer a protein cluster's
+function. E.g. TRAF6 is a good name because its function is well known in
+mammalian biology. The best name would be a name similar to a human protein, or
+with "-like" if a specific type of the protein cannot be determine but the
+evidence points to that family, e.g. IRAK-like. Do not assign names such as
+"Death domain containing protein"; such names do not point to a specific
+function. If unsure regarding function, don't assign a name.
 
