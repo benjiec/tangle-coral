@@ -22,8 +22,19 @@ bowtie2-build rna.fna rna
 bowtie2 -f -x rna -U orbicella_host.fna.gz_rep_seq.fna.gz -S alignment.sam
 
 tangle-py ~/git/tangle/tangle/scripts/transcript-count-tally-locus-evidence.py \
-  --sam alignment.sam \
+  --sam alignment_PM34593802_orbicella_GCF_002042975.sam \
   --counts orbicella_counts.tsv \
   --genome-accession GCF_002042975.1 \
-  --min-mapq 10 > locus_tx_evidence.tsv
+  --min-mapq 10 > locus_rnaseq_evidence.tsv
+
+This particular alignment of PM34593802 assembled transcripts to
+GCF_002042975.1 had low alignment rate
+
+$ bowtie2 -f -x rna -U orbicella_host.fna.gz_rep_seq.fna.gz -S alignment.sam
+566839 reads; of these:
+  566839 (100.00%) were unpaired; of these:
+    515357 (90.92%) aligned 0 times
+    37465 (6.61%) aligned exactly 1 time
+    14017 (2.47%) aligned >1 times
+9.08% overall alignment rate
 
