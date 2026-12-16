@@ -1,0 +1,28 @@
+
+The combined database in this directory contains 74 protein profile HMMs built
+from NCBI Conserved Domain Database (CDD) alignments. This directory currently
+holds the database, its indexes, and the manifest. The source archives,
+extracted FASTAs, and individual HMM files were used during the build.
+
+Original files downloaded from https://ftp.ncbi.nih.gov/pub/mmdb/cdd/
+
+1. Read the CDD accessions, numeric PSSM IDs, and short names from
+`cddid_all.tbl.gz`. Cross-checked the curated `cd` entries against NCBI's
+membership table for the DD superfamily (`cl14633`). The selection excludes the
+three parent models, the DD superfamily model, Pyrin models, and imported
+models. [NCBI membership
+table](https://ftp.ncbi.nlm.nih.gov/pub/mmdb/cdd/family_superfamily_links) ·
+[DD superfamily record](https://www.ncbi.nlm.nih.gov/Structure/cdd/cl14633)
+
+2. Extracted one `<accession>.FASTA` per selected model from `fasta.tar.gz`.
+Each FASTA retains the original `lcl|consensus` record.
+
+3. Built one profile per alignment with HMMER 3.4 `hmmbuild` in protein mode.
+Removed `lcl|consensus` from the input passed to `hmmbuild` so the consensus
+contributed no training weight. Both the filename stem and internal HMM `NAME`
+use `<accession>_<CDD_short_name>`, for example `cd08306_Death_FADD`. [HMMER
+User's Guide](https://eddylab.org/software/hmmer/CURRENT/Userguide.pdf)
+
+4. Concatenated the individual profiles in manifest order into separate HMM
+profiles.
+

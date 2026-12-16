@@ -15,3 +15,12 @@ tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.f
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/ded.faa /work/ded /tmp
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain DED ded_cluster.tsv domain_cluster.tsv
 rm ded_*
+
+heap-py ~/git/tangle/heap/scripts/hmmscan.py \
+  --query-database-name - \
+  --target-database-name NCBI_CDD \
+  --cpus 2 \
+  ../cdd/ded.hmm ded.faa domain_profile_all.tsv
+awk -F'\t' 'NR==1 || ($16 + 0) >= 25' domain_profile_all.tsv > domain_profile.tsv
+rm domain_profile_all.tsv
+

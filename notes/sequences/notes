@@ -53,6 +53,9 @@ mv domain_cluster.tsv.tmp domain_cluster.tsv
 
 rm -rf domain_profile.tsv
 cat ../pk/domain_profile.tsv >> domain_profile.tsv
+cat ../dd/domain_profile.tsv >> domain_profile.tsv
+cat ../card/domain_profile.tsv >> domain_profile.tsv
+cat ../ded/domain_profile.tsv >> domain_profile.tsv
 
 head -1 domain_profile.tsv > domain_profile.tsv.tmp
 grep -v "query_accession" domain_profile.tsv >> domain_profile.tsv.tmp

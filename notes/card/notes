@@ -31,3 +31,12 @@ rm card_00619.faa card_16739.faa
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/card.faa /work/card /tmp
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain CARD card_cluster.tsv domain_cluster.tsv
 rm card_*
+
+heap-py ~/git/tangle/heap/scripts/hmmscan.py \
+  --query-database-name - \
+  --target-database-name NCBI_CDD \
+  --cpus 2 \
+  ../cdd/card.hmm card.faa domain_profile_all.tsv
+awk -F'\t' 'NR==1 || ($16 + 0) >= 25' domain_profile_all.tsv > domain_profile.tsv
+rm domain_profile_all.tsv
+
