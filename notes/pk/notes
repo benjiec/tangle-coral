@@ -18,3 +18,11 @@ tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain PK p
 rm pk_*
 
 hmmscan --domtblout x.out hmm/kinbase.hmm pk.rep.faa
+
+heap-py ~/git/tangle/heap/scripts/hmmscan.py \
+  --query-database-name - \
+  --target-database-name KinBase \
+  --cpus 2 \
+  hmm/kinbase.hmm pk.faa domain_kinbase_all.tsv
+
+awk -F'\t' 'NR==1 || ($16 + 0) >= 200' domain_kinbase_all.tsv > domain_profile.tsv

@@ -11,6 +11,9 @@ domain_cluster.tsv: How domains within proteins are clustered together, and
 what type of domain. Protein Accession column joins with sequence_accession of
 sequences.tsv.
 
+domain_profile.tsv: More specific HMM profile scores for domain sequences.
+query_accession column joins Cluster Member column of domain_cluster.tsv.
+
 profiles.tsv: Which sequences belong to established HMM profiles. Protein
 Accession column joins with sequence_accession of sequences.tsv. These profiles
 are Anthozoa specific.
