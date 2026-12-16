@@ -24,6 +24,8 @@ cat ../sod2/sequences_all.faa >> sequences_all.faa
 tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py sequences_all.faa sequences_all_unique.faa
 tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py sequences_all_unique.faa > sequences.tsv
 
+sieve-py ~/git/tangle/sieve/scripts/motifs.py sequences_all_unique.faa sequence_motifs.tsv --pfam-tsv protein_pfam.tsv
+
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/sequences_all_unique.faa /work/seqs /tmp
 echo "Cluster Repr\tCluster Member" > sequence_cluster.tsv
 cat seqs_cluster.tsv >> sequence_cluster.tsv
@@ -70,10 +72,6 @@ cat ../sod2/profile_*.tsv >> profiles.tsv
 head -1 profiles.tsv > profiles.tsv.tmp
 grep -v "Protein Accession" profiles.tsv >> profiles.tsv.tmp
 mv profiles.tsv.tmp profiles.tsv
-
-
-# TRAF, kinase, and caspase sequence motifs
-sieve-py ~/git/tangle/sieve/scripts/motifs.py sequences_repr.faa sequence_motifs.tsv
 
 
 # DeepTHHMM
