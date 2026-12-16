@@ -13,5 +13,8 @@ cat res-pf00069_an.faa res-pf00069_hs.faa > sequences_all.faa
 
 tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF00069 1 4 pk.faa --domain-only
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/pk.faa /work/pk /tmp
+mv pk_rep_seq.fasta pk.rep.faa
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain PK pk_cluster.tsv domain_cluster.tsv
 rm pk_*
+
+hmmscan --domtblout x.out hmm/kinbase.hmm pk.rep.faa
