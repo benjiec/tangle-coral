@@ -17,28 +17,48 @@ cluster already has a member in the table, unless explicitly asked to review
 the annotation, that cluster should be skipped. Otherwise, it is best to use
 the cluster representative sequence for annotation.
 
-Annotations should be reasonably confident, e.g. above 80% confident (this is a
-bit arbitrary w/o calibration, but please use this value as a gauge). At this
-level of confidence, you should be able to assign a protein family name, e.g.
-IRAK-like (not IRAK2 or IRAK4 because that specificity is probably not
-available unless we have interaction data), or TRAF6 (if homology to human
-protein can backup this level of specificity). Names assigned to human proteins
-can be trusted at 80% confidence level already. Other assigned names from NCBI
-should not be trusted.
+Acceptance criteria for annotations:
 
-Please consider domain level conservation (domain clusters) and sequence level
-conservation across species when making a call.
+1. Annotations should be above 80% confidence level. For example, assigned
+protein names to human proteins are at that level or above. Whereas assigned
+names from NCBI for other proteins are likely far below that level
 
-If an annotation cannot be produced confidently, a row should be added to the
-file with "Codex Comment" as the Annotation Type, with what information would
-be needed to enable an annotation as the Annotatino Value. Don't need to spell
-out what information you already have.
+2. If an annotation cannot be produced confidently, a row should be added to
+the file with "Codex Comment" as the Annotation Type, with what information
+would be needed to enable an annotation as the Annotatino Value. Don't need to
+spell out what information you already have.
 
-The curated name should be specific enough to infer a protein cluster's
-function. E.g. TRAF6 is a good name because its function is well known in
-mammalian biology. The best name would be a name similar to a human protein, or
-with "-like" if a specific type of the protein cannot be determine but the
-evidence points to that family, e.g. IRAK-like. Do not assign names such as
-"Death domain containing protein"; such names do not point to a specific
-function. If unsure regarding function, don't assign a name.
+3. Annotations should be specific enough to point to a function. For example,
+TRAF6 would be a very specific annotation, and assigning it means we are 80%
+certain that this protein takes the function of human TRAF6 protein in a
+signaling pathway.
+
+4. Annotations should explain or be consistent with all the domains found for
+that protein. For example, if a protein's domain architecture is DED-DD-PK,
+then an annotation "FADD-like" does not cover the PK domain and therefore is
+not specific enough and consistent with the domains found in that protein.
+
+Function assessment:
+
+Use knowledge from literature and any relationships found among the data in
+this directory to make functional assessment. Be sure to consider domain
+clusters and sequence clusters across species and how that may inform the role
+of a domain and therefore function. For example, if a protein's domain
+architecture is DED-DD-PK and the PK domain is in a domain (not sequence)
+cluster that also contains a PK domain from a human protein with a known
+function, then there is some function that may be inferred from this
+relationship. The annotation should reflect that, with an "-like" suffix to
+indicate that it's a putative assignment.
+
+Some domains (e.g. PK, DD, CARD, DED) have HMM scan scores from sub-domain
+profiles. Because these profiles did not include coral proteins, there are no
+official gathering score or bitscore threshold for these profiles. Consider the
+distribution of all bitscores for a profile, and where a specific score falls
+in that distribution, and how the score compares to the score of known human
+references, to make a judgement on what the domain may be, or more likely, may
+not be.
+
+For PK domains, check discovered motifs (e.g HRD, DFG) in the expected region
+of the domain to determine if the domain is likely to be catalytically active,
+versus a pseudokinase.
 
