@@ -22,10 +22,10 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='interactome' name='textscan.080u2n80x7dow116qajcl0eo3fqn'>
-            <connection class='textscan' directory='/Users/benjie/git/tangle/coral/notes/interactome' filename='interactome.tsv' password='' server='' />
+            <connection class='textscan' directory='/Users/benjie/git/tangle/coral/notes/af/interactome' filename='interactome.tsv' password='' server='' />
           </named-connection>
           <named-connection caption='af_manifest' name='textscan.04unf97011ib5s14n29650ym4tyn'>
-            <connection class='textscan' directory='/Users/benjie/git/tangle/coral/notes' filename='af_manifest.tsv' password='' server='' />
+            <connection class='textscan' directory='/Users/benjie/git/tangle/coral/notes/af' filename='af_manifest.tsv' password='' server='' />
           </named-connection>
           <named-connection caption='sequences' name='textscan.0dbcenx1vi5mv81ev6fju0etp317'>
             <connection class='textscan' directory='/Volumes/Extreme_Pro/play/assets' filename='sequences.tsv' password='' server='' />
