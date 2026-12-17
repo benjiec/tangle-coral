@@ -4,6 +4,8 @@ Borrowed the CaM-AnkR-ROC-COR-DD architecture of hs DAPK1
 But instead of calcium signaling/sensing, KH is ssDNA/RNA binding, so may be a ssDNA/RNA sensing immunity
 Presence of TRAF6 SLIM not all quite in the same place but between KH and ROC
 Cluster size in terms of species is not huge
+TODO: check SLIM
+
 
 Cluster XP_067047121.1
 Architecture ATPase/NBD-TPR-ZU5-DD
@@ -12,5 +14,60 @@ Coral NLR: NOD-like receptor-like innate immune sensor
 Combines human NLR and PIDD1 into single protein
 Acropora version described in literature
 Have TRAF6 binder upstream of ZU5
+TODO: Coral DDs scored high on several DD profiles, should investigate
+TODO: check SLIM
+
+
+Cluster XP_022786301.1
+Architecture AnkR-Zu5-UPA-DD
+Has many human members with K09259 and K04984 as KEGG KO IDs
+Some human members match to K04984 which detects chemical irritants, electrophiles/oxidative stress, temperature, and mechanical cues
+Many coral members map to K06867, which just says uncharacterized protein
+K04984 should have transmembrane helices
+Coral DDs scored 50+ on Death_Ank, the best of the Death profiles
+TODO: all members of this cluster should be sent to DeepTMHMM
+TODO: may be our clustering is too broad
+
+
+Cluster KAK2553203
+Architecture DD-OTU_like cysteine protease-DD_short
+
+That architecture looks like a Death-domain–recruited deubiquitinase
+(DUB)—essentially an innate immune “brake” or ubiquitin-editing enzyme designed
+to plug straight into the same signalosomes you’ve been looking at.  In the
+context of your coral dataset (especially alongside TRAF6 signaling), the
+closest functional parallel in mammals is A20 (TNFAIP3) or other OTU-family
+regulators that dial down NF-κB and cell-death pathways by stripping ubiquitin
+chains off activated complexes.
+
+OTU (Ovarian Tumor) domains are a major class of cysteine-protease
+deubiquitinases (DUBs). Rather than acting as general protein-shredding
+proteases, they cleave isopeptide bonds to remove ubiquitin (or sometimes
+ubiquitin-like modifiers) from target proteins. Depending on the subfamily, an
+OTU domain can specifically trim K63-linked chains (turning off immune
+signaling scaffolds) or K48-linked chains (stabilizing a protein by rescuing it
+from proteasomal degradation).
+
+TRAF6 works by building K63-linked polyubiquitin chains to activate NF-κB/MAPK
+and recruit downstream kinases. Pairing a DD with an OTU DUB (and especially if
+it also carries TRAF6 SLiMs) creates a direct feedback regulator: the DD (and
+any TRAF6 motif) pulls the protease directly onto the activated
+TRAF6/signalosome complex, where the OTU domain immediately edits or erases the
+ubiquitin signal—preventing runaway inflammation or inappropriate cell death.
+
+TODO: confirm SLIM
+TODO: confirm last DD_short is real DD or not
+TODO: get all short DDs and see if we can align them
+TODO: check the OTU catalytic triad: look for the conserved catalytic Cys (in a D/ExCxxH–style or DGNC–like N-terminal loop) and the downstream His (often paired with an Asp/Asn)
+
+
+Cluster XP_022799607
+Architecture DED-PK-Caspase
+DED scored on high DED_caspase and DED_FADD
+TODO: check SLIM
+TODO: if SLIM binding to TRAF6 is confirmed then this may be a switch - short term NFkB, long term caspase
+
+
+
 
 
