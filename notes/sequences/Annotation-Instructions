@@ -17,6 +17,11 @@ cluster already has a member in the table, unless explicitly asked to review
 the annotation, that cluster should be skipped. Otherwise, it is best to use
 the cluster representative sequence for annotation.
 
+Once you have determined an annotation for a sequence cluster, run through each
+of the following paragraphs below to make sure the annotation meets these
+standards. Revise otherwise.
+
+
 Acceptance criteria for annotations:
 
 1. Annotations should be above 80% confidence level. For example, assigned
@@ -37,6 +42,7 @@ signaling pathway.
 that protein. For example, if a protein's domain architecture is DED-DD-PK,
 then an annotation "FADD-like" does not cover the PK domain and therefore is
 not specific enough and consistent with the domains found in that protein.
+
 
 Function assessment:
 
@@ -61,4 +67,14 @@ not be.
 For PK domains, check discovered motifs (e.g HRD, DFG) in the expected region
 of the domain to determine if the domain is likely to be catalytically active,
 versus a pseudokinase.
+
+Check family-specific evidence before assigning a broad domain name. For each
+candidate, check whether a top-ranked KEGG KO passes its model score threshold,
+recurs across cluster members, and agrees with the ordered domain architecture
+or characterized homologs. When those lines of evidence agree, use the more
+specific family name. For example: PF00656 identifies a C14 protease domain
+shared by caspases and paracaspases. A consistent K07369 assignment across
+cluster members, together with an N-terminal death domain followed by the C14
+domain, supports MALT1-like paracaspase. Assign a specific paralog, substrate,
+or signaling role only when additional evidence supports it.
 
