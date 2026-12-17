@@ -1,0 +1,16 @@
+Cluster CAH3132287.1 
+Architecture KH-ROC-COR-DD
+Borrowed the CaM-AnkR-ROC-COR-DD architecture of hs DAPK1
+But instead of calcium signaling/sensing, KH is ssDNA/RNA binding, so may be a ssDNA/RNA sensing immunity
+Presence of TRAF6 SLIM not all quite in the same place but between KH and ROC
+Cluster size in terms of species is not huge
+
+Cluster XP_067047121.1
+Architecture ATPase/NBD-TPR-ZU5-DD
+Seems conserved across coral species
+Coral NLR: NOD-like receptor-like innate immune sensor
+Combines human NLR and PIDD1 into single protein
+Acropora version described in literature
+Have TRAF6 binder upstream of ZU5
+
+
