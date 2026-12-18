@@ -1,20 +1,26 @@
+Cluster XP_058965386
+Architecture DD
+Not super high score for the DD for any family
+High # of TRAF6 and TRAF3 SLIMS
+Seems high lilelihood to be some kind of adaptor
+TODO: check SLIM
+
+Similar cluster: XP_068760236, XP_058960502, XP_058960490
+
+
+Cluster XP_032227307
+Architecture DD-DD-Tetratricopeptide repeat
+Scaffolds whatever TR finds with TRAF6 and whatever death domain recruits
+Bridge/Adaptor
+TODO: check SLIM
+
+
 Cluster CAH3132287.1 
 Architecture KH-ROC-COR-DD
 Borrowed the CaM-AnkR-ROC-COR-DD architecture of hs DAPK1
 But instead of calcium signaling/sensing, KH is ssDNA/RNA binding, so may be a ssDNA/RNA sensing immunity
 Presence of TRAF6 SLIM not all quite in the same place but between KH and ROC
 Cluster size in terms of species is not huge
-TODO: check SLIM
-
-
-Cluster XP_067047121.1
-Architecture ATPase/NBD-TPR-ZU5-DD
-Seems conserved across coral species
-Coral NLR: NOD-like receptor-like innate immune sensor
-Combines human NLR and PIDD1 into single protein
-Acropora version described in literature
-Have TRAF6 binder upstream of ZU5
-TODO: Coral DDs scored high on several DD profiles, should investigate
 TODO: check SLIM
 
 
@@ -27,6 +33,17 @@ K04984 should have transmembrane helices
 Coral DDs scored 50+ on Death_Ank, the best of the Death profiles
 TODO: all members of this cluster should be sent to DeepTMHMM
 TODO: may be our clustering is too broad
+
+
+Cluster XP_067047121.1
+Architecture ATPase/NBD-TPR-ZU5-DD
+Seems conserved across coral species
+Coral NLR: NOD-like receptor-like innate immune sensor
+Combines human NLR and PIDD1 into single protein
+Acropora version described in literature
+Have TRAF6 binder upstream of ZU5
+TODO: Coral DDs scored high on several DD profiles, should investigate
+TODO: check SLIM
 
 
 Cluster KAK2553203
@@ -68,6 +85,17 @@ TODO: check SLIM
 TODO: if SLIM binding to TRAF6 is confirmed then this may be a switch - short term NFkB, long term caspase
 
 
+Cluster XP_048581338
+Architecture Caspase recruit-PDZ-PDZ-PDZ-Guanylate kinase-ZU5
+KO: K05701 TJP1 tight junction protein
+CARMA / CARD11-like immune scaffolds (CARD fused to a MAGUK core), whose
+signature job is recruiting TRAF6 to activate NF-κB right at the plasma
+membrane.  ZO-1 (TJP1)–like junctional MAGUKs, which classically carry
+PDZ–PDZ–PDZ–SH3–GuK–ZU5 to organize cell-surface receptors and the
+cytoskeleton.
+TODO: check SLIM
 
-
+Cluster XP_058970169
+Malt1-like paracaspase
+TODO: check SLIM
 
