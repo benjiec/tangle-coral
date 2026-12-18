@@ -15,3 +15,18 @@ tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.f
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/math.faa /work/math /tmp
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain MATH math_cluster.tsv domain_cluster.tsv
 rm math_*
+
+
+# verify conserved Arg392, Phe410, and Lys469 in TRAF6, in the MATH domain. they should be, in hs NP_004611
+# Arg392: 387–398 KLCM-R-LHLQL
+# Phe410: 405–416 YISL-F-VHTMQ
+# Lys469: 464–475 IRNP-K-GFGYV
+
+tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py math.faa traf6_math.txt > traf6_math.faa
+docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/traf6_math.faa -out /app/traf6_math.msa
+
+# the aligned residue in the MSA should be
+# Arg392: 21
+# Phe410: 39
+# Lys469: 102
+
