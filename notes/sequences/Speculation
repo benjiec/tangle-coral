@@ -1,11 +1,30 @@
+
+Cluster XP_05860502
+Architecture: DD
+There is a SLIM of the pattern P[AST]ERI[FY] that appear to be conserved across several coral species
+This SLIM scored not as well on our AF screen, binding appears to be non-canonoical
+TODO: classify DD
+
+
+Cluster XP_058960490
+Architecture: DD
+There is a SLIM of the pattern PLEVxE that appear to be conserved across several coral species
+This SLIM scored atypical on our AF screen
+TODO: classify DD
+
+
+Cluster XP_068760236
+Architecture: DD
+There is a SLIM of the pattern PDExTF that appear to be conserved across several coral species
+This SLIM scored Medium, True, Atypical with our AF screen
+TODO: classify DD
+
+
 Cluster XP_058965386
 Architecture DD
-Not super high score for the DD for any family
-High # of TRAF6 and TRAF3 SLIMS
-Seems high lilelihood to be some kind of adaptor
+SLIM motifs not very conserved across species
 TODO: check SLIM
-
-Similar cluster: XP_068760236, XP_058960502, XP_058960490
+TODO: classify DD
 
 
 Cluster XP_032227307
