@@ -1,36 +1,29 @@
-
 Cluster XP_05860502
 Architecture: DD
 There is a SLIM of the pattern P[AST]ERI[FY] that appear to be conserved across several coral species
 This SLIM scored not as well on our AF screen, binding appears to be non-canonoical
-TODO: classify DD
 
 
 Cluster XP_027043735
 Architecture: DD
 There is a conserved SLIM across several species
-TODO: classify DD
-
 
 
 Cluster XP_058960490
 Architecture: DD
 There is a SLIM of the pattern PLEVxE that appear to be conserved across several coral species
 This SLIM scored atypical on our AF screen
-TODO: classify DD
 
 
 Cluster XP_068760236
 Architecture: DD
 There is a SLIM of the pattern PDExTF that appear to be conserved across several coral species
 This SLIM scored Medium, True, Atypical with our AF screen
-TODO: classify DD
 
 
 Cluster XP_058965386
 Architecture DD
 SLIM motifs not very conserved across species
-TODO: classify DD
 
 
 Cluster XP_032227307
@@ -55,7 +48,6 @@ Borrowed the CaM-AnkR-ROC-COR-DD architecture of hs DAPK1
 But instead of calcium signaling/sensing, KH is ssDNA/RNA binding, so may be a ssDNA/RNA sensing immunity
 Presence of TRAF6 SLIM not all quite in the same place but between KH and ROC
 Cluster size in terms of species is not huge
-TODO: check SLIM
 
 
 Cluster XP_022786301.1
@@ -66,7 +58,6 @@ Many coral members map to K06867, which just says uncharacterized protein
 K04984 should have transmembrane helices
 Coral DDs scored 50+ on Death_Ank, the best of the Death profiles
 TODO: all members of this cluster should be sent to DeepTMHMM
-TODO: may be our clustering is too broad
 
 
 Cluster XP_067047121.1
@@ -77,7 +68,6 @@ Combines human NLR and PIDD1 into single protein
 Acropora version described in literature
 Have TRAF6 binder upstream of ZU5
 SLIM conservation: not high, 60% of genome for a few consensus
-TODO: Coral DDs scored high on several DD profiles, should investigate
 
 
 Cluster KAK2553203
@@ -106,18 +96,13 @@ any TRAF6 motif) pulls the protease directly onto the activated
 TRAF6/signalosome complex, where the OTU domain immediately edits or erases the
 ubiquitin signal—preventing runaway inflammation or inappropriate cell death.
 
-TODO: confirm SLIM
-TODO: confirm last DD_short is real DD or not
-TODO: get all short DDs and see if we can align them
-TODO: check the OTU catalytic triad: look for the conserved catalytic Cys (in a D/ExCxxH–style or DGNC–like N-terminal loop) and the downstream His (often paired with an Asp/Asn)
-
 
 Cluster XP_022799607
 Architecture DED-PK-Caspase
 DED scored on high DED_caspase and DED_FADD
-TODO: check SLIM
-TODO: if SLIM binding to TRAF6 is confirmed then this may be a switch - short term NFkB, long term caspase
-Overall archtecture is highly conserved, but the SLIM site is 20AA from an AA. May be ok.
+If SLIM binding to TRAF6 is confirmed then this may be a switch - short term
+NFkB, long term caspase Overall archtecture is highly conserved, but the SLIM
+site is 20AA from an AA. May be ok.
 
 
 Cluster XP_048581338
@@ -134,6 +119,3 @@ SLIM: may be? there are some conservation among some sequences but not across al
 Cluster XP_058970169
 Malt1-like paracaspase
 SLIM conservation: across a few but not all species
-
-
-We can use Traf6 domain profile threshold 175, may be all sequences in traf6_math.faa

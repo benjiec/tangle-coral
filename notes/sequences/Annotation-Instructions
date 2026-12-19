@@ -5,12 +5,19 @@ related.
 The goal of the Codex/AI based annotation effort is to populate rows for each
 sequence cluster in the sequence_cluster_annotation.tsv file, with a member of
 the cluster, likely a good representative from a non-human species, as Cluster
-Member. AI efforts should populate rows with "Codex Curated Name" and "Codex
-Annotation" as Annotation Type. If it is very clear the row of this protein,
-"Receptor Signaling Role" (as Annotation Type) can be added, but please use the
-controlled vocabulary. If it is clear based on which other proteins a protein
-may interact with, also add a "Immune System Role" with "Pro-inflammatory" or
-"Apoptotic" as values.
+Member.
+
+AI annotation should populate rows with the following Annotation Type and
+Annotation Values (if controlled vocabularies are required).
+
+  1. "Codex Curated Name"
+  2. "Codex Annotation"
+  3. "Receptor Signaling Role": "Bridge/Adaptor", "Receptor", "Inhibitor", "Effector"
+  4. "Immune Pathway to Respond To": "Pathogen", "RNA/DNA", "Signaling
+     Molecule", "Env Stress", "Internal Stress", "Chemical", "Other"
+  5. "Involved in NFkB signaling": "Yes", "No"
+  6. "Involved in p38/JNK signaling": "Yes", "No"
+  7. "Involved in Apoptosis": "Yes", "No"
 
 Only one member from each sequence cluster needs to be populated. If a sequence
 cluster already has a member in the table, unless explicitly asked to review
@@ -28,10 +35,9 @@ Acceptance criteria for annotations:
 protein names to human proteins are at that level or above. Whereas assigned
 names from NCBI for other proteins are likely far below that level
 
-2. If an annotation cannot be produced confidently, a row should be added to
-the file with "Codex Comment" as the Annotation Type, with what information
-would be needed to enable an annotation as the Annotatino Value. Don't need to
-spell out what information you already have.
+2. If an annotation cannot be produced confidently, fill in Codex Annotation
+with information that would be needed to enable a more confident annotation. Do
+not spell out information you already have.
 
 3. Annotations should be specific enough to point to a function. For example,
 TRAF6 would be a very specific annotation, and assigning it means we are 80%
@@ -66,7 +72,9 @@ not be.
 
 For PK domains, check discovered motifs (e.g HRD, DFG) in the expected region
 of the domain to determine if the domain is likely to be catalytically active,
-versus a pseudokinase.
+versus a pseudokinase. Some proteins have two PK annotations that cover the
+complete PK Pfam annotation, with insertions on the protein sequence. Do not
+consider those as separate truncated PK annotations.
 
 Check family-specific evidence before assigning a broad domain name. For each
 candidate, check whether a top-ranked KEGG KO passes its model score threshold,
@@ -78,3 +86,14 @@ cluster members, together with an N-terminal death domain followed by the C14
 domain, supports MALT1-like paracaspase. Assign a specific paralog, substrate,
 or signaling role only when additional evidence supports it.
 
+Please consider subset of the domains that may be involved in a specific
+function in another known architecture, and describe what the shuffled domain
+architecture may be doing, in the annotation field. Domain shuffling is common
+among Coral species.
+
+For TRAF6 binding via SLIM, please consider the TRAF6 SLIM in the sequence
+motif table. Please consider presence of other domains and add to annotation
+this possibility under the correct context.
+
+If a cluster of proteins may interaction with another cluster, please specify
+this in the annotation.
