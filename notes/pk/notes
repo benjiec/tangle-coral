@@ -24,15 +24,3 @@ heap-py ~/git/tangle/heap/scripts/hmmscan.py \
 
 awk -F'\t' 'NR==1 || ($16 + 0) >= 200' domain_kinbase_all.tsv > domain_profile.tsv
 
-
-
-# Generate extended FA up to 1-260 with 25 AAs flanking
-
-python3 extend_pk.py
-
-docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 \
-  easy-cluster /work/pk.extended.faa /work/pk50 /tmp \
-  --min-seq-id 0.5 -c 0.8 --cov-mode 1 --cluster-mode 2
-echo "Cluster Repr\tCluster Member" | cat - pk50_cluster.tsv > pk50_cluster.tsv.t
-mv pk50_cluster.tsv.t pk50_cluster.tsv
-
