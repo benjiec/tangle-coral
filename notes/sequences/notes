@@ -117,3 +117,17 @@ mv sequence_assigned_names.tsv.tmp sequence_assigned_names.tsv
 
 sieve-py ~/git/tangle/sieve/scripts/manifest-to-genomic-loci.py \
   sequences.tsv genomic_loci.tsv
+
+
+
+# More specific analysis
+
+# Conserved motifs
+
+python3 traf6_conserved.py \
+  --fraction 0.6 \
+  --min-genomes 8 \
+  --death-domains-only \
+  > traf6_conserved_death_60.tsv
+
+

@@ -6,6 +6,13 @@ This SLIM scored not as well on our AF screen, binding appears to be non-canonoi
 TODO: classify DD
 
 
+Cluster XP_027043735
+Architecture: DD
+There is a conserved SLIM across several species
+TODO: classify DD
+
+
+
 Cluster XP_058960490
 Architecture: DD
 There is a SLIM of the pattern PLEVxE that appear to be conserved across several coral species
@@ -23,7 +30,6 @@ TODO: classify DD
 Cluster XP_058965386
 Architecture DD
 SLIM motifs not very conserved across species
-TODO: check SLIM
 TODO: classify DD
 
 
@@ -31,7 +37,16 @@ Cluster XP_032227307
 Architecture DD-DD-Tetratricopeptide repeat
 Scaffolds whatever TR finds with TRAF6 and whatever death domain recruits
 Bridge/Adaptor
-TODO: check SLIM
+There are some conservation among the potential TRAF6 motifs
+
+
+Cluster XP_044174410
+Architecture PK-Ig domain-PK-DD
+That architecture (PK – Ig – PK – DD) looks like an intracellular dual-kinase
+immune/stress scaffold—conceptually combining a dual-kinase signaling module
+(like human JAKs or RSK/SPEG kinases) with a Death-domain (DD) signalosome
+adaptor.
+TODO: confirm DeepTHHMM
 
 
 Cluster CAH3132287.1 
@@ -61,8 +76,8 @@ Coral NLR: NOD-like receptor-like innate immune sensor
 Combines human NLR and PIDD1 into single protein
 Acropora version described in literature
 Have TRAF6 binder upstream of ZU5
+SLIM conservation: not high, 60% of genome for a few consensus
 TODO: Coral DDs scored high on several DD profiles, should investigate
-TODO: check SLIM
 
 
 Cluster KAK2553203
@@ -102,6 +117,7 @@ Architecture DED-PK-Caspase
 DED scored on high DED_caspase and DED_FADD
 TODO: check SLIM
 TODO: if SLIM binding to TRAF6 is confirmed then this may be a switch - short term NFkB, long term caspase
+Overall archtecture is highly conserved, but the SLIM site is 20AA from an AA. May be ok.
 
 
 Cluster XP_048581338
@@ -112,9 +128,10 @@ signature job is recruiting TRAF6 to activate NF-κB right at the plasma
 membrane.  ZO-1 (TJP1)–like junctional MAGUKs, which classically carry
 PDZ–PDZ–PDZ–SH3–GuK–ZU5 to organize cell-surface receptors and the
 cytoskeleton.
-TODO: check SLIM
+SLIM: may be? there are some conservation among some sequences but not across all
+
 
 Cluster XP_058970169
 Malt1-like paracaspase
-TODO: check SLIM
+SLIM conservation: across a few but not all species
 
