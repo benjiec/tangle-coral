@@ -30,3 +30,11 @@ docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/traf6_ma
 # Phe410: 39
 # Lys469: 102
 
+
+# scoring existing motifs against Halpin/Keating PSSM. this should be run after
+# commands from sequences/notes
+
+cat ../*/sequences_all.faa |
+  sieve-py ~/git/tangle/sieve/scripts/traf6_extract_motif.py \
+    --fasta - ../sequences/sequence_motifs.tsv |
+  sieve-py traf6_score_motif.py --file - > traf6_scores.tsv
