@@ -13,7 +13,6 @@ cat res-pf00069_an.faa res-pf00069_hs.faa > sequences_all.faa
 
 tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF00069 1 4 pk.faa --domain-only
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/pk.faa /work/pk /tmp
-mv pk_rep_seq.fasta pk.rep.faa
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain PK pk_cluster.tsv domain_cluster.tsv
 rm pk_*
 
@@ -24,3 +23,16 @@ heap-py ~/git/tangle/heap/scripts/hmmscan.py \
   hmm/kinbase.hmm pk.faa domain_kinbase_all.tsv
 
 awk -F'\t' 'NR==1 || ($16 + 0) >= 200' domain_kinbase_all.tsv > domain_profile.tsv
+
+
+
+# Generate extended FA up to 1-260 with 25 AAs flanking
+
+python3 extend_pk.py
+
+docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 \
+  easy-cluster /work/pk.extended.faa /work/pk50 /tmp \
+  --min-seq-id 0.5 -c 0.8 --cov-mode 1 --cluster-mode 2
+echo "Cluster Repr\tCluster Member" | cat - pk50_cluster.tsv > pk50_cluster.tsv.t
+mv pk50_cluster.tsv.t pk50_cluster.tsv
+
