@@ -1,0 +1,768 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0512.1636                               -->
+<workbook original-version='18.1' source-build='2026.1.2 (20261.26.0512.1636)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='traf6_scores' inline='true' name='federated.1jr83ww0lv38m319la07b0krmsky' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='traf6_scores' name='textscan.1kibqhu18blcxl165ai501xop7ay'>
+            <connection class='textscan' directory='/Users/benjie/git/tangle/coral/notes/traf' filename='traf6_scores.tsv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation all='true' name='traf6_scores.tsv+' type='union'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+            <column datatype='string' name='Source' />
+            <column datatype='string' name='Name' />
+            <column datatype='string' name='Reference Status' />
+            <column datatype='string' name='Protein Accession' />
+            <column datatype='string' name='Consensus Start' />
+            <column datatype='string' name='Consensus End' />
+            <column datatype='string' name='Motif' />
+            <column datatype='string' name='Consensus' />
+            <column datatype='integer' name='Consensus Match' />
+            <column datatype='integer' name='Proline' />
+            <column datatype='integer' name='Charge' />
+            <column datatype='integer' name='Bulk' />
+            <column datatype='integer' name='Unfavorable Count' />
+            <column datatype='integer' name='Favorable Count' />
+            <column datatype='real' name='PSSM Core' />
+            <column datatype='real' name='PSSM Raw' />
+            <column datatype='real' name='PSSM Normalized' />
+            <column datatype='string' name='Experimental Binder' />
+            <column datatype='string' name='Experimental Method' />
+            <column datatype='string' name='Score Status' />
+            <column datatype='string' name='Table Name' />
+          </columns>
+          <relation connection='textscan.1kibqhu18blcxl165ai501xop7ay' name='traf6_scores.tsv' table='[traf6_scores#tsv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+              <column datatype='string' name='Source' ordinal='0' />
+              <column datatype='string' name='Name' ordinal='1' />
+              <column datatype='string' name='Reference Status' ordinal='2' />
+              <column datatype='string' name='Protein Accession' ordinal='3' />
+              <column datatype='integer' name='Consensus Start' ordinal='4' />
+              <column datatype='integer' name='Consensus End' ordinal='5' />
+              <column datatype='string' name='Motif' ordinal='6' />
+              <column datatype='string' name='Consensus' ordinal='7' />
+              <column datatype='integer' name='Consensus Match' ordinal='8' />
+              <column datatype='integer' name='Proline' ordinal='9' />
+              <column datatype='integer' name='Charge' ordinal='10' />
+              <column datatype='integer' name='Bulk' ordinal='11' />
+              <column datatype='integer' name='Unfavorable Count' ordinal='12' />
+              <column datatype='integer' name='Favorable Count' ordinal='13' />
+              <column datatype='real' name='PSSM Core' ordinal='14' />
+              <column datatype='real' name='PSSM Raw' ordinal='15' />
+              <column datatype='real' name='PSSM Normalized' ordinal='16' />
+              <column datatype='string' name='Experimental Binder' ordinal='17' />
+              <column datatype='string' name='Experimental Method' ordinal='18' />
+              <column datatype='string' name='Score Status' ordinal='19' />
+            </columns>
+          </relation>
+          <relation connection='textscan.1kibqhu18blcxl165ai501xop7ay' name='traf6_reference.tsv' table='[traf6_reference#tsv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+              <column datatype='string' name='Source' ordinal='0' />
+              <column datatype='string' name='Name' ordinal='1' />
+              <column datatype='string' name='Reference Status' ordinal='2' />
+              <column datatype='string' name='Protein Accession' ordinal='3' />
+              <column datatype='string' name='Consensus Start' ordinal='4' />
+              <column datatype='string' name='Consensus End' ordinal='5' />
+              <column datatype='string' name='Motif' ordinal='6' />
+              <column datatype='string' name='Consensus' ordinal='7' />
+              <column datatype='integer' name='Consensus Match' ordinal='8' />
+              <column datatype='integer' name='Proline' ordinal='9' />
+              <column datatype='integer' name='Charge' ordinal='10' />
+              <column datatype='integer' name='Bulk' ordinal='11' />
+              <column datatype='integer' name='Unfavorable Count' ordinal='12' />
+              <column datatype='integer' name='Favorable Count' ordinal='13' />
+              <column datatype='real' name='PSSM Core' ordinal='14' />
+              <column datatype='real' name='PSSM Raw' ordinal='15' />
+              <column datatype='real' name='PSSM Normalized' ordinal='16' />
+              <column datatype='boolean' name='Experimental Binder' ordinal='17' />
+              <column datatype='string' name='Experimental Method' ordinal='18' />
+              <column datatype='string' name='Score Status' ordinal='19' />
+            </columns>
+          </relation>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Source</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Source]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Source</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Name]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Reference Status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Reference Status]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Reference Status</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Protein Accession</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Protein Accession]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Protein Accession</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Consensus Start</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Consensus Start]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Consensus Start</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Consensus End</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Consensus End]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Consensus End</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Motif</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Motif]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Motif</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Consensus</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Consensus]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Consensus</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Consensus Match</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Consensus Match]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Consensus Match</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Proline</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Proline]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Proline</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Charge</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Charge]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Charge</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Bulk</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Bulk]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Bulk</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Unfavorable Count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Unfavorable Count]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Unfavorable Count</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Favorable Count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Favorable Count]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Favorable Count</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PSSM Core</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PSSM Core]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>PSSM Core</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PSSM Raw</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PSSM Raw]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>PSSM Raw</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PSSM Normalized</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[PSSM Normalized]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>PSSM Normalized</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Experimental Binder</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Experimental Binder]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Experimental Binder</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Experimental Method</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Experimental Method]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Experimental Method</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Score Status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Score Status]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Score Status</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Table Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Table Name]</local-name>
+            <parent-name>[traf6_scores.tsv+]</parent-name>
+            <remote-alias>Table Name</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column aggregation='Sum' datatype='integer' name='[Unfavorable Count]' role='dimension' type='ordinal' />
+      <column caption='traf6_scores.tsv' datatype='table' name='[__tableau_internal_object_id__].[traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='traf6_scores.tsv' id='traf6_scores.tsv_0C39478220B24F4EA968CD0A7C4F8C6E'>
+            <properties context=''>
+              <relation all='true' name='traf6_scores.tsv+' type='union'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+                  <column datatype='string' name='Source' />
+                  <column datatype='string' name='Name' />
+                  <column datatype='string' name='Reference Status' />
+                  <column datatype='string' name='Protein Accession' />
+                  <column datatype='string' name='Consensus Start' />
+                  <column datatype='string' name='Consensus End' />
+                  <column datatype='string' name='Motif' />
+                  <column datatype='string' name='Consensus' />
+                  <column datatype='integer' name='Consensus Match' />
+                  <column datatype='integer' name='Proline' />
+                  <column datatype='integer' name='Charge' />
+                  <column datatype='integer' name='Bulk' />
+                  <column datatype='integer' name='Unfavorable Count' />
+                  <column datatype='integer' name='Favorable Count' />
+                  <column datatype='real' name='PSSM Core' />
+                  <column datatype='real' name='PSSM Raw' />
+                  <column datatype='real' name='PSSM Normalized' />
+                  <column datatype='string' name='Experimental Binder' />
+                  <column datatype='string' name='Experimental Method' />
+                  <column datatype='string' name='Score Status' />
+                  <column datatype='string' name='Table Name' />
+                </columns>
+                <relation connection='textscan.1kibqhu18blcxl165ai501xop7ay' name='traf6_scores.tsv' table='[traf6_scores#tsv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+                    <column datatype='string' name='Source' ordinal='0' />
+                    <column datatype='string' name='Name' ordinal='1' />
+                    <column datatype='string' name='Reference Status' ordinal='2' />
+                    <column datatype='string' name='Protein Accession' ordinal='3' />
+                    <column datatype='integer' name='Consensus Start' ordinal='4' />
+                    <column datatype='integer' name='Consensus End' ordinal='5' />
+                    <column datatype='string' name='Motif' ordinal='6' />
+                    <column datatype='string' name='Consensus' ordinal='7' />
+                    <column datatype='integer' name='Consensus Match' ordinal='8' />
+                    <column datatype='integer' name='Proline' ordinal='9' />
+                    <column datatype='integer' name='Charge' ordinal='10' />
+                    <column datatype='integer' name='Bulk' ordinal='11' />
+                    <column datatype='integer' name='Unfavorable Count' ordinal='12' />
+                    <column datatype='integer' name='Favorable Count' ordinal='13' />
+                    <column datatype='real' name='PSSM Core' ordinal='14' />
+                    <column datatype='real' name='PSSM Raw' ordinal='15' />
+                    <column datatype='real' name='PSSM Normalized' ordinal='16' />
+                    <column datatype='string' name='Experimental Binder' ordinal='17' />
+                    <column datatype='string' name='Experimental Method' ordinal='18' />
+                    <column datatype='string' name='Score Status' ordinal='19' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.1kibqhu18blcxl165ai501xop7ay' name='traf6_reference.tsv' table='[traf6_reference#tsv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+                    <column datatype='string' name='Source' ordinal='0' />
+                    <column datatype='string' name='Name' ordinal='1' />
+                    <column datatype='string' name='Reference Status' ordinal='2' />
+                    <column datatype='string' name='Protein Accession' ordinal='3' />
+                    <column datatype='string' name='Consensus Start' ordinal='4' />
+                    <column datatype='string' name='Consensus End' ordinal='5' />
+                    <column datatype='string' name='Motif' ordinal='6' />
+                    <column datatype='string' name='Consensus' ordinal='7' />
+                    <column datatype='integer' name='Consensus Match' ordinal='8' />
+                    <column datatype='integer' name='Proline' ordinal='9' />
+                    <column datatype='integer' name='Charge' ordinal='10' />
+                    <column datatype='integer' name='Bulk' ordinal='11' />
+                    <column datatype='integer' name='Unfavorable Count' ordinal='12' />
+                    <column datatype='integer' name='Favorable Count' ordinal='13' />
+                    <column datatype='real' name='PSSM Core' ordinal='14' />
+                    <column datatype='real' name='PSSM Raw' ordinal='15' />
+                    <column datatype='real' name='PSSM Normalized' ordinal='16' />
+                    <column datatype='boolean' name='Experimental Binder' ordinal='17' />
+                    <column datatype='string' name='Experimental Method' ordinal='18' />
+                    <column datatype='string' name='Score Status' ordinal='19' />
+                  </columns>
+                </relation>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='traf6_scores' name='federated.1jr83ww0lv38m319la07b0krmsky' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jr83ww0lv38m319la07b0krmsky'>
+            <column datatype='string' name='[Consensus]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Motif]' role='dimension' type='nominal' />
+            <column datatype='real' name='[PSSM Normalized]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Protein Accession]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Reference Status]' role='dimension' type='nominal' />
+            <column aggregation='Sum' datatype='integer' name='[Unfavorable Count]' role='dimension' type='ordinal' />
+            <column-instance column='[Consensus]' derivation='None' name='[none:Consensus:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Motif]' derivation='None' name='[none:Motif:nk]' pivot='key' type='nominal' />
+            <column-instance column='[PSSM Normalized]' derivation='None' name='[none:PSSM Normalized:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Protein Accession]' derivation='None' name='[none:Protein Accession:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Reference Status]' derivation='None' name='[none:Reference Status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Unfavorable Count]' derivation='None' name='[none:Unfavorable Count:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1jr83ww0lv38m319la07b0krmsky].[none:Reference Status:nk]' />
+              <lod column='[federated.1jr83ww0lv38m319la07b0krmsky].[none:Protein Accession:nk]' />
+              <lod column='[federated.1jr83ww0lv38m319la07b0krmsky].[none:Consensus:nk]' />
+              <lod column='[federated.1jr83ww0lv38m319la07b0krmsky].[none:Motif:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1jr83ww0lv38m319la07b0krmsky].[none:PSSM Normalized:qk]</rows>
+        <cols>([federated.1jr83ww0lv38m319la07b0krmsky].[none:Reference Status:nk] / [federated.1jr83ww0lv38m319la07b0krmsky].[none:Unfavorable Count:ok])</cols>
+      </table>
+      <simple-id uuid='{3EF2CC14-164A-47A6-BC02-2FDE8EA3A74F}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.1jr83ww0lv38m319la07b0krmsky].[none:Reference Status:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-width' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1jr83ww0lv38m319la07b0krmsky].[none:Consensus:nk]</field>
+            <field>[federated.1jr83ww0lv38m319la07b0krmsky].[none:Motif:nk]</field>
+            <field>[federated.1jr83ww0lv38m319la07b0krmsky].[none:Protein Accession:nk]</field>
+            <field>[federated.1jr83ww0lv38m319la07b0krmsky].[none:Reference Status:nk]</field>
+            <field>[federated.1jr83ww0lv38m319la07b0krmsky].[none:Source:nk]</field>
+            <field>[federated.1jr83ww0lv38m319la07b0krmsky].[none:Unfavorable Count:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{84F2767C-0483-49D3-933B-B3F5F9C59B0F}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='384' name='Sheet 1' width='384'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>

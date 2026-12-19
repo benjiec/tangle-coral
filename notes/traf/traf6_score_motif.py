@@ -23,8 +23,41 @@ PANEL = (
 KEYS = ('Protein Accession', 'Consensus Start', 'Consensus End')
 HEADER = ('Source', 'Name', 'Reference Status', *KEYS, 'Motif', 'Consensus',
           'Consensus Match', 'Proline', 'Charge', 'Bulk', 'Unfavorable Count',
-          'Favorable Count', 'PSSM Core', 'PSSM Raw', 'PSSM Normalized', 'Score Status')
+          'Favorable Count', 'PSSM Core', 'PSSM Raw', 'PSSM Normalized',
+          'Experimental Binder', 'Experimental Method', 'Score Status')
 AMINO_ACIDS = frozenset('ACDEFGHIKLMNPQRSTVWY')
+EXPERIMENTS = {
+    'Screen Binder': (True, 'Cell-surface display'),
+    'Screen Nonbinder': (False, 'Cell-surface display'),
+    'Verified': (True, 'Prior validation (Table S3)'),
+    'Candidate': ('', ''),
+    '': ('', ''),
+}
+
+
+def screen_rows(binders, nonbinders):
+    """Read the authors' final binder list and processed nonbinder CSV in file order."""
+    reader = csv.DictReader(nonbinders)
+    if 'AA_seq' not in (reader.fieldnames or ()):
+        raise ValueError('missing AA_seq in nonbinder CSV')
+    groups = (
+        ('Screen Binder', 236, [line.strip() for line in binders if line.strip()]),
+        ('Screen Nonbinder', 1200, [row['AA_seq'] for row in reader]),
+    )
+    seen = set()
+    rows = []
+    for status, expected, sequences in groups:
+        if len(sequences) != expected:
+            raise ValueError(f'{status}: expected {expected} sequences, got {len(sequences)}')
+    for status, _, sequences in groups:
+        for i, seq in enumerate(sequences, 1):
+            if not seq or len(seq) != 9 or seq[3:6:2] != 'PE' or set(seq) - AMINO_ACIDS:
+                raise ValueError(f'{status} row {i}: invalid xxxPxExxx sequence {seq!r}')
+            if seq in seen:
+                raise ValueError(f'duplicate screen sequence {seq}')
+            seen.add(seq)
+            rows.append((status, f'{status} {i}', seq))
+    return rows
 
 
 def features(seq):
@@ -85,8 +118,19 @@ def main(argv=None):
     group = parser.add_mutually_exclusive_group(required=True)
     group.add_argument('motif', nargs='?', help='six or nine residues, or - for stdin')
     group.add_argument('--file', help='one motif per line or extraction TSV, - for stdin')
+    group.add_argument('--reference-table', nargs=2, metavar=('BINDERS_TXT', 'NONBINDERS_CSV'),
+                       help='score the two published screening lists and append Table S3')
     parser.add_argument('--no-references', action='store_true')
     args = parser.parse_args(argv)
+    if args.reference_table and (args.no_references or args.reference_table == ['-', '-']):
+        parser.error('--reference-table requires the panel and at most one stdin input')
+    if args.reference_table:
+        try:
+            with open_file_to_read(args.reference_table[0]) as positive, \
+                    open_file_to_read(args.reference_table[1]) as negative:
+                screen = screen_rows(positive, negative)
+        except (ValueError, OSError, csv.Error) as exc:
+            parser.error(str(exc))
     model = json.loads(Path(__file__).with_name('traf6_pssm.json').read_text())
     writer = csv.writer(sys.stdout, delimiter='\t', lineterminator='\n')
     writer.writerow(HEADER)
@@ -96,8 +140,9 @@ def main(argv=None):
         if len(seq) not in ((6, 7, 8, 9) if extracted else (6, 9)) or not seq.isascii() or not seq.isalpha():
             raise ValueError(f'{name or keys}: expected 6 or 9 standard amino acids, got {motif!r}')
         prefix = ('Halpin/Keating' if status else 'Input', name, status, *keys, seq, seq[-6:])
+        experiment = EXPERIMENTS[status]
         if set(seq[-6:]) - AMINO_ACIDS:
-            writer.writerow((*prefix, *([''] * 9), 'Nonstandard core'))
+            writer.writerow((*prefix, *([''] * 9), *experiment, 'Nonstandard core'))
             return
         ambiguous = bool(set(seq[:-6]) - AMINO_ACIDS)
         observed = seq[-6:] if ambiguous else seq
@@ -112,10 +157,14 @@ def main(argv=None):
         else:
             reason = 'Complete'
         writer.writerow((*prefix, int(values[0] is not None), int(p), int(c), int(b),
-                         p+c+b, f, *('' if v is None else f'{v:.9f}' for v in values), reason))
+                         p+c+b, f, *('' if v is None else f'{v:.9f}' for v in values),
+                         *experiment, reason))
 
     try:
-        if args.file is not None or args.motif == '-':
+        if args.reference_table:
+            for status, name, motif in screen:
+                emit(name, ('', '', ''), motif, status=status)
+        elif args.file is not None or args.motif == '-':
             with open_file_to_read(args.file or '-') as stream:
                 for item in inputs(stream):
                     emit(*item)

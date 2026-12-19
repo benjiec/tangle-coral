@@ -31,6 +31,10 @@ docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/traf6_ma
 # Lys469: 102
 
 
+# NOTE: turns out Halpin/Keating result does not provide any correlation
+# between PSSM and endogenous behavior in human cells. So the scoring is not
+# very informative. The analysis is included here for reference.
+#
 # scoring existing motifs against Halpin/Keating PSSM. this should be run after
 # commands from sequences/notes
 
