@@ -23,12 +23,27 @@ rm math_*
 # Lys469: 464–475 IRNP-K-GFGYV
 
 tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py math.faa traf6_math.txt > traf6_math.faa
-docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/traf6_math.faa -out /app/traf6_math.msa
+docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/traf6_math.faa -out /app/traf6_math_anthozoa.msa
+hmmbuild traf6_math_anthozoa.hmm traf6_math_anthozoa.msa
+sieve-py ~/git/tangle/sieve/scripts/hmmsearch-threshold.py \
+  --hmm traf6_math_anthozoa.hmm \
+  --positive-fasta traf6_math.faa \
+  --all-fasta math.faa \
+  --output x
 
 # the aligned residue in the MSA should be
 # Arg392: 21
 # Phe410: 39
 # Lys469: 102
+
+heap-py ~/git/tangle/heap/scripts/hmmscan.py \
+  --query-database-name - \
+  --target-database-name tangle \
+  --cpus 2 \
+  traf6_math_anthozoa.hmm math.faa domain_profile_all.tsv
+awk -F'\t' 'NR==1 || ($16 + 0) >= 150' domain_profile_all.tsv > domain_profile.tsv
+rm domain_profile_all.tsv
+
 
 
 # NOTE: turns out Halpin/Keating result does not provide any correlation
