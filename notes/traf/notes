@@ -40,9 +40,7 @@ heap-py ~/git/tangle/heap/scripts/hmmscan.py \
   --query-database-name - \
   --target-database-name tangle \
   --cpus 2 \
-  traf6_math_anthozoa.hmm math.faa domain_profile_all.tsv
-awk -F'\t' 'NR==1 || ($16 + 0) >= 150' domain_profile_all.tsv > domain_profile.tsv
-rm domain_profile_all.tsv
+  traf6_math_anthozoa.hmm math.faa domain_profile.tsv
 
 
 
