@@ -14,7 +14,10 @@ The file reader accepts gzip or stdin (-). Use --no-references to omit the S3 pa
 
 Extraction selects only traf6_binding_strict and preserves query_accession,
 query_start and query_end as Protein Accession, Consensus Start and Consensus End.
-Coordinates are zero-based, end-exclusive. The scanner excludes H at +5.
+Coordinates are zero-based, end-exclusive. The strict scanner and interface
+matcher use `P[^P]E[^P][^P][FYWDE]`, excluding P at +1 through +5 and H at +5.
+Extraction trusts the stored label. Regenerate the motif detections before
+extraction to apply the new rule to previously scanned proteins.
 The paper's consensus P.E..[FYWHDE] includes it. To check H manually use the scorer.
 Supply unique FASTA accessions with the same sequences used for detection.
 Missing accessions, invalid intervals or a conflicting target_model stop extraction.
@@ -70,6 +73,9 @@ a common assay. Both output tables contain the same 12 S3 rows. When combining
 them, take only Source = Input from traf6_scores.tsv.
 
 ### Retention by filter
+
+The input counts below and the saved `traf6_scores.tsv` reflect the earlier
+`P.E..[FYWDE]` scan, which allowed P at +1, +3 and +4.
 
 | Group | Total | Unfavorable Count < 2 | With normalized score, before filtering | Count < 2 and score ≥ 0.01 | Count < 2 and score ≥ 0.05 |
 |---|---:|---:|---:|---:|---:|
