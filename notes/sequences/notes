@@ -63,6 +63,29 @@ grep -v "query_accession" domain_profile.tsv >> domain_profile.tsv.tmp
 mv domain_profile.tsv.tmp domain_profile.tsv
 
 
+# Domain trees
+
+rm -rf domain_tree_nodes.tsv
+rm -rf domain_tree_members.tsv
+
+cat ../ded/domain_tree_nodes.tsv >> domain_tree_nodes.tsv
+cat ../ded/domain_tree_members.tsv >> domain_tree_members.tsv
+cat ../dd/domain_tree_nodes.tsv >> domain_tree_nodes.tsv
+cat ../dd/domain_tree_members.tsv >> domain_tree_members.tsv
+cat ../card/domain_tree_nodes.tsv >> domain_tree_nodes.tsv
+cat ../card/domain_tree_members.tsv >> domain_tree_members.tsv
+cat ../tir/domain_tree_nodes.tsv >> domain_tree_nodes.tsv
+cat ../tir/domain_tree_members.tsv >> domain_tree_members.tsv
+
+head -1 domain_tree_nodes.tsv > domain_tree_nodes.tsv.tmp
+grep -v "Node ID" domain_tree_nodes.tsv >> domain_tree_nodes.tsv.tmp
+mv domain_tree_nodes.tsv.tmp domain_tree_nodes.tsv
+
+head -1 domain_tree_members.tsv > domain_tree_members.tsv.tmp
+grep -v "Node ID" domain_tree_members.tsv >> domain_tree_members.tsv.tmp
+mv domain_tree_members.tsv.tmp domain_tree_members.tsv
+
+
 # Sequences assigned to Profiles
 rm profiles.tsv
 cat ../p62/profile_*.tsv >> profiles.tsv
