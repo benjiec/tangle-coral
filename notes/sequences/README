@@ -14,6 +14,14 @@ sequences.tsv.
 domain_profile.tsv: More specific HMM profile scores for domain sequences.
 query_accession column joins Cluster Member column of domain_cluster.tsv.
 
+domain_tree_members.tsv: Domain cluster representatives were grouped into a
+phylogenetic tree using IQTree. This table includes all leaves (including those
+from subtree) within a tree node. Domain accession joins with Cluster Repr
+column of domain_cluster.tsv.
+
+domain_tree_nodes.tsv: Node ID column joins the Node ID column of
+domain_tree_members.tsv.
+
 profiles.tsv: Which sequences belong to established HMM profiles. Protein
 Accession column joins with sequence_accession of sequences.tsv. These profiles
 are Anthozoa specific.
