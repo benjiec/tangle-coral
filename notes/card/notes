@@ -23,13 +23,14 @@ cat res-pf00619_an.faa res-pf00619_hs.faa res-pf16739_an.faa res-pf16739_hs.faa 
 tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py sequences_all.faa sequences_all.faa.u
 mv sequences_all.faa.u sequences_all.faa
 
-tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF00619 1 2 card_00619.faa --domain-only
-tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF16739 1 2 card_16739.faa --domain-only
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF00619 1 2 card_00619.faa --domain-only --merge
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF16739 1 2 card_16739.faa --domain-only --merge
 cat card_00619.faa card_16739.faa > card.faa
 rm card_00619.faa card_16739.faa
 
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/card.faa /work/card /tmp --cluster-reassign 1
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain CARD card_cluster.tsv domain_cluster.tsv
+cp card_rep_seq.fasta card.rep.faa
 rm card_*
 
 heap-py ~/git/tangle/heap/scripts/hmmscan.py \
@@ -39,4 +40,15 @@ heap-py ~/git/tangle/heap/scripts/hmmscan.py \
   ../cdd/card.hmm card.faa domain_profile_all.tsv
 awk -F'\t' 'NR==1 || ($16 + 0) >= 25' domain_profile_all.tsv > domain_profile.tsv
 rm domain_profile_all.tsv
+
+docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/card.rep.faa -out /app/card.rep.msa
+~/iqtree-3.1.3-macOS/bin/iqtree3 -s card.rep.msa -B 1000 --alrt 1000
+
+tangle-py ~/git/tangle/tangle/scripts/domain_tree.py \
+    card.rep.msa.iqtree \
+    --domain-type CARD \
+    --output-dir . --output-prefix domain_tree
+mv card.rep.msa.iqtree domain_tree.iqtree
+mv card.rep.msa.treefile domain_tree.treefile
+rm card.rep.*
 

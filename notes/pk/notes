@@ -11,7 +11,7 @@ sieve-py ~/git/tangle/sieve/scripts/pfam-find-matches.py PF00069 \
 
 cat res-pf00069_an.faa res-pf00069_hs.faa > sequences_all.faa
 
-tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF00069 1 4 pk.faa --domain-only
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF00069 1 4 pk.faa --domain-only --merge
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/pk.faa /work/pk /tmp --cluster-reassign 1
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain PK pk_cluster.tsv domain_cluster.tsv
 rm pk_*
@@ -23,4 +23,5 @@ heap-py ~/git/tangle/heap/scripts/hmmscan.py \
   hmm/kinbase.hmm pk.faa domain_kinbase_all.tsv
 
 awk -F'\t' 'NR==1 || ($16 + 0) >= 200' domain_kinbase_all.tsv > domain_profile.tsv
+rm domain_kinbase_all.tsv
 
