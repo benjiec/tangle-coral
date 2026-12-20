@@ -12,12 +12,16 @@ Annotation Values (if controlled vocabularies are required).
 
   1. "Codex Curated Name"
   2. "Codex Annotation"
-  3. "Receptor Signaling Role": "Bridge/Adaptor", "Receptor", "Inhibitor", "Effector"
+  3. "Receptor Signaling Role": "Adaptor/Bridge", "Receptor", "Inhibitor",
+      "Effector", or empty if uncertain. Use comma to separate multiple
+      possibilities.
   4. "Immune Pathway to Respond To": "Pathogen", "RNA/DNA", "Signaling
-     Molecule", "Env Stress", "Internal Stress", "Chemical", "Other"
-  5. "Involved in NFkB signaling": "Yes", "No"
-  6. "Involved in p38/JNK signaling": "Yes", "No"
-  7. "Involved in Apoptosis": "Yes", "No"
+     Molecule", "Env Stress", "Internal Stress", "Chemical", "Other", or
+     empty if uncertain. Use comma to separate multiple possibilities.
+  5. "Involved in NFkB signaling": "Yes", "No", or empty if uncertain
+  6. "Involved in p38/JNK signaling": "Yes", "No", or empty if uncertain
+  7. "Involved in Apoptosis": "Yes", "No", or empty if uncertain
+  8. "Codex Citation": leave any citation that supports the annotation.
 
 Only one member from each sequence cluster needs to be populated. If a sequence
 cluster already has a member in the table, unless explicitly asked to review
@@ -31,23 +35,28 @@ standards. Revise otherwise.
 
 Acceptance criteria for annotations:
 
-1. Annotations should be above 80% confidence level. For example, assigned
-protein names to human proteins are at that level or above. Whereas assigned
-names from NCBI for other proteins are likely far below that level
+1. Codex Curated Name should be above 80% confidence level. For example,
+assigned protein names to human proteins are at that level or above. Whereas
+assigned names from NCBI for other proteins are likely far below that level.
+For other fields, apply 80% confidence level when requiring a specific answer
+or leave blank. For Codex Annotation, please feel free to enumerate
+possibilities given the data if not a single answer is above the 80% confidence
+level, and indicate what data would help increase confidence level. Note that
+experimentation is not possible, so only mention computational data.
 
-2. If an annotation cannot be produced confidently, fill in Codex Annotation
-with information that would be needed to enable a more confident annotation. Do
-not spell out information you already have.
-
-3. Annotations should be specific enough to point to a function. For example,
+2. Annotations should be specific enough to point to a function. For example,
 TRAF6 would be a very specific annotation, and assigning it means we are 80%
 certain that this protein takes the function of human TRAF6 protein in a
 signaling pathway.
 
-4. Annotations should explain or be consistent with all the domains found for
+3. Annotations should explain or be consistent with all the domains found for
 that protein. For example, if a protein's domain architecture is DED-DD-PK,
 then an annotation "FADD-like" does not cover the PK domain and therefore is
 not specific enough and consistent with the domains found in that protein.
+
+4. If annotation for a cluster member is found to be inconsistent with evidence
+for other members of the cluster, please indicate so in the Codex Annotation
+field that other members of the cluster may have different function.
 
 
 Function assessment:
@@ -61,6 +70,10 @@ cluster that also contains a PK domain from a human protein with a known
 function, then there is some function that may be inferred from this
 relationship. The annotation should reflect that, with an "-like" suffix to
 indicate that it's a putative assignment.
+
+Prefer non-human member when a cluster representative is a human protein,
+although please consider the inclusion of a human represenative with
+established functional annotation in the cluster as evidence.
 
 Some domains (e.g. PK, DD, CARD, DED) have HMM scan scores from sub-domain
 profiles. Because these profiles did not include coral proteins, there are no
