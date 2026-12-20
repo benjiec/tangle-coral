@@ -12,7 +12,7 @@ sieve-py ~/git/tangle/sieve/scripts/pfam-find-matches.py PF21355 \
 cat res-pf21355_an.faa res-pf21355_hs.faa > sequences_all.faa
 
 tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF21355 1 2 math.faa --domain-only
-docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/math.faa /work/math /tmp
+docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/math.faa /work/math /tmp --cluster-reassign 1
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain MATH math_cluster.tsv domain_cluster.tsv
 rm math_*
 

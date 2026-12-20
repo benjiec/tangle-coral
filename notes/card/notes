@@ -28,7 +28,7 @@ tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.f
 cat card_00619.faa card_16739.faa > card.faa
 rm card_00619.faa card_16739.faa
 
-docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/card.faa /work/card /tmp
+docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/card.faa /work/card /tmp --cluster-reassign 1
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain CARD card_cluster.tsv domain_cluster.tsv
 rm card_*
 
