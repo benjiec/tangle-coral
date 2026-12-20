@@ -1,11 +1,24 @@
 
-Please review the README file to understand how the files in this directory are
-related.
+Objective
 
-The goal of the Codex/AI based annotation effort is to populate rows for each
-sequence cluster in the sequence_cluster_annotation.tsv file, with a member of
-the cluster, likely a good representative from a non-human species, as Cluster
-Member.
+Reconstruct coral immune signaling pathways from the evidence available for
+each sequence cluster. A useful annotation explains what input the protein
+might respond to, what it could do in the pathway, where the signal could go
+next, and which connections remain unresolved. A cluster can help explain a
+step even when its precise molecular identity or binding partner is unknown.
+
+Read README for table relationships and Speculation for hypotheses to check.
+Use the field names and values below when the README lists older vocabulary.
+Check each proposed cluster against current membership. Treat earlier notes,
+model predictions and Codex annotations as leads. Trace claims to the underlying
+records or literature before using them as evidence.
+
+Output
+
+Use sequence_cluster_annotation.tsv, one row per populated Annotation Type
+for the selected Cluster Member. Keep the three existing columns. Omit rows
+for empty values. Preserve Human Curated Name. Combine reasoning, alternatives
+and unresolved questions in one Codex Annotation. Do not add Codex Comment.
 
 AI annotation should populate rows with the following Annotation Type and
 Annotation Values (if controlled vocabularies are required).
@@ -13,11 +26,10 @@ Annotation Values (if controlled vocabularies are required).
   1. "Codex Curated Name"
   2. "Codex Annotation"
   3. "Receptor Signaling Role": "Adaptor/Bridge", "Receptor", "Inhibitor",
-      "Effector", or empty if uncertain. Use comma to separate multiple
-      possibilities.
+      "Effector", or empty if uncertain. Separate supported roles with commas.
   4. "Immune Pathway to Respond To": "Pathogen", "RNA/DNA", "Signaling
      Molecule", "Env Stress", "Internal Stress", "Chemical", "Other", or
-     empty if uncertain. Use comma to separate multiple possibilities.
+     empty if uncertain. Separate supported inputs with commas.
   5. "Involved in NFkB signaling": "Yes", "No", or empty if uncertain
   6. "Involved in p38/JNK signaling": "Yes", "No", or empty if uncertain
   7. "Involved in Apoptosis": "Yes", "No", or empty if uncertain
@@ -25,8 +37,50 @@ Annotation Values (if controlled vocabularies are required).
 
 Only one member from each sequence cluster needs to be populated. If a sequence
 cluster already has a member in the table, unless explicitly asked to review
-the annotation, that cluster should be skipped. Otherwise, it is best to use
-the cluster representative sequence for annotation.
+the annotation, that cluster should be skipped. Otherwise, prefer the cluster
+representative when non-human. If human, choose a representative non-human
+member when available and retain characterized human members as comparators.
+Identify the actual evidence-bearing accession when it differs from the
+selected member.
+
+How to record pathway evidence
+
+Assess identity, signaling role, stimulus, downstream outcome and each proposed
+interaction separately. Uncertainty about one does not erase evidence for
+another. For example, if recruitment is well supported but the receptor is
+unknown, record Adaptor/Bridge and describe the unresolved upstream link.
+
+* Receptor Signaling Role describes the protein's contribution. Use Receptor
+  for sensing an input, Adaptor/Bridge for recruitment or assembly, Inhibitor
+  for supported negative regulation and Effector for executing a response.
+  Describe additional mechanisms such as ubiquitin editing in Codex Annotation.
+* Immune Pathway to Respond To describes the initiating stimulus category.
+  Put named pathways and immediate upstream proteins in Codex Annotation.
+  Distinguish a direct input from participation downstream. A shared adaptor
+  does not inherit every stimulus associated with its possible receptors.
+* For comma-separated values, each value must independently meet the confidence
+  criterion. Put competing possibilities that fall below it in the narrative.
+* Assess NFkB, p38/JNK and apoptosis separately. Yes requires evidence for
+  participation, including inhibition when supported. Explain direction in
+  the narrative. No requires evidence against participation in the relevant
+  context. Omit the row when evidence is missing or contradictory.
+* Use Codex Citation for traceable sources. Give accessions, table names,
+  motif coordinates, profile IDs or tree node IDs as appropriate. Distinguish
+  evidence from a coral protein, another anthozoan and a human reference.
+
+Write Codex Annotation so a reader can recover the proposed pathway step.
+Cover the following points in concise prose where relevant.
+
+1. State the observed architecture and the strongest evidence for identity.
+2. Name the proposed pathway and role. Describe the upstream stimulus or
+   recruiter and downstream target or outcome. Identify which are unknown.
+3. For each proposed connection, distinguish direct binding, membership in a
+   complex, regulation and a downstream response. State the evidence for each
+   end separately. Give candidate cluster accessions where available.
+4. Give the strongest alternative or conflicting observation, the weakest
+   inference and the computational comparison most likely to resolve it.
+   Leave a gap open when no candidate fits. Avoid inventing a pathway role
+   for a cluster with no specific immune evidence.
 
 Once you have determined an annotation for a sequence cluster, run through each
 of the following paragraphs below to make sure the annotation meets these
@@ -46,14 +100,14 @@ outside of the sequences directory, and those references should be ignored.
 
 Acceptance criteria for annotations:
 
-1. Codex Curated Name should be above 80% confidence level. For example,
-assigned protein names to human proteins are at that level or above. Whereas
-assigned names from NCBI for other proteins are likely far below that level.
-For other fields, apply 80% confidence level when requiring a specific answer
-or leave blank. For Codex Annotation, please feel free to enumerate
-possibilities given the data if not a single answer is above the 80% confidence
-level, and indicate what data would help increase confidence level. Note that
-experimentation is not possible, so only mention computational data.
+1. Require greater than 80% confidence for Codex Curated Name and at least
+80% for each other categorical assignment. Use NCBI names as leads and check
+the evidence behind them. Record lower-confidence candidate roles and links
+in Codex Annotation even if the corresponding categorical row is omitted.
+Mark each such inference Speculative or Unverified and give an estimated
+confidence percentage with its basis. Do not equate bootstrap support, motif
+frequency or a model score with confidence in function. Recommend only
+computational follow-up.
 
 2. Annotations should be specific enough to point to a function. For example,
 TRAF6 would be a very specific annotation, and assigning it means we are 80%
@@ -82,9 +136,22 @@ function, then there is some function that may be inferred from this
 relationship. The annotation should reflect that, with an "-like" suffix to
 indicate that it's a putative assignment.
 
-Prefer non-human member when a cluster representative is a human protein,
-although please consider the inclusion of a human represenative with
-established functional annotation in the cluster as evidence.
+Use mammalian pathways to identify questions and comparators. Allow for
+different intermediates, domain combinations, parallel routes and missing
+steps in corals. Distinguish failure to detect a domain from biological
+absence. Check whether the same method detects known reference examples.
+
+For domain trees, join nodes to members by Domain Type and Node ID, then
+Domain Accession to Cluster Repr in domain_cluster.tsv. Expand to individual
+domain copies and their proteins before comparing sequence clusters. Check
+how many species and sequence clusters support the pattern, whether one
+domain cluster dominates, and whether tandem copies occupy distinct branches.
+Use SH-aLRT >=80 and ultrafast bootstrap >=95 together as a branch support
+screen when both are available (https://iqtree.github.io/doc/Frequently-Asked-Questions).
+Record any missing support. Preserve the distinction between displayed
+orientation and biological rooting. A supported branch can justify describing
+a subfamily or conserved copy position. It cannot establish partner identity,
+binding specificity or pathway direction on its own.
 
 Some domains (e.g. PK, DD, CARD, DED) have HMM scan scores from sub-domain
 profiles. Because these profiles did not include coral proteins, there are no
@@ -115,10 +182,56 @@ function in another known architecture, and describe what the shuffled domain
 architecture may be doing, in the annotation field. Domain shuffling is common
 among Coral species.
 
-For TRAF6 binding via SLIM, please consider the TRAF6 SLIM in the sequence
-motif table. Please consider presence of other domains and add to annotation
-this possibility under the correct context.
+For proposed TRAF6 recruitment, inspect sequence_motifs.tsv and the surrounding
+sequence. Report the short linear motif (SLiM), position, domain overlap,
+predicted accessibility or topology when available, and conservation at the
+aligned position. Distinguish exact sequence conservation from matches to a
+broader pattern. Verify coordinates against sequences_all.faa and report
+one-based inclusive residue positions in prose. Check that the motif and
+recruitment domain occur in the same protein and that proposed partners
+occur in the same species. Record
+contrary model evidence. A motif match alone leaves binding unresolved.
 
-If a cluster of proteins may interaction with another cluster, please specify
-this in the annotation.
+Pathway questions and worked examples
+
+Use these as questions for review. Recheck the named examples against current
+data before assigning a role. None of the examples establishes an interaction.
+
+* TLR to MyD88 to TRAF6. Assess receptor to adaptor recruitment independently
+  of the downstream bridge. Which proteins could be recruited by a MyD88
+  death domain (DD), and which could recruit TRAF6? Examine XP_068760236.1
+  and XP_032227307.1
+  from Speculation. For XP_068760236.1 the sequence contains PDEETF at
+  374–379 (sequence_motifs.tsv records 373 and 379). Speculation records
+  an atypical model result. If confirmed, describe the motif evidence and
+  model limitation. Leave MyD88 recruitment
+  and TRAF6 binding individually unresolved. A candidate need not be named
+  IRAK. Consider separate proteins for the two steps.
+
+* TNFR to TRAF6. Evaluate receptor-proximal recruitment separately from
+  TRAF6 docking. Review TRADD-like candidates against full architecture,
+  domain order and localization. A TRADD-like_N hit alone cannot establish
+  receptor binding. A candidate shared with the MyD88 hypothesis needs
+  independent evidence for each route. Allow alternatives that bypass TRAF6.
+
+* Inflammation versus apoptosis. Keep the RIPK-like platform role open if
+  no convincing candidate emerges. For DD–kinase candidates, check kinase
+  family, catalytic residues and TRAF6 motif context independently. Distinguish
+  MAPK3 from MAP3K assignments. For XP_022799607.1, check the reported
+  DED–kinase–C14 architecture and both catalytic centers. A DED differs from
+  a DD. Evidence for two potential outputs alone cannot establish a switch,
+  timing or activation order.
+
+* Ubiquitin regulation. For KAK2553203.1, check the reported DD–OTU–DD
+  architecture across members and assess the OTU active site. Keep recruitment,
+  substrate identity, chain preference and regulatory direction separate.
+  Leave Inhibitor unassigned if the only evidence is an OTU domain.
+
+For a pathway review, compare annotations across clusters after the individual
+assessments. Summarize each proposed step with its candidate accessions,
+evidence for upstream and downstream connections, alternatives and the most
+useful missing computational evidence. Distinguish no candidate identified,
+multiple plausible candidates and identified proteins with an unresolved
+connection. Keep this synthesis in the dated run directory. Do not create
+placeholder proteins or introduce new controlled values for missing steps.
 
