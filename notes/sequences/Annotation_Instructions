@@ -110,3 +110,11 @@ this possibility under the correct context.
 
 If a cluster of proteins may interaction with another cluster, please specify
 this in the annotation.
+
+
+Logistics:
+
+Please put supporting files and deliverables or the annotation in
+annotation_runs/<yyyymmdd>/ directory. Please inspect previous runs for
+approaches used, references cited, etc.
+
