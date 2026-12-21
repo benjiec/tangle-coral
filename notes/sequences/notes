@@ -1,9 +1,10 @@
 
-# Gather sequences from domains and profiles
+#
+# Sequences
+#
 
 rm -f sequences_all.faa
 
-# domains
 cat ../dd/sequences_all.faa >> sequences_all.faa
 cat ../ded/sequences_all.faa >> sequences_all.faa
 cat ../card/sequences_all.faa >> sequences_all.faa
@@ -12,8 +13,6 @@ cat ../pk/sequences_all.faa >> sequences_all.faa
 cat ../tnfr/sequences_all.faa >> sequences_all.faa
 cat ../traf/sequences_all.faa >> sequences_all.faa
 cat ../nacht/sequences_all.faa >> sequences_all.faa
-
-# profiles
 cat ../p62/sequences_all.faa >> sequences_all.faa
 cat ../birc2/sequences_all.faa >> sequences_all.faa
 cat ../tak1/sequences_all.faa >> sequences_all.faa
@@ -27,15 +26,54 @@ tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py sequences_all_unique.faa 
 
 sieve-py ~/git/tangle/sieve/scripts/motifs.py sequences_all_unique.faa sequence_motifs.tsv --pfam-tsv protein_pfam.tsv
 
-docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/sequences_all_unique.faa /work/seqs /tmp
+docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/sequences_all_unique.faa /work/seqs /tmp --cluster-reassign
 echo "Cluster Repr\tCluster Member" > sequence_cluster.tsv
 cat seqs_cluster.tsv >> sequence_cluster.tsv
 mv seqs_rep_seq.fasta sequences_repr.faa
 rm sequences_all.faa sequences_all_unique.faa seqs_*
 
+# Pfam, KO
 
-# Domain clusters
+cut -f 1 sequences.tsv | \
+  grep -v sequence_accession | tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ~/git/tangle/play/assets/protein_pfam.tsv > protein_pfam.tsv
+cut -f 1 sequences.tsv | \
+  grep -v sequence_accession | tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ~/git/tangle/play/assets/protein_ko_assigned.tsv > protein_ko_assigned.tsv
 
+# assigned names
+
+cut -f 1 sequences.tsv | \
+  grep -v sequence_accession | sieve-py ~/git/tangle/sieve/scripts/protein-names.py --ignore-missing --allow-multiple - > sequence_assigned_names.tsv
+
+head -1 sequence_assigned_names.tsv > sequence_assigned_names.tsv.tmp
+grep -v accession_id sequence_assigned_names.tsv | sort | uniq >> sequence_assigned_names.tsv.tmp
+mv sequence_assigned_names.tsv.tmp sequence_assigned_names.tsv
+
+# loci and CDS
+
+sieve-py ~/git/tangle/sieve/scripts/manifest-to-genomic-loci.py \
+  sequences.tsv genomic_loci.tsv
+
+# sequence to profile assignments
+rm profiles.tsv
+cat ../p62/profile_*.tsv >> profiles.tsv
+cat ../birc2/profile_*.tsv >> profiles.tsv
+cat ../tak1/profile_*.tsv >> profiles.tsv
+cat ../ikk/profile_*.tsv >> profiles.tsv
+cat ../ikb/profile_*.tsv >> profiles.tsv
+cat ../nfkb/profile_*.tsv >> profiles.tsv
+cat ../sod2/profile_*.tsv >> profiles.tsv
+
+head -1 profiles.tsv > profiles.tsv.tmp
+grep -v "Protein Accession" profiles.tsv >> profiles.tsv.tmp
+mv profiles.tsv.tmp profiles.tsv
+
+
+
+#
+# Domains
+#
+
+# clusters
 rm -rf domain_cluster.tsv
 cat ../dd/domain_cluster.tsv >> domain_cluster.tsv
 cat ../ded/domain_cluster.tsv >> domain_cluster.tsv
@@ -50,9 +88,7 @@ head -1 domain_cluster.tsv > domain_cluster.tsv.tmp
 grep -v "Cluster Repr" domain_cluster.tsv >> domain_cluster.tsv.tmp
 mv domain_cluster.tsv.tmp domain_cluster.tsv
 
-
-# Domain subfamily profiles
-
+# subfamily profiles
 rm -rf domain_profile.tsv
 cat ../traf/domain_profile.tsv >> domain_profile.tsv
 cat ../pk/domain_profile.tsv >> domain_profile.tsv
@@ -64,9 +100,7 @@ head -1 domain_profile.tsv > domain_profile.tsv.tmp
 grep -v "query_accession" domain_profile.tsv >> domain_profile.tsv.tmp
 mv domain_profile.tsv.tmp domain_profile.tsv
 
-
-# Domain trees
-
+# trees
 rm -rf domain_tree_nodes.tsv
 rm -rf domain_tree_members.tsv
 
@@ -90,20 +124,6 @@ grep -v "Node ID" domain_tree_members.tsv >> domain_tree_members.tsv.tmp
 mv domain_tree_members.tsv.tmp domain_tree_members.tsv
 
 
-# Sequences assigned to Profiles
-rm profiles.tsv
-cat ../p62/profile_*.tsv >> profiles.tsv
-cat ../birc2/profile_*.tsv >> profiles.tsv
-cat ../tak1/profile_*.tsv >> profiles.tsv
-cat ../ikk/profile_*.tsv >> profiles.tsv
-cat ../ikb/profile_*.tsv >> profiles.tsv
-cat ../nfkb/profile_*.tsv >> profiles.tsv
-cat ../sod2/profile_*.tsv >> profiles.tsv
-
-head -1 profiles.tsv > profiles.tsv.tmp
-grep -v "Protein Accession" profiles.tsv >> profiles.tsv.tmp
-mv profiles.tsv.tmp profiles.tsv
-
 
 # DeepTHHMM
 # make multiple .faa files from sequences_repr.faa to submit to DeepTHHMM, max
@@ -116,6 +136,7 @@ sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth3.3line - | grep -v
 sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth4.3line - | grep -v detection_method >> sequence_deeptm.tsv
 
 
+
 # DeepLoc
 # make multiple .faa files from sequences_repr.faa to submit to DeepLoc, max
 # 500 sequences per file
@@ -123,28 +144,6 @@ sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth4.3line - | grep -v
 rm sequence_deeploc.tsv
 head -1 results_6B1FF74300256CE91B05E83E.csv > sequence_deeploc.tsv
 grep -v Protein_ID results* >> sequence_deeploc.tsv
-
-
-# Pfam, KO
-
-cut -f 1 sequences.tsv | \
-  grep -v sequence_accession | tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ~/git/tangle/play/assets/protein_pfam.tsv > protein_pfam.tsv
-cut -f 1 sequences.tsv | \
-  grep -v sequence_accession | tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ~/git/tangle/play/assets/protein_ko_assigned.tsv > protein_ko_assigned.tsv
-
-# Assigned names
-
-cut -f 1 sequences.tsv | \
-  grep -v sequence_accession | sieve-py ~/git/tangle/sieve/scripts/protein-names.py --ignore-missing --allow-multiple - > sequence_assigned_names.tsv
-
-head -1 sequence_assigned_names.tsv > sequence_assigned_names.tsv.tmp
-grep -v accession_id sequence_assigned_names.tsv | sort | uniq >> sequence_assigned_names.tsv.tmp
-mv sequence_assigned_names.tsv.tmp sequence_assigned_names.tsv
-
-# Loci and CDS
-
-sieve-py ~/git/tangle/sieve/scripts/manifest-to-genomic-loci.py \
-  sequences.tsv genomic_loci.tsv
 
 
 
