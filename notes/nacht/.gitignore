@@ -1,0 +1,7 @@
+res-*
+protein_pfam.tsv
+*rep_seq.fasta
+*all_seqs.fasta
+pf*.faa
+dd_tradd.json
+hs_nv_dd.msa*
