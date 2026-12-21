@@ -11,6 +11,7 @@ cat ../tir/sequences_all.faa >> sequences_all.faa
 cat ../pk/sequences_all.faa >> sequences_all.faa
 cat ../tnfr/sequences_all.faa >> sequences_all.faa
 cat ../traf/sequences_all.faa >> sequences_all.faa
+cat ../nacht/sequences_all.faa >> sequences_all.faa
 
 # profiles
 cat ../p62/sequences_all.faa >> sequences_all.faa
@@ -43,6 +44,7 @@ cat ../tir/domain_cluster.tsv >> domain_cluster.tsv
 cat ../pk/domain_cluster.tsv >> domain_cluster.tsv
 cat ../tnfr/domain_cluster.tsv >> domain_cluster.tsv
 cat ../traf/domain_cluster.tsv >> domain_cluster.tsv
+cat ../nacht/domain_cluster.tsv >> domain_cluster.tsv
 
 head -1 domain_cluster.tsv > domain_cluster.tsv.tmp
 grep -v "Cluster Repr" domain_cluster.tsv >> domain_cluster.tsv.tmp
@@ -76,6 +78,8 @@ cat ../card/domain_tree_nodes.tsv >> domain_tree_nodes.tsv
 cat ../card/domain_tree_members.tsv >> domain_tree_members.tsv
 cat ../tir/domain_tree_nodes.tsv >> domain_tree_nodes.tsv
 cat ../tir/domain_tree_members.tsv >> domain_tree_members.tsv
+cat ../nacht/domain_tree_nodes.tsv >> domain_tree_nodes.tsv
+cat ../nacht/domain_tree_members.tsv >> domain_tree_members.tsv
 
 head -1 domain_tree_nodes.tsv > domain_tree_nodes.tsv.tmp
 grep -v "Node ID" domain_tree_nodes.tsv >> domain_tree_nodes.tsv.tmp
