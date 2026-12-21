@@ -1,0 +1,70 @@
+Cluster	Previous member	Member	Field	Before	After
+KAK3701456.1	KAK3701456.1	KAK3701456.1	Codex Curated Name		serine/threonine-protein kinase PRP4 homolog-like
+CAB4010270.1	CAB4010270.1	CAB4010270.1	Codex Curated Name		serine/threonine-protein kinase LATS1-like
+CAB4012552.1	CAB4012552.1	CAB4012552.1	Codex Curated Name		cyclin-dependent kinase-like
+CAH3155954.1	CAH3155954.1	CAH3155954.1	Codex Curated Name		ULK kinase-like
+CAH3155969.1	CAH3155969.1	CAH3155969.1	Codex Curated Name	Insulin receptor kinase-like	
+CAH3164774.1	CAH3164774.1	CAH3164774.1	Codex Curated Name	cyclin-dependent kinase-like	
+XP_015779905.1	XP_015779905.1	XP_015779905.1	Codex Curated Name	protein kinase C-like	
+XP_027047190.1	XP_027047190.1	XP_027047190.1	Codex Curated Name	Eph receptor kinase-like	
+XP_027047190.1	XP_027047190.1	XP_027047190.1	Receptor Signaling Role	Receptor	
+XP_031558117.1	XP_031558117.1	XP_031558117.1	Codex Curated Name	Insulin receptor kinase-like	
+NP_055387.2	XP_073255658.1	XP_073255658.1	Codex Curated Name		serine/threonine-protein kinase LATS1-like
+CAH3189842.1	CAH3189842.1	CAH3189842.1	Codex Curated Name		Nek kinase-like
+XP_028402747.1	XP_028402747.1	XP_028402747.1	Codex Curated Name		focal adhesion kinase 1-like
+NP_001307583.1	XP_022781602.1	XP_022781602.1	Codex Curated Name	FGF receptor kinase-like	
+XP_015773882.1	XP_015773882.1	XP_015773882.1	Codex Curated Name	SIK kinase-like	
+XP_015774598.1	XP_015774598.1	XP_015774598.1	Codex Curated Name		SR protein kinase-like
+XP_020612386.1	XP_020612386.1	XP_020612386.1	Codex Curated Name		PINK1 kinase-like
+XP_046860194.1	XP_046860194.1	XP_046860194.1	Codex Curated Name	MRCK kinase-like	
+NP_003128.3	XP_027035896.1	XP_027035896.1	Codex Curated Name	SR protein kinase-like	
+XP_011542126.1	XP_028406413.1	XP_028406413.1	Codex Curated Name	Src-family kinase-like	SH3–SH2-regulated tyrosine kinase-like protein
+XP_016857286.1	KAJ7393574.1	KAJ7393574.1	Codex Curated Name	protein kinase C-like	
+CAB3983535.1	CAB3983535.1	CAB3983535.1	Codex Curated Name	MAPK/MAK/MRK overlapping kinase-like	
+XP_001640180.2	XP_001640180.2	XP_001640180.2	Codex Curated Name	cyclin-dependent kinase-like	
+XP_015760178.1	XP_015760178.1	XP_015760178.1	Codex Curated Name		ribosomal S6 kinase-like
+XP_015779406.1	XP_015779406.1	XP_015779406.1	Codex Curated Name		MAST kinase-like
+XP_020913694.2	XP_020913694.2	XP_020913694.2	Codex Curated Name	FGF receptor kinase-like	
+XP_020913694.2	XP_020913694.2	XP_020913694.2	Receptor Signaling Role	Receptor	
+XP_020610559.1	XP_020610559.1	XP_020610559.1	Codex Curated Name	JNK-like MAP kinase region	
+XP_031565566.1	XP_031565566.1	XP_031565566.1	Codex Curated Name	MAP4K-like	
+XP_044169210.1	XP_044169210.1	XP_044169210.1	Codex Curated Name	Eph receptor kinase-like	
+XP_046851372.1	XP_046851372.1	XP_046851372.1	Codex Curated Name	FGF receptor kinase-like	
+XP_046851372.1	XP_046851372.1	XP_046851372.1	Receptor Signaling Role	Receptor	
+XP_068725139.1	XP_068725139.1	XP_068725139.1	Codex Curated Name		serine/threonine-protein kinase H1-like
+XP_068725467.1	XP_068725467.1	XP_068725467.1	Codex Curated Name		Nek kinase-like
+NP_001231775.1	XP_068732386.1	XP_068732386.1	Codex Curated Name		serine/threonine-protein kinase Chk1-like
+KAJ7380395.1	KAJ7380395.1	KAJ7380395.1	Codex Curated Name		MAP4K-like
+XP_015750514.1	XP_015750514.1	XP_015750514.1	Codex Curated Name		PAK kinase-like
+KAJ7365546.1	KAJ7365546.1	KAJ7365546.1	Codex Curated Name	Nek kinase-like	
+CAB3988486.1	CAB3988486.1	CAB3988486.1	Codex Curated Name	MAP3K-like	
+CAB3990554.1	CAB3990554.1	CAB3990554.1	Codex Curated Name		MAP3K-like
+CAB3991568.1	CAB3991568.1	CAB3991568.1	Codex Curated Name	cyclin-dependent kinase-like	
+CAB4025088.1	CAB4025088.1	CAB4025088.1	Receptor Signaling Role		Adaptor/Bridge
+CAH3179400.1	CAH3179400.1	CAH3179400.1	Receptor Signaling Role		Adaptor/Bridge
+XP_032220711.1	XP_032220711.1	XP_032220711.1	Receptor Signaling Role		Adaptor/Bridge
+KAK3746020.1	KAK3746020.1	KAK3746020.1	Codex Curated Name		DYRK kinase-like
+KAK3748438.1	KAK3748438.1	KAK3748438.1	Codex Curated Name		serine/threonine-protein kinase 33-like
+XP_015767902.1	XP_015767902.1	XP_015767902.1	Codex Curated Name		MAP3K-like
+XP_020897992.1	XP_020897992.1	XP_020897992.1	Codex Curated Name	cyclin-dependent kinase-like	
+XP_022807882.1	XP_022807882.1	XP_022807882.1	Codex Curated Name		MAP2K-like
+XP_022809114.1	XP_022809114.1	XP_022809114.1	Codex Curated Name		BRSK kinase-like
+NP_001278909.1	XP_068709943.1	XP_068709943.1	Codex Curated Name	FGF receptor kinase-like	
+CAB4036736.1	CAB4036736.1	CAB4036736.1	Receptor Signaling Role		Adaptor/Bridge
+KAJ7384002.1	KAJ7384002.1	KAJ7384002.1	Codex Curated Name		Nek kinase-like
+KAJ7389066.1	KAJ7389066.1	KAJ7389066.1	Codex Curated Name		MAP3K-like
+XP_028416312.1	XP_028416312.1	XP_028416312.1	Codex Curated Name	FGF receptor kinase-like	
+XP_028416312.1	XP_028416312.1	XP_028416312.1	Receptor Signaling Role	Receptor	
+XP_028418376.1	XP_028418376.1	XP_028418376.1	Codex Curated Name		protein kinase D-like
+KAK3710882.1	KAK3710882.1	KAK3710882.1	Codex Curated Name		MAPK-activated kinase-like
+KAK3716101.1	KAK3716101.1	KAK3716101.1	Codex Curated Name		serine/threonine-protein kinase H1-like
+CAH3022581.1	CAH3022581.1	CAH3022581.1	Codex Curated Name		cyclin-dependent kinase-like
+CAH3024960.1	CAH3024960.1	CAH3024960.1	Codex Curated Name	FGF receptor kinase-like	
+CAH3024960.1	CAH3024960.1	CAH3024960.1	Receptor Signaling Role	Receptor	
+XP_031552046.1	XP_031552046.1	XP_031552046.1	Codex Curated Name		serine/threonine-protein kinase H1-like
+NP_001137149.1	XP_020623461.1	XP_020623461.1	Codex Curated Name	SGK kinase-like	
+XP_047283432.1	XP_068745008.1	XP_068745008.1	Codex Curated Name		serine/threonine-protein kinase 33-like
+CAB3998387.1	CAB3998387.1	CAB3998387.1	Codex Curated Name	MAP4K-like	
+CAH3194362.1	CAH3194362.1	CAH3194362.1	Codex Curated Name	SR protein kinase-like	
+CAH3195800.1	CAH3195800.1	CAH3195800.1	Codex Curated Name	CLK kinase-like	
+KAJ7330665.1	KAJ7330665.1	KAJ7330665.1	Codex Curated Name	MAP4K-like	

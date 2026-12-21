@@ -1,0 +1,754 @@
+Cluster	Member	Selected architecture	DD proteins	Motif carriers	Has overlapping motif	Has nonoverlapping motif	Species with nonoverlapping motif	Also TRAF6 proxy	Also TRAF6 and MyD88 proxies	Also TRAF6 and TNFR proxies	Example	MyD88 overlap species	TNFR overlap species
+XP_022786301.1	XP_022786301.1	Ank_2 ×10–Ank–ZU5 ×2–UPA_2–Death	27	26	0	26	16	15	15	15	XP_022786301.1	Acropora millepora, Actinia tenebrosa, Dendronephthya gigantea, Exaiptasia diaphana, Montipora capricornis, Montipora foliosa, Nematostella vectensis, Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata, Xenia sp. Carnegie-2017	Acropora millepora, Actinia tenebrosa, Dendronephthya gigantea, Exaiptasia diaphana, Montipora capricornis, Montipora foliosa, Nematostella vectensis, Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata, Xenia sp. Carnegie-2017
+XP_058970169.1	XP_058970169.1	Death–Peptidase_C14	24	17	0	17	15	14	14	14	XP_058970169.1	Acropora digitifera, Acropora millepora, Acropora muricata, Actinia tenebrosa, Exaiptasia diaphana, Montipora capricornis, Nematostella vectensis, Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata	Acropora digitifera, Acropora millepora, Acropora muricata, Actinia tenebrosa, Exaiptasia diaphana, Montipora capricornis, Nematostella vectensis, Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata
+XP_067047121.1	XP_067047121.1	AAA–TPR_12–TPR_8–TPR_12–ZU5–Death	97	89	0	89	14	13	13	13	XP_067047121.1	Acropora cervicornis, Acropora digitifera, Acropora millepora, Acropora muricata, Montipora capricornis, Montipora foliosa, Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata	Acropora cervicornis, Acropora digitifera, Acropora millepora, Acropora muricata, Montipora capricornis, Montipora foliosa, Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata
+XP_068760236.1	XP_068760236.1	Death	18	17	0	17	11	11	11	11	XP_068760236.1	Acropora digitifera, Acropora millepora, Acropora muricata, Montipora capricornis, Montipora foliosa, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata	Acropora digitifera, Acropora millepora, Acropora muricata, Montipora capricornis, Montipora foliosa, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata
+XP_058960502.1	XP_058960502.1	Death	17	16	0	16	12	11	11	11	XP_058960502.1	Acropora cervicornis, Acropora digitifera, Acropora muricata, Montipora capricornis, Montipora foliosa, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata	Acropora cervicornis, Acropora digitifera, Acropora muricata, Montipora capricornis, Montipora foliosa, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata
+XP_020601392.1	XP_020601392.1	Death	42	19	0	19	11	10	10	10	XP_020601392.1	Acropora digitifera, Acropora millepora, Acropora muricata, Montipora capricornis, Montipora foliosa, Orbicella faveolata, Pocillopora meandrina, Porites evermanni, Porites lobata, Porites lutea	Acropora digitifera, Acropora millepora, Acropora muricata, Montipora capricornis, Montipora foliosa, Orbicella faveolata, Pocillopora meandrina, Porites evermanni, Porites lobata, Porites lutea
+XP_020613138.1	XP_020613138.1	PK_Tyr_Ser-Thr–SH3_2–Death–TIR_2	47	28	0	28	9	9	9	9	XP_015747881.1	Acropora digitifera, Acropora millepora, Acropora muricata, Exaiptasia diaphana, Montipora capricornis, Montipora foliosa, Pocillopora meandrina, Pocillopora verrucosa, Stylophora pistillata	Acropora digitifera, Acropora millepora, Acropora muricata, Exaiptasia diaphana, Montipora capricornis, Montipora foliosa, Pocillopora meandrina, Pocillopora verrucosa, Stylophora pistillata
+XP_068688105.1	XP_068688105.1	Death–SH2	26	19	0	19	9	9	9	9	XP_068688105.1	Acropora millepora, Acropora muricata, Exaiptasia diaphana, Montipora foliosa, Nematostella vectensis, Pocillopora meandrina, Porites evermanni, Porites lobata, Porites lutea	Acropora millepora, Acropora muricata, Exaiptasia diaphana, Montipora foliosa, Nematostella vectensis, Pocillopora meandrina, Porites evermanni, Porites lobata, Porites lutea
+KAK2553203.1	KAK2553203.1	Death–OTU–Death	18	18	0	18	10	9	9	9	KAK2553203.1	Acropora cervicornis, Acropora digitifera, Acropora millepora, Acropora muricata, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea	Acropora cervicornis, Acropora digitifera, Acropora millepora, Acropora muricata, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea
+XP_058965386.2	XP_058965386.2	Death	13	11	0	11	8	7	7	7	XP_058965386.2	Acropora cervicornis, Acropora millepora, Acropora muricata, Actinia tenebrosa, Exaiptasia diaphana, Pocillopora verrucosa, Stylophora pistillata	Acropora cervicornis, Acropora millepora, Acropora muricata, Actinia tenebrosa, Exaiptasia diaphana, Pocillopora verrucosa, Stylophora pistillata
+XP_032227307.1	XP_032227307.1	Death ×2–TPR_12	33	24	0	24	7	6	6	6	XP_032227307.1	Nematostella vectensis, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Stylophora pistillata	Nematostella vectensis, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Stylophora pistillata
+XP_032241370.1	XP_032241370.1	LRR_8–Roc–COR-B–Death	26	8	0	8	7	6	6	6	XP_032241370.1	Acropora millepora, Nematostella vectensis, Orbicella faveolata, Porites evermanni, Porites lobata, Porites lutea	Acropora millepora, Nematostella vectensis, Orbicella faveolata, Porites evermanni, Porites lobata, Porites lutea
+XP_027043735.1	XP_027043735.1	Death	14	14	0	14	8	6	6	6	XP_066021730.1	Montipora capricornis, Montipora foliosa, Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa, Stylophora pistillata	Montipora capricornis, Montipora foliosa, Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa, Stylophora pistillata
+XP_066019801.1	XP_066019801.1	COR-A–Death	35	16	0	16	6	6	6	6	XP_066019801.1	Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata	Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata
+XP_066027562.1	XP_066027562.1	Ank_2–Roc–Death	26	12	0	12	7	6	6	6	XP_066027562.1	Acropora cervicornis, Acropora muricata, Dendronephthya gigantea, Pocillopora verrucosa, Porites lutea, Stylophora pistillata	Acropora cervicornis, Acropora muricata, Dendronephthya gigantea, Pocillopora verrucosa, Porites lutea, Stylophora pistillata
+XP_058960490.1	XP_058960490.1	Death	76	11	0	11	7	6	6	6	XP_029186474.1	Acropora millepora, Acropora muricata, Pocillopora verrucosa, Porites evermanni, Porites lutea, Stylophora pistillata	Acropora millepora, Acropora muricata, Pocillopora verrucosa, Porites evermanni, Porites lutea, Stylophora pistillata
+XP_073236312.1	XP_073236312.1	Death–TIR_2	28	22	0	22	5	5	5	5	XP_068715322.1	Acropora digitifera, Acropora millepora, Acropora muricata, Montipora capricornis, Montipora foliosa	Acropora digitifera, Acropora millepora, Acropora muricata, Montipora capricornis, Montipora foliosa
+CAH3132287.1	CAH3132287.1	KH_1 ×2–Roc–COR-A–Death	12	12	0	12	6	5	5	5	CAH3132287.1	Acropora digitifera, Montipora foliosa, Pocillopora meandrina, Pocillopora verrucosa, Porites lobata	Acropora digitifera, Montipora foliosa, Pocillopora meandrina, Pocillopora verrucosa, Porites lobata
+KAJ7371314.1	KAJ7371314.1	Death–TIR_2	34	12	0	12	7	5	5	5	XP_022799043.1	Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata	Pocillopora verrucosa, Porites evermanni, Porites lobata, Porites lutea, Stylophora pistillata
+XP_020609384.1	XP_020609384.1	DED–Death–Pkinase	15	6	0	6	5	4	4	4	XP_020609384.1	Orbicella faveolata, Porites evermanni, Porites lobata, Porites lutea	Orbicella faveolata, Porites evermanni, Porites lobata, Porites lutea
+XP_068695021.1	XP_068695021.1	Death	5	5	0	5	4	4	4	4	XP_068695021.1	Montipora capricornis, Montipora foliosa, Porites evermanni, Porites lutea	Montipora capricornis, Montipora foliosa, Porites evermanni, Porites lutea
+XP_044183524.1	XP_044183524.1	Trypsin_2–Death	47	7	0	7	5	4	4	4	XP_028393501.1	Actinia tenebrosa, Dendronephthya gigantea, Porites lobata, Xenia sp. Carnegie-2017	Actinia tenebrosa, Dendronephthya gigantea, Porites lobata, Xenia sp. Carnegie-2017
+XP_044166042.1	XP_044166042.1	GT4-conflict–Roc–Death	21	9	0	9	4	4	4	4	XP_029181095.1	Acropora millepora, Acropora muricata, Montipora capricornis, Stylophora pistillata	Acropora millepora, Acropora muricata, Montipora capricornis, Stylophora pistillata
+XP_058943723.1	XP_058943723.1	Death	54	9	0	9	5	4	4	4	XP_022783122.1	Acropora millepora, Pocillopora meandrina, Pocillopora verrucosa, Stylophora pistillata	Acropora millepora, Pocillopora meandrina, Pocillopora verrucosa, Stylophora pistillata
+XP_058947849.1	XP_058947849.1	Death	11	11	0	11	4	4	4	4	XP_058947849.1	Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa, Porites lobata	Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa, Porites lobata
+KAJ7383149.1	KAJ7383149.1	Death	21	6	0	6	5	4	4	4	XP_020632065.1	Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni	Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa, Porites evermanni
+KAK2553272.1	KAK2553272.1	Death	7	6	0	6	4	4	4	4	KAK2553272.1	Acropora cervicornis, Montipora foliosa, Porites evermanni, Stylophora pistillata	Acropora cervicornis, Montipora foliosa, Porites evermanni, Stylophora pistillata
+XP_058949779.2	XP_058949779.2	Death	24	5	0	5	4	4	4	4	KAK2548949.1	Acropora cervicornis, Acropora digitifera, Acropora millepora, Acropora muricata	Acropora cervicornis, Acropora digitifera, Acropora millepora, Acropora muricata
+CAH3166474.1	CAH3166474.1	COR-A–Death	4	3	0	3	3	3	3	3	CAH3166474.1	Acropora digitifera, Montipora foliosa, Pocillopora meandrina	Acropora digitifera, Montipora foliosa, Pocillopora meandrina
+XP_073242696.1	XP_073242696.1	GT4-conflict–Death	21	5	0	5	4	3	3	3	CAH3142890.1	Pocillopora meandrina, Pocillopora verrucosa, Stylophora pistillata	Pocillopora meandrina, Pocillopora verrucosa, Stylophora pistillata
+XP_027038010.1	XP_027038010.1	RHD_DNA_bind–RHD_dimer–Ank_2 ×2–Death	15	4	0	4	3	3	3	3	XP_015766406.1	Acropora digitifera, Acropora millepora, Acropora muricata	Acropora digitifera, Acropora millepora, Acropora muricata
+XP_068732966.1	XP_068732966.1	Roc–COR-A–Death	26	4	0	4	4	3	3	3	CAH3119404.1	Pocillopora meandrina, Porites lobata, Porites lutea	Pocillopora meandrina, Porites lobata, Porites lutea
+XP_068700635.1	XP_068700635.1	TPR_12 ×6–TPR_7–CHAT–Death	6	4	0	4	3	3	3	3	XP_068700635.1	Montipora foliosa, Pocillopora verrucosa, Porites lobata	Montipora foliosa, Pocillopora verrucosa, Porites lobata
+XP_015770923.1	XP_015770923.1	Death	8	8	0	8	3	3	3	3	XP_015770923.1	Acropora digitifera, Acropora millepora, Acropora muricata	Acropora digitifera, Acropora millepora, Acropora muricata
+CAH3027597.1	CAH3027597.1	Death	5	4	0	4	3	3	3	3	CAH3027597.1	Porites evermanni, Porites lobata, Porites lutea	Porites evermanni, Porites lobata, Porites lutea
+CAH3112552.1	CAH3112552.1	PDZ–Death	6	5	0	5	3	3	3	3	CAH3112552.1	Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa	Orbicella faveolata, Pocillopora meandrina, Pocillopora verrucosa
+CAH3142857.1	CAH3142857.1	Death ×2	3	3	0	3	3	3	3	3	CAH3142857.1	Pocillopora meandrina, Porites lobata, Porites lutea	Pocillopora meandrina, Porites lobata, Porites lutea
+XP_020903656.1	XP_020903656.1	TNFR_c6 ×3–Death	161	6	0	6	4	3	3	3	CAH3145960.1	Acropora muricata, Pocillopora meandrina, Pocillopora verrucosa	Acropora muricata, Pocillopora meandrina, Pocillopora verrucosa
+XP_020913133.2	XP_020913133.2	AAA–ZU5–Death–Peptidase_C14	8	8	0	8	3	3	3	3	XP_020913133.2	Actinia tenebrosa, Exaiptasia diaphana, Nematostella vectensis	Actinia tenebrosa, Exaiptasia diaphana, Nematostella vectensis
+XP_044180614.1	XP_044180614.1	Death ×2	13	3	0	3	3	3	3	3	XP_022789204.1	Montipora capricornis, Montipora foliosa, Stylophora pistillata	Montipora capricornis, Montipora foliosa, Stylophora pistillata
+XP_067040001.1	XP_067040001.1	NACHT–Roc–Death	24	13	0	13	3	3	3	3	XP_029207596.1	Acropora millepora, Montipora capricornis, Montipora foliosa	Acropora millepora, Montipora capricornis, Montipora foliosa
+KAJ7360206.1	KAJ7360206.1	Death	13	4	0	4	3	3	3	3	XP_029185209.1	Acropora cervicornis, Acropora millepora, Porites lobata	Acropora cervicornis, Acropora millepora, Porites lobata
+XP_020601814.1	XP_020601814.1	Death	2	2	0	2	2	2	2	2	XP_020601814.1	Orbicella faveolata, Pocillopora verrucosa	Orbicella faveolata, Pocillopora verrucosa
+XP_020610369.1	XP_020610369.1	Death	2	2	0	2	2	2	2	2	XP_020610369.1	Acropora digitifera, Orbicella faveolata	Acropora digitifera, Orbicella faveolata
+XP_020620775.1	XP_020620775.1	ZU5–Death	5	2	0	2	2	2	2	2	XP_020620775.1	Orbicella faveolata, Stylophora pistillata	Orbicella faveolata, Stylophora pistillata
+XP_068688672.1	XP_068688672.1	Death ×2	13	5	0	5	2	2	2	2	XP_068688672.1	Montipora foliosa, Orbicella faveolata	Montipora foliosa, Orbicella faveolata
+XP_068699861.1	XP_068699861.1	Roc–Death	2	2	0	2	2	2	2	2	XP_068699861.1	Montipora capricornis, Montipora foliosa	Montipora capricornis, Montipora foliosa
+XP_068733191.1	XP_068733191.1	Ank_2 ×2–Death	7	7	0	7	2	2	2	2	XP_068733191.1	Montipora capricornis, Montipora foliosa	Montipora capricornis, Montipora foliosa
+XP_068736785.1	XP_068736785.1	GT4-conflict–ZU5 ×2–Death	4	4	0	4	2	2	2	2	XP_068736785.1	Montipora capricornis, Montipora foliosa	Montipora capricornis, Montipora foliosa
+XP_029198349.2	XP_029198349.2	Death	17	2	0	2	2	2	2	2	XP_067017077.1	Acropora millepora, Acropora muricata	Acropora millepora, Acropora muricata
+XP_029202600.2	XP_029202600.2	TNFR_c6 ×2–ZU5–Death	55	10	0	10	3	2	2	2	XP_058949882.2	Pocillopora meandrina, Pocillopora verrucosa	Pocillopora meandrina, Pocillopora verrucosa
+XP_073228766.1	XP_073228766.1	LRR_8 ×6–Roc–COR-B–Death ×2	6	3	0	3	3	2	2	2	XP_031560252.1	Actinia tenebrosa, Exaiptasia diaphana	Actinia tenebrosa, Exaiptasia diaphana
+XP_031556888.1	XP_031556888.1	Death	7	3	0	3	2	2	2	2	XP_031556888.1	Actinia tenebrosa, Exaiptasia diaphana	Actinia tenebrosa, Exaiptasia diaphana
+XP_068705679.1	XP_068705679.1	Death	5	5	0	5	2	2	2	2	XP_068705679.1	Montipora capricornis, Montipora foliosa	Montipora capricornis, Montipora foliosa
+XP_068705826.1	XP_068705826.1	NB-ARC–TPR_12 ×2–Death	4	4	0	4	2	2	2	2	XP_068705826.1	Acropora muricata, Montipora foliosa	Acropora muricata, Montipora foliosa
+KAK2562132.1	KAK2562132.1	Death ×2–TIR_2	2	2	0	2	2	2	2	2	KAK2562132.1	Acropora cervicornis, Porites evermanni	Acropora cervicornis, Porites evermanni
+CAH3160947.1	CAH3160947.1	Death	4	3	0	3	2	2	2	2	CAH3160947.1	Porites lobata, Porites lutea	Porites lobata, Porites lutea
+CAH3169099.1	CAH3169099.1	Death	2	2	0	2	2	2	2	2	CAH3169099.1	Pocillopora meandrina, Porites lobata	Pocillopora meandrina, Porites lobata
+XP_015768300.1	XP_015768300.1	Death–Roc	3	3	0	3	2	2	2	2	XP_015768300.1	Acropora digitifera, Porites lobata	Acropora digitifera, Porites lobata
+XP_058949715.1	XP_058949715.1	Death–NACHT	13	2	0	2	2	2	2	2	XP_058949715.1	Pocillopora verrucosa, Stylophora pistillata	Pocillopora verrucosa, Stylophora pistillata
+CAH3152435.1	CAH3152435.1	ZU5 ×2–Death	11	5	0	5	2	2	2	2	CAH3020425.1	Porites evermanni, Porites lobata	Porites evermanni, Porites lobata
+CAH3145966.1	CAH3145966.1	Death	3	3	0	3	2	2	2	2	CAH3145966.1	Pocillopora meandrina, Pocillopora verrucosa	Pocillopora meandrina, Pocillopora verrucosa
+XP_020891801.1	XP_020891801.1	Death–NB-ARC	2	2	0	2	2	2	2	2	XP_020891801.1	Exaiptasia diaphana, Nematostella vectensis	Exaiptasia diaphana, Nematostella vectensis
+XP_020899322.1	XP_020899322.1	DED–Death–Pkinase	10	6	0	6	2	2	2	2	XP_032239936.1	Actinia tenebrosa, Nematostella vectensis	Actinia tenebrosa, Nematostella vectensis
+XP_020906653.1	XP_020906653.1	CARD–Death ×2	29	3	0	3	2	2	2	2	XP_048586963.1	Nematostella vectensis, Xenia sp. Carnegie-2017	Nematostella vectensis, Xenia sp. Carnegie-2017
+XP_020912979.1	XP_020912979.1	Death	6	2	0	2	2	2	2	2	XP_020912979.1	Actinia tenebrosa, Exaiptasia diaphana	Actinia tenebrosa, Exaiptasia diaphana
+XP_020601368.1	XP_020601368.1	Death	2	2	0	2	2	2	2	2	XP_020601368.1	Orbicella faveolata, Stylophora pistillata	Orbicella faveolata, Stylophora pistillata
+XP_044174899.1	XP_044174899.1	Death	3	3	0	3	2	2	2	2	XP_044174899.1	Acropora millepora, Acropora muricata	Acropora millepora, Acropora muricata
+XP_044181229.1	XP_044181229.1	TPR_12–ZU5–Death	2	2	0	2	2	2	2	2	XP_044181229.1	Acropora millepora, Stylophora pistillata	Acropora millepora, Stylophora pistillata
+XP_067042366.1	XP_067042366.1	PK_Tyr_Ser-Thr–Roc–Death–ZU5–GT4-conflict	2	2	0	2	2	2	2	2	XP_067042366.1	Acropora millepora, Acropora muricata	Acropora millepora, Acropora muricata
+XP_029185206.1	XP_029185206.1	Death	10	2	0	2	2	2	2	2	XP_029185206.1	Acropora millepora, Acropora muricata	Acropora millepora, Acropora muricata
+XP_067019269.1	XP_067019269.1	Death	4	3	0	3	2	2	2	2	XP_067019269.1	Acropora muricata, Orbicella faveolata	Acropora muricata, Orbicella faveolata
+XP_029207585.1	XP_029207585.1	TPR_12 ×7–Roc–COR-A–Death	16	8	0	8	2	2	2	2	XP_067049429.1	Acropora millepora, Acropora muricata	Acropora millepora, Acropora muricata
+KAJ7339480.1	KAJ7339480.1	Death	4	2	0	2	2	2	2	2	XP_022783805.1	Porites lutea, Stylophora pistillata	Porites lutea, Stylophora pistillata
+KAK2551966.1	KAK2551966.1	Death	2	2	0	2	2	2	2	2	KAK2551966.1	Acropora cervicornis, Acropora millepora	Acropora cervicornis, Acropora millepora
+CAH3189527.1	CAH3189527.1	Death	2	2	0	2	2	2	2	2	CAH3189527.1	Porites evermanni, Porites lobata	Porites evermanni, Porites lobata
+CAH3197134.1	CAH3197134.1	ZU5–UPA_2–Death	3	2	0	2	2	2	2	2	CAH3197134.1	Nematostella vectensis, Porites evermanni	Nematostella vectensis, Porites evermanni
+XP_022790772.1	XP_022790772.1	DED–Death–Pkinase	8	6	0	6	3	2	2	2	XP_058942447.2	Pocillopora meandrina, Pocillopora verrucosa	Pocillopora meandrina, Pocillopora verrucosa
+XP_058961493.1	XP_058961493.1	COR-A–Death	4	4	0	4	3	2	2	2	XP_058961493.1	Pocillopora verrucosa, Porites evermanni	Pocillopora verrucosa, Porites evermanni
+XP_058968291.1	XP_058968291.1	Death	6	4	0	4	2	2	2	2	XP_022792910.1	Pocillopora verrucosa, Stylophora pistillata	Pocillopora verrucosa, Stylophora pistillata
+XP_066019346.1	XP_066019346.1	Death–NACHT	6	5	0	5	2	2	2	2	XP_058959580.1	Pocillopora meandrina, Pocillopora verrucosa	Pocillopora meandrina, Pocillopora verrucosa
+XP_001636280.1	XP_001636280.1	Death	1	1	0	1	1	1	1	1	XP_001636280.1	Nematostella vectensis	Nematostella vectensis
+XP_032219199.1	XP_032219199.1	Death	1	1	0	1	1	1	1	1	XP_032219199.1	Nematostella vectensis	Nematostella vectensis
+XP_032228137.1	XP_032228137.1	Death	1	1	0	1	1	1	1	1	XP_032228137.1	Nematostella vectensis	Nematostella vectensis
+XP_020605663.1	XP_020605663.1	Death	1	1	0	1	1	1	1	1	XP_020605663.1	Orbicella faveolata	Orbicella faveolata
+XP_020610357.1	XP_020610357.1	ZU5–Death	2	2	0	2	1	1	1	1	XP_020610357.1	Orbicella faveolata	Orbicella faveolata
+XP_020612656.1	XP_020612656.1	Death	6	1	0	1	1	1	1	1	XP_022782944.1	Stylophora pistillata	Stylophora pistillata
+XP_020614376.1	XP_020614376.1	Death	3	2	0	2	1	1	1	1	XP_020614376.1	Orbicella faveolata	Orbicella faveolata
+XP_020615928.1	XP_020615928.1	Death	3	1	0	1	1	1	1	1	XP_022803161.1	Stylophora pistillata	Stylophora pistillata
+XP_020619854.1	XP_020619854.1	Death–TPR_12 ×4–TPR_8	2	2	0	2	1	1	1	1	XP_020619854.1	Orbicella faveolata	Orbicella faveolata
+XP_020623045.1	XP_020623045.1	Death	3	3	0	3	1	1	1	1	XP_020623045.1	Orbicella faveolata	Orbicella faveolata
+XP_046844892.1	XP_046844892.1	SH3_1–SH3_2–Death	1	1	0	1	1	1	1	1	XP_046844892.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+XP_046844973.1	XP_046844973.1	Death ×2–NB-ARC–APAF1_C–WD40 ×9	2	2	0	2	1	1	1	1	XP_046844973.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+XP_046845004.1	XP_046845004.1	Death ×3	4	2	0	2	1	1	1	1	XP_046845373.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+XP_046845096.1	XP_046845096.1	Death ×2	5	3	0	3	1	1	1	1	XP_046845394.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+XP_046845638.1	XP_046845638.1	Death	1	1	0	1	1	1	1	1	XP_046845638.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+XP_046845874.1	XP_046845874.1	Death	2	1	0	1	1	1	1	1	XP_046845873.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+XP_046851638.1	XP_046851638.1	Death–URGCP–URGCP_GTPase–GVIN1	6	6	0	6	1	1	1	1	XP_046851638.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+XP_046854666.1	XP_046854666.1	Death–NPHP3_N	6	4	0	4	1	1	1	1	XP_046854666.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+XP_046855825.1	XP_046855825.1	Death	1	1	0	1	1	1	1	1	XP_046855825.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+XP_068693038.1	XP_068693038.1	Death	1	1	0	1	1	1	1	1	XP_068693038.1	Montipora foliosa	Montipora foliosa
+XP_044174410.1	XP_044174410.1	Pkinase–I-set–Pkinase	4	3	0	3	1	1	1	1	XP_048590453.1	Nematostella vectensis	Nematostella vectensis
+XP_044183402.1	XP_044183402.1	AAA–TPR_12–Death–Roc–Death–NACHT–LRR_6 ×5	2	2	0	2	1	1	1	1	XP_044183402.1	Acropora millepora	Acropora millepora
+XP_044183404.1	XP_044183404.1	AAA–TPR_8–TPR_12–Death–Roc–Death	3	3	0	3	1	1	1	1	XP_044183404.1	Acropora millepora	Acropora millepora
+XP_044183705.1	XP_044183705.1	ZU5–GT4-conflict–Death	1	1	0	1	1	1	1	1	XP_044183705.1	Acropora millepora	Acropora millepora
+XP_046841662.1	XP_046841662.1	ZU5–Death–GLTP	3	3	0	3	1	1	1	1	XP_046841662.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+XP_046844383.1	XP_046844383.1	Death	47	47	0	47	1	1	1	1	XP_046844383.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+XP_073241871.1	XP_073241871.1	Death	2	2	0	2	1	1	1	1	XP_073241871.1	Porites lutea	Porites lutea
+XP_073242188.1	XP_073242188.1	Death–TPR_12 ×2	2	1	0	1	1	1	1	1	XP_073242188.1	Porites lutea	Porites lutea
+XP_073243166.1	XP_073243166.1	Death	1	1	0	1	1	1	1	1	XP_073243166.1	Porites lutea	Porites lutea
+XP_073243825.1	XP_073243825.1	GT4-conflict–Death	27	1	0	1	1	1	1	1	XP_067057113.1	Acropora muricata	Acropora muricata
+XP_073243827.1	XP_073243827.1	Death–GT4-conflict–Roc–COR-A	1	1	0	1	1	1	1	1	XP_073243827.1	Porites lutea	Porites lutea
+XP_073250252.1	XP_073250252.1	HEPN_DZIP3–NPHP3_N–WHD_TANC1–Death	2	2	0	2	1	1	1	1	XP_073250252.1	Porites lutea	Porites lutea
+XP_073251935.1	XP_073251935.1	GT4-conflict ×2–ZU5–Death	1	1	0	1	1	1	1	1	XP_073251935.1	Porites lutea	Porites lutea
+XP_022808327.1	XP_022808327.1	Death–TPR_12	2	2	0	2	1	1	1	1	XP_022808327.1	Stylophora pistillata	Stylophora pistillata
+XP_022808328.1	XP_022808328.1	Death–TPR_12	1	1	0	1	1	1	1	1	XP_022808328.1	Stylophora pistillata	Stylophora pistillata
+XP_022808880.1	XP_022808880.1	Death	7	1	0	1	1	1	1	1	XP_020604332.1	Orbicella faveolata	Orbicella faveolata
+XP_022809042.1	XP_022809042.1	Death	2	2	0	2	1	1	1	1	XP_022809042.1	Stylophora pistillata	Stylophora pistillata
+XP_022809862.1	XP_022809862.1	CARD–Death	2	2	0	2	1	1	1	1	XP_022809862.1	Stylophora pistillata	Stylophora pistillata
+XP_027046688.1	XP_027046688.1	Death	11	1	0	1	1	1	1	1	XP_058973652.1	Pocillopora verrucosa	Pocillopora verrucosa
+XP_068728190.1	XP_068728190.1	Death	1	1	0	1	1	1	1	1	XP_068728190.1	Montipora capricornis	Montipora capricornis
+XP_068739177.1	XP_068739177.1	TPR_7 ×2–COR-A–Death	16	3	0	3	1	1	1	1	XP_066029133.1	Pocillopora verrucosa	Pocillopora verrucosa
+XP_068753648.1	XP_068753648.1	CHAT–Death	1	1	0	1	1	1	1	1	XP_068753648.1	Montipora capricornis	Montipora capricornis
+CAH3176111.1	CAH3176111.1	Ank_2–LRR_8–PK_Tyr_Ser-Thr–SH3_2–Roc	1	1	0	1	1	1	1	1	XP_073249187.1	Porites lutea	Porites lutea
+XP_029185212.2	XP_029185212.2	Death	7	2	0	2	1	1	1	1	XP_029185212.2	Acropora millepora	Acropora millepora
+XP_044169021.1	XP_044169021.1	NACHT–Death–Roc–Death–Roc	1	1	0	1	1	1	1	1	XP_044169021.1	Acropora millepora	Acropora millepora
+XP_044169034.1	XP_044169034.1	ZU5–Death	2	1	0	1	1	1	1	1	XP_044169034.1	Acropora millepora	Acropora millepora
+XP_048576261.1	XP_048576261.1	Death	21	1	0	1	1	1	1	1	XP_073245101.1	Porites lutea	Porites lutea
+XP_073228550.1	XP_073228550.1	HEPN_DZIP3–TRADD-like_N–Death ×2–TPR_12 ×3	1	1	0	1	1	1	1	1	XP_073228550.1	Porites lutea	Porites lutea
+XP_073228553.1	XP_073228553.1	HEPN_DZIP3–TRADD-like_N–Death	5	2	0	2	1	1	1	1	XP_073228553.1	Porites lutea	Porites lutea
+XP_073231700.1	XP_073231700.1	Death	1	1	0	1	1	1	1	1	XP_073231700.1	Porites lutea	Porites lutea
+XP_073233524.1	XP_073233524.1	ZU5 ×2–Death	1	1	0	1	1	1	1	1	XP_073233524.1	Porites lutea	Porites lutea
+XP_066024909.1	XP_066024909.1	PK_Tyr_Ser-Thr–Roc–COR-A	4	1	0	1	1	1	1	1	XP_068711491.1	Montipora foliosa	Montipora foliosa
+XP_028411870.1	XP_028411870.1	Death	2	1	0	1	1	1	1	1	XP_028405136.1	Dendronephthya gigantea	Dendronephthya gigantea
+XP_031549033.1	XP_031549033.1	HEPN_DZIP3–NACHT–WHD_NOD2–COR-A–Death	3	2	0	2	1	1	1	1	XP_031549033.1	Actinia tenebrosa	Actinia tenebrosa
+XP_031550241.1	XP_031550241.1	Death	3	2	0	2	1	1	1	1	XP_031550225.1	Actinia tenebrosa	Actinia tenebrosa
+XP_031550260.1	XP_031550260.1	Death	2	2	0	2	1	1	1	1	XP_031550260.1	Actinia tenebrosa	Actinia tenebrosa
+XP_031551198.1	XP_031551198.1	Death	1	1	0	1	1	1	1	1	XP_031551198.1	Actinia tenebrosa	Actinia tenebrosa
+XP_031553164.1	XP_031553164.1	Death ×2	3	1	0	1	1	1	1	1	XP_031553164.1	Actinia tenebrosa	Actinia tenebrosa
+XP_031567560.1	XP_031567560.1	DED–Death–COR-A	2	1	0	1	1	1	1	1	XP_031567560.1	Actinia tenebrosa	Actinia tenebrosa
+XP_031567582.1	XP_031567582.1	LRR_8–LRR_1–ZU5–Death	15	1	0	1	1	1	1	1	XP_020609962.1	Orbicella faveolata	Orbicella faveolata
+XP_068705805.1	XP_068705805.1	GT4-conflict ×4–ZU5–Death	1	1	0	1	1	1	1	1	XP_068705805.1	Montipora foliosa	Montipora foliosa
+XP_068705808.1	XP_068705808.1	GT4-conflict ×2–ZU5–Death ×2	3	3	0	3	1	1	1	1	XP_068705808.1	Montipora foliosa	Montipora foliosa
+XP_068705822.1	XP_068705822.1	TPR_12 ×2–ZU5–Death	2	2	0	2	1	1	1	1	XP_068705822.1	Montipora foliosa	Montipora foliosa
+KAK2560112.1	KAK2560112.1	AAA–TPR_12–ZU5–Death	3	1	0	1	1	1	1	1	KAK2560112.1	Acropora cervicornis	Acropora cervicornis
+KAK2568169.1	KAK2568169.1	Ank_2–Death	2	1	0	1	1	1	1	1	KAK2568169.1	Acropora cervicornis	Acropora cervicornis
+KAK2571174.1	KAK2571174.1	Death	1	1	0	1	1	1	1	1	KAK2571174.1	Acropora cervicornis	Acropora cervicornis
+KAK2571175.1	KAK2571175.1	Death	13	1	0	1	1	1	1	1	KAK2571175.1	Acropora cervicornis	Acropora cervicornis
+CAB3978744.1	CAB3978744.1	Death	3	2	0	2	1	1	1	1	XP_028404324.1	Dendronephthya gigantea	Dendronephthya gigantea
+CAB3979251.1	CAB3979251.1	Death	9	3	0	3	1	1	1	1	XP_046855818.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+CAH3170142.1	CAH3170142.1	Death–Peptidase_C14	1	1	0	1	1	1	1	1	CAH3170142.1	Porites lobata	Porites lobata
+CAH3170146.1	CAH3170146.1	HEPN_DZIP3–TRADD-like_N–Death–Peptidase_C14	1	1	0	1	1	1	1	1	CAH3170146.1	Porites lobata	Porites lobata
+CAH3178994.1	CAH3178994.1	TRADD-like_N–Death–TIR	1	1	0	1	1	1	1	1	CAH3178994.1	Porites lobata	Porites lobata
+CAH3189195.1	CAH3189195.1	ZU5–Death	7	2	0	2	1	1	1	1	CAH3184796.1	Porites lobata	Porites lobata
+XP_015768794.1	XP_015768794.1	GT4-conflict–Death–Roc ×2	8	8	0	8	1	1	1	1	XP_015768794.1	Acropora digitifera	Acropora digitifera
+XP_015768823.1	XP_015768823.1	GT4-conflict–TRADD-like_N–Death	1	1	0	1	1	1	1	1	XP_015768823.1	Acropora digitifera	Acropora digitifera
+XP_015772433.1	XP_015772433.1	Death	1	1	0	1	1	1	1	1	XP_015772433.1	Acropora digitifera	Acropora digitifera
+XP_015775025.1	XP_015775025.1	NB-ARC–TPR_12 ×2–Death ×2–Roc	1	1	0	1	1	1	1	1	XP_015775025.1	Acropora digitifera	Acropora digitifera
+XP_022792911.1	XP_022792911.1	Death	1	1	0	1	1	1	1	1	XP_022792911.1	Stylophora pistillata	Stylophora pistillata
+XP_022798204.1	XP_022798204.1	TPR_12 ×2–TPR_7–TPR_12 ×2–Death ×2–OTU	1	1	0	1	1	1	1	1	XP_022798204.1	Stylophora pistillata	Stylophora pistillata
+XP_022802001.1	XP_022802001.1	Death	1	1	0	1	1	1	1	1	XP_022802001.1	Stylophora pistillata	Stylophora pistillata
+XP_022802850.1	XP_022802850.1	AAA–TPR_12–COR-A–Death	2	2	0	2	1	1	1	1	XP_022802850.1	Stylophora pistillata	Stylophora pistillata
+XP_022803160.1	XP_022803160.1	HEPN_DZIP3–Death	4	4	0	4	1	1	1	1	XP_022803160.1	Stylophora pistillata	Stylophora pistillata
+XP_022804994.1	XP_022804994.1	Death	1	1	0	1	1	1	1	1	XP_022804994.1	Stylophora pistillata	Stylophora pistillata
+XP_022807205.1	XP_022807205.1	Death	11	2	0	2	1	1	1	1	XP_022807205.1	Stylophora pistillata	Stylophora pistillata
+XP_058942139.1	XP_058942139.1	AAA–TPR_12–TPR_8–GT4-conflict–TPR_12–TPR_8–TPR_12–ZU5–Death	1	1	0	1	1	1	1	1	XP_058942139.1	Pocillopora verrucosa	Pocillopora verrucosa
+XP_058951380.1	XP_058951380.1	Ank_2–Roc–Death–Ank_2–Roc–Death	1	1	0	1	1	1	1	1	XP_058951380.1	Pocillopora verrucosa	Pocillopora verrucosa
+XP_058953677.1	XP_058953677.1	Death	7	3	0	3	1	1	1	1	XP_058953677.1	Pocillopora verrucosa	Pocillopora verrucosa
+XP_066019579.1	XP_066019579.1	Death	2	1	0	1	1	1	1	1	XP_066019579.1	Pocillopora verrucosa	Pocillopora verrucosa
+XP_066019591.1	XP_066019591.1	Death–NACHT	4	3	0	3	1	1	1	1	XP_058948228.1	Pocillopora verrucosa	Pocillopora verrucosa
+XP_066020303.1	XP_066020303.1	GBP–COR-A–Death	3	2	0	2	1	1	1	1	XP_066020303.1	Pocillopora verrucosa	Pocillopora verrucosa
+XP_046844657.1	XP_046844657.1	CARD	1	1	0	1	1	1	1	1	XP_046843866.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+CAH3046111.1	CAH3046111.1	TNFR_c6–UPA	15	3	0	3	1	1	1	1	XP_058957183.1	Pocillopora verrucosa	Pocillopora verrucosa
+CAH3024137.1	CAH3024137.1	Roc–COR-A–Death ×2	3	1	0	1	1	1	1	1	CAH3169146.1	Porites lobata	Porites lobata
+CAH3024566.1	CAH3024566.1	Death	1	1	0	1	1	1	1	1	CAH3024566.1	Porites evermanni	Porites evermanni
+CAH3024571.1	CAH3024571.1	Death–OTU–WD40 ×2	1	1	0	1	1	1	1	1	CAH3024571.1	Porites evermanni	Porites evermanni
+CAH3153162.1	CAH3153162.1	Death	2	1	0	1	1	1	1	1	XP_073252685.1	Porites lutea	Porites lutea
+CAH3041106.1	CAH3041106.1	Death	2	1	0	1	1	1	1	1	XP_073231699.1	Porites lutea	Porites lutea
+CAH3127536.1	CAH3127536.1	Death	1	1	0	1	1	1	1	1	CAH3127536.1	Pocillopora meandrina	Pocillopora meandrina
+CAH3147682.1	CAH3147682.1	Death–F5_F8_type_C_2	1	1	0	1	1	1	1	1	CAH3147682.1	Pocillopora meandrina	Pocillopora meandrina
+CAH3154862.1	CAH3154862.1	Death–TIR_2–Death–TIR_2–Death–TIR_2	1	1	0	1	1	1	1	1	CAH3154862.1	Pocillopora meandrina	Pocillopora meandrina
+CAH3164216.1	CAH3164216.1	Death	8	4	0	4	1	1	1	1	XP_022807648.1	Stylophora pistillata	Stylophora pistillata
+CAH3166458.1	CAH3166458.1	Death	2	1	0	1	1	1	1	1	CAH3166458.1	Pocillopora meandrina	Pocillopora meandrina
+XP_015777281.1	XP_015777281.1	TPR_12–Death–Roc–Death	1	1	0	1	1	1	1	1	XP_015777281.1	Acropora digitifera	Acropora digitifera
+XP_020892579.2	XP_020892579.2	Death–TIR_2	1	1	0	1	1	1	1	1	XP_020892579.2	Exaiptasia diaphana	Exaiptasia diaphana
+XP_020902941.1	XP_020902941.1	Death	3	1	0	1	1	1	1	1	XP_020620482.1	Orbicella faveolata	Orbicella faveolata
+XP_028512673.1	XP_028512673.1	Death	1	1	0	1	1	1	1	1	XP_028512673.1	Exaiptasia diaphana	Exaiptasia diaphana
+XP_028518486.1	XP_028518486.1	Death	1	1	0	1	1	1	1	1	XP_028518486.1	Exaiptasia diaphana	Exaiptasia diaphana
+XP_020601369.1	XP_020601369.1	Death–Roc–COR-A	1	1	0	1	1	1	1	1	XP_020601369.1	Orbicella faveolata	Orbicella faveolata
+XP_044171345.1	XP_044171345.1	NB-ARC–TPR_12–Death–Roc–Death–Roc–ZU5	1	1	0	1	1	1	1	1	XP_044171345.1	Acropora millepora	Acropora millepora
+XP_044173059.1	XP_044173059.1	Death	4	1	0	1	1	1	1	1	XP_029210799.1	Acropora millepora	Acropora millepora
+XP_044174897.1	XP_044174897.1	Death	2	2	0	2	1	1	1	1	XP_044174897.1	Acropora millepora	Acropora millepora
+XP_044175284.1	XP_044175284.1	CAP_GLY ×2–Pkinase–CAP_GLY ×2–Death–CAP_GLY	2	1	0	1	1	1	1	1	XP_068724095.1	Montipora capricornis	Montipora capricornis
+XP_044176229.1	XP_044176229.1	Death–ZU5 ×2–GT4-conflict	2	1	0	1	1	1	1	1	XP_044176229.1	Acropora millepora	Acropora millepora
+XP_067040617.1	XP_067040617.1	Death–NACHT–LRR_6 ×9	21	3	0	3	1	1	1	1	XP_044170662.1	Acropora millepora	Acropora millepora
+XP_067041881.1	XP_067041881.1	Roc–Death	2	1	0	1	1	1	1	1	XP_044166057.1	Acropora millepora	Acropora millepora
+XP_067049599.1	XP_067049599.1	Death ×2	6	1	0	1	1	1	1	1	XP_068700045.1	Montipora foliosa	Montipora foliosa
+XP_067054644.1	XP_067054644.1	Death	16	1	0	1	1	1	1	1	XP_067054644.1	Acropora muricata	Acropora muricata
+XP_029185249.1	XP_029185249.1	GT4-conflict–Death	1	1	0	1	1	1	1	1	XP_029185249.1	Acropora millepora	Acropora millepora
+XP_029186470.1	XP_029186470.1	Death–AAA–TPR_12	1	1	0	1	1	1	1	1	XP_029186470.1	Acropora millepora	Acropora millepora
+XP_029186611.1	XP_029186611.1	Death–PH	2	2	0	2	1	1	1	1	XP_029186611.1	Acropora millepora	Acropora millepora
+XP_029192533.1	XP_029192533.1	NB-ARC ×2–TPR_12–Death	1	1	0	1	1	1	1	1	XP_029192533.1	Acropora millepora	Acropora millepora
+XP_029193823.1	XP_029193823.1	Death–Roc–Death–ZU5–GT4-conflict	1	1	0	1	1	1	1	1	XP_029193823.1	Acropora millepora	Acropora millepora
+XP_067018667.1	XP_067018667.1	TPR_8–TPR_12–ZU5–COR-A–Death	1	1	0	1	1	1	1	1	XP_067018667.1	Acropora muricata	Acropora muricata
+XP_067018842.1	XP_067018842.1	TPR_12 ×2–ZU5–COR-A–Death	2	2	0	2	1	1	1	1	XP_067018842.1	Acropora muricata	Acropora muricata
+XP_067018974.1	XP_067018974.1	Death	7	1	0	1	1	1	1	1	XP_022808976.1	Stylophora pistillata	Stylophora pistillata
+XP_029206976.1	XP_029206976.1	Death	2	1	0	1	1	1	1	1	XP_029206976.1	Acropora millepora	Acropora millepora
+XP_029209175.1	XP_029209175.1	HEPN_DZIP3 ×2–Roc–Death	21	3	0	3	1	1	1	1	XP_015757180.1	Acropora digitifera	Acropora digitifera
+XP_029210234.1	XP_029210234.1	ZU5–Death	6	1	0	1	1	1	1	1	CAH3178237.1	Porites lobata	Porites lobata
+XP_028405064.1	XP_028405064.1	Pkinase–Death	2	2	0	2	2	1	1	1	XP_028405064.1	Dendronephthya gigantea	Dendronephthya gigantea
+XP_028407461.1	XP_028407461.1	I-set–ZU5–Death	5	1	0	1	1	1	1	1	XP_046841479.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+XP_066027628.1	XP_066027628.1	OTU–Death ×2	4	1	0	1	1	1	1	1	CAH3040190.1	Pocillopora meandrina	Pocillopora meandrina
+XP_066029749.1	XP_066029749.1	HEPN_DZIP3–Death ×3	2	2	0	2	1	1	1	1	XP_066029749.1	Pocillopora verrucosa	Pocillopora verrucosa
+XP_068725266.1	XP_068725266.1	Death	1	1	0	1	1	1	1	1	XP_068725266.1	Montipora capricornis	Montipora capricornis
+XP_028408746.1	XP_028408746.1	DED–NB-ARC–APAF1_C–WD40 ×12	5	1	0	1	1	1	1	1	XP_046844016.1	Xenia sp. Carnegie-2017	Xenia sp. Carnegie-2017
+CAB3999590.1	CAB3999590.1	Pkinase–I-set ×2–Pkinase	1	1	0	1	1	1	1	1	XP_048590455.1	Nematostella vectensis	Nematostella vectensis
+KAJ7363162.1	KAJ7363162.1	Death	2	1	0	1	1	1	1	1	XP_022786106.1	Stylophora pistillata	Stylophora pistillata
+KAK2547294.1	KAK2547294.1	Death	1	1	0	1	1	1	1	1	KAK2547294.1	Acropora cervicornis	Acropora cervicornis
+KAK2552328.1	KAK2552328.1	SH2–Death–SH2	1	1	0	1	1	1	1	1	KAK2552328.1	Acropora cervicornis	Acropora cervicornis
+KAK2559379.1	KAK2559379.1	Death	1	1	0	1	1	1	1	1	KAK2559379.1	Acropora cervicornis	Acropora cervicornis
+CAH3191512.1	CAH3191512.1	Death	1	1	0	1	1	1	1	1	CAH3191512.1	Porites evermanni	Porites evermanni
+CAH3196538.1	CAH3196538.1	Death	13	2	0	2	2	1	1	1	CAH3014052.1	Porites evermanni	Porites evermanni
+CAH3107170.1	CAH3107170.1	NACHT–Death	1	1	0	1	1	1	1	1	CAH3107170.1	Porites lobata	Porites lobata
+XP_015754401.1	XP_015754401.1	NACHT–Death–Roc–Death–Roc–Death–Roc–Death	1	1	0	1	1	1	1	1	XP_015754401.1	Acropora digitifera	Acropora digitifera
+XP_015755260.1	XP_015755260.1	Death–Roc–Death	1	1	0	1	1	1	1	1	XP_015755260.1	Acropora digitifera	Acropora digitifera
+XP_015761865.1	XP_015761865.1	Death–SH2	1	1	0	1	1	1	1	1	XP_015761865.1	Acropora digitifera	Acropora digitifera
+XP_020625622.1	XP_020625622.1	Death	1	1	0	1	1	1	1	1	XP_020625622.1	Orbicella faveolata	Orbicella faveolata
+XP_020629946.1	XP_020629946.1	Retrotrans_gag–Asp_protease_2–RVT_1–RT_RNaseH_2–Integrase_H2C2–rve–Chromo–Death	1	1	0	1	1	1	1	1	XP_020629946.1	Orbicella faveolata	Orbicella faveolata
+XP_020630019.1	XP_020630019.1	Death	2	1	0	1	1	1	1	1	XP_020630017.1	Orbicella faveolata	Orbicella faveolata
+XP_020630824.1	XP_020630824.1	Death	1	1	0	1	1	1	1	1	XP_020630824.1	Orbicella faveolata	Orbicella faveolata
+XP_022783809.1	XP_022783809.1	Death	13	1	0	1	1	1	1	1	XP_020629260.1	Orbicella faveolata	Orbicella faveolata
+XP_022783828.1	XP_022783828.1	Death	7	1	0	1	1	1	1	1	XP_022783828.1	Stylophora pistillata	Stylophora pistillata
+XP_058960609.1	XP_058960609.1	DED ×2–ZU5–Death	1	1	0	1	1	1	1	1	XP_058960609.1	Pocillopora verrucosa	Pocillopora verrucosa
+XP_058964403.1	XP_058964403.1	Death–SH2–COR-A	2	2	0	2	1	1	1	1	XP_058964403.1	Pocillopora verrucosa	Pocillopora verrucosa
+XP_058973019.1	XP_058973019.1	Death–COR-A	1	1	0	1	1	1	1	1	XP_058973019.1	Pocillopora verrucosa	Pocillopora verrucosa
+XP_058947849.2	XP_058947849.2	Death	1	1	0	1	1	1	1	1	XP_058947849.2	Pocillopora verrucosa	Pocillopora verrucosa
+XP_066015153.1	XP_066015153.1	Death ×3	3	3	0	3	1	1	1	1	XP_066015153.1	Pocillopora verrucosa	Pocillopora verrucosa
+XP_066019475.1	XP_066019475.1	Death–NACHT	7	4	0	4	1	1	1	1	XP_066019475.1	Pocillopora verrucosa	Pocillopora verrucosa
+CAH3166738.1	CAH3166738.1	Death	12	0	0	0	0	0	0	0			
+CAH3166748.1	CAH3166748.1	Death	3	0	0	0	0	0	0	0			
+CAH3166750.1	CAH3166750.1	Death	2	0	0	0	0	0	0	0			
+CAH3166777.1	CAH3166777.1	GT4-conflict–Death	2	0	0	0	0	0	0	0			
+CAH3167176.1	CAH3167176.1	Death	2	0	0	0	0	0	0	0			
+CAH3168207.1	CAH3168207.1	Death	1	0	0	0	0	0	0	0			
+CAH3168211.1	CAH3168211.1	DUF229–Death	1	0	0	0	0	0	0	0			
+CAH3168214.1	CAH3168214.1	Death	1	0	0	0	0	0	0	0			
+CAH3168218.1	CAH3168218.1	Death	1	0	0	0	0	0	0	0			
+XP_032219120.1	XP_032219120.1	ZU5–Death	2	0	0	0	0	0	0	0			
+XP_032224621.1	XP_032224621.1	Death	1	0	0	0	0	0	0	0			
+XP_032229821.1	XP_032229821.1	Death	1	0	0	0	0	0	0	0			
+XP_032231343.1	XP_032231343.1	Death	1	0	0	0	0	0	0	0			
+XP_032231956.1	XP_032231956.1	Death ×2	1	0	0	0	0	0	0	0			
+XP_015747883.1	XP_015747883.1	RVT_1–RT_RNaseH_2–Death–ZU5–GT4-conflict	3	0	0	0	0	0	0	0			
+XP_015747902.1	XP_015747902.1	Death	1	0	0	0	0	0	0	0			
+XP_020601650.1	XP_020601650.1	Sushi–Death	2	0	0	0	0	0	0	0			
+XP_020601813.1	XP_020601813.1	Death	1	0	0	0	0	0	0	0			
+XP_020602449.1	XP_020602449.1	COR-A–Death	1	0	0	0	0	0	0	0			
+XP_020602547.1	XP_020602547.1	TPR_12 ×2–ZU5 ×2–Death	4	0	0	0	0	0	0	0			
+XP_020602555.1	XP_020602555.1	Death	1	0	0	0	0	0	0	0			
+XP_020604317.1	XP_020604317.1	HEPN_DZIP3–Death	3	0	0	0	0	0	0	0			
+XP_020604367.1	XP_020604367.1	Death	1	0	0	0	0	0	0	0			
+XP_020604971.1	XP_020604971.1	WHD_TANC1–Death	1	0	0	0	0	0	0	0			
+XP_020605022.1	XP_020605022.1	Death	1	0	0	0	0	0	0	0			
+XP_020608705.1	XP_020608705.1	Death	1	0	0	0	0	0	0	0			
+XP_020609270.1	XP_020609270.1	Death	2	0	0	0	0	0	0	0			
+XP_020610013.1	XP_020610013.1	Death	1	0	0	0	0	0	0	0			
+XP_020610436.1	XP_020610436.1	Death–MOV-10_Ig-like	1	0	0	0	0	0	0	0			
+XP_020610689.1	XP_020610689.1	Death	1	0	0	0	0	0	0	0			
+XP_020611478.1	XP_020611478.1	Death	1	0	0	0	0	0	0	0			
+XP_020612564.1	XP_020612564.1	OTU–Death	1	0	0	0	0	0	0	0			
+XP_020614199.1	XP_020614199.1	Death	1	0	0	0	0	0	0	0			
+XP_020614245.1	XP_020614245.1	Death	1	0	0	0	0	0	0	0			
+XP_020614351.1	XP_020614351.1	Death	4	0	0	0	0	0	0	0			
+XP_020616226.1	XP_020616226.1	GT4-conflict–Death	6	0	0	0	0	0	0	0			
+XP_020617150.1	XP_020617150.1	Death–Ank_2 ×14	1	0	0	0	0	0	0	0			
+XP_020617386.1	XP_020617386.1	Death ×2	2	0	0	0	0	0	0	0			
+XP_020618077.1	XP_020618077.1	Death	1	0	0	0	0	0	0	0			
+XP_020618711.1	XP_020618711.1	Death	1	0	0	0	0	0	0	0			
+XP_020622138.1	XP_020622138.1	CARD–Death–TRADD-like_N–CARD	1	0	0	0	0	0	0	0			
+XP_020622143.1	XP_020622143.1	CARD–Death	2	0	0	0	0	0	0	0			
+XP_020622636.1	XP_020622636.1	Death	1	0	0	0	0	0	0	0			
+XP_020623023.1	XP_020623023.1	Ldl_recept_b ×3–Sushi–Death	1	0	0	0	0	0	0	0			
+XP_020625453.1	XP_020625453.1	IRF–Death	1	0	0	0	0	0	0	0			
+XP_046844465.1	XP_046844465.1	Death	2	0	0	0	0	0	0	0			
+XP_046844466.1	XP_046844466.1	SH3_1–SH3_2–Death	1	0	0	0	0	0	0	0			
+XP_046844925.1	XP_046844925.1	Pkinase ×4–Ribonuc_2-5A–Death ×3–vWA_Ro60–Adap_comp_sub	1	0	0	0	0	0	0	0			
+XP_046844931.1	XP_046844931.1	CARD–Death–Pkinase ×3–Ribonuc_2-5A–Pkinase–Ribonuc_2-5A	1	0	0	0	0	0	0	0			
+XP_046845178.1	XP_046845178.1	Death	1	0	0	0	0	0	0	0			
+XP_046846813.1	XP_046846813.1	Trypsin_2–Death	1	0	0	0	0	0	0	0			
+XP_046853869.1	XP_046853869.1	Death	1	0	0	0	0	0	0	0			
+XP_046856625.1	XP_046856625.1	Death	4	0	0	0	0	0	0	0			
+XP_046858021.1	XP_046858021.1	Ig_3–Death	3	0	0	0	0	0	0	0			
+XP_046862156.1	XP_046862156.1	Death–TPR_12 ×3–Death	1	0	0	0	0	0	0	0			
+XP_046862324.1	XP_046862324.1	TPR_10–TPR_12 ×3–Death	1	0	0	0	0	0	0	0			
+XP_046862398.1	XP_046862398.1	TPR_12–Death	1	0	0	0	0	0	0	0			
+XP_046862415.1	XP_046862415.1	Death	1	0	0	0	0	0	0	0			
+XP_046862425.1	XP_046862425.1	TPR_12 ×6–Death	6	0	0	0	0	0	0	0			
+XP_046862432.1	XP_046862432.1	TPR_12 ×11–TPR_10–TPR_12–Death	2	0	0	0	0	0	0	0			
+XP_046862435.1	XP_046862435.1	TPR_12 ×4–Death–TPR_12 ×3–TPR_10–TPR_12 ×8–TPR_10–TPR_12 ×2–Death	1	0	0	0	0	0	0	0			
+XP_046862471.1	XP_046862471.1	Pkinase–Ribonuc_2-5A–Death	1	0	0	0	0	0	0	0			
+XP_046862482.1	XP_046862482.1	Death ×2	1	0	0	0	0	0	0	0			
+XP_046862483.1	XP_046862483.1	TPR_12 ×2–Death	1	0	0	0	0	0	0	0			
+XP_068677287.1	XP_068677287.1	HR1 ×3–Roc–COR-A–Death	1	0	0	0	0	0	0	0			
+XP_068677290.1	XP_068677290.1	Death	1	0	0	0	0	0	0	0			
+XP_068682205.1	XP_068682205.1	Death	2	0	0	0	0	0	0	0			
+XP_068685335.1	XP_068685335.1	DED–TRADD-like_N–Death	3	0	0	0	0	0	0	0			
+XP_068687692.1	XP_068687692.1	DM–Death	2	0	0	0	0	0	0	0			
+XP_068688486.1	XP_068688486.1	GT4-conflict–TRADD-like_N–LRR_14–Roc–Death	4	0	0	0	0	0	0	0			
+XP_068694898.1	XP_068694898.1	Death	4	0	0	0	0	0	0	0			
+XP_068670073.1	XP_068670073.1	CARD	5	0	0	0	0	0	0	0			
+XP_029182874.1	XP_029182874.1	Roc–TIR_2	3	3	0	3	1	0	0	0	XP_027057701.1		
+XP_068719545.1	XP_068719545.1	TNFR_c6	1	0	0	0	0	0	0	0			
+XP_032237546.2	XP_032237546.2	TNFR_c6	3	0	0	0	0	0	0	0			
+XP_048587950.1	XP_048587950.1	TNFR_c6 ×3	1	0	0	0	0	0	0	0			
+XP_044182456.1	XP_044182456.1	Death	1	0	0	0	0	0	0	0			
+XP_044184951.1	XP_044184951.1	Death	1	0	0	0	0	0	0	0			
+XP_046841727.1	XP_046841727.1	Death	3	0	0	0	0	0	0	0			
+XP_046842764.1	XP_046842764.1	Death	3	1	0	1	1	0	0	0	CAB4016570.1		
+XP_046843757.1	XP_046843757.1	Death	10	0	0	0	0	0	0	0			
+XP_046843823.1	XP_046843823.1	Death	1	0	0	0	0	0	0	0			
+XP_046843876.1	XP_046843876.1	TPR_8–Pkinase ×2–Ribonuc_2-5A–Death ×2	4	0	0	0	0	0	0	0			
+XP_046844064.1	XP_046844064.1	Death	3	0	0	0	0	0	0	0			
+XP_073234743.1	XP_073234743.1	Death	2	0	0	0	0	0	0	0			
+XP_073241821.1	XP_073241821.1	Death	1	0	0	0	0	0	0	0			
+XP_073241867.1	XP_073241867.1	Death	32	0	0	0	0	0	0	0			
+XP_073242361.1	XP_073242361.1	Death	1	0	0	0	0	0	0	0			
+XP_073244178.1	XP_073244178.1	COR-A–Death	2	0	0	0	0	0	0	0			
+XP_073247094.1	XP_073247094.1	Ank_2–Death	1	0	0	0	0	0	0	0			
+XP_073248384.1	XP_073248384.1	ZU5–Death	1	0	0	0	0	0	0	0			
+XP_073251145.1	XP_073251145.1	Death	1	0	0	0	0	0	0	0			
+XP_073251918.1	XP_073251918.1	Death–GT4-conflict–ZU5 ×2–Death	1	0	0	0	0	0	0	0			
+XP_073254454.1	XP_073254454.1	TRADD-like_N–Death	2	0	0	0	0	0	0	0			
+XP_073259161.1	XP_073259161.1	Ank_2 ×4–Death	1	0	0	0	0	0	0	0			
+XP_022802030.1	XP_022802030.1	CARD	8	0	0	0	0	0	0	0			
+XP_022808464.1	XP_022808464.1	Death	1	0	0	0	0	0	0	0			
+XP_022808473.1	XP_022808473.1	Death	3	0	0	0	0	0	0	0			
+XP_022808871.1	XP_022808871.1	Death	1	0	0	0	0	0	0	0			
+XP_022808906.1	XP_022808906.1	Death	1	0	0	0	0	0	0	0			
+XP_022808913.1	XP_022808913.1	Death	1	0	0	0	0	0	0	0			
+XP_022809359.1	XP_022809359.1	Death	1	0	0	0	0	0	0	0			
+XP_022809911.1	XP_022809911.1	Death ×2	2	0	0	0	0	0	0	0			
+XP_022810005.1	XP_022810005.1	Death	1	0	0	0	0	0	0	0			
+XP_027038492.1	XP_027038492.1	Death	1	0	0	0	0	0	0	0			
+XP_027039243.1	XP_027039243.1	Death ×2	5	0	0	0	0	0	0	0			
+XP_027040273.1	XP_027040273.1	Death	2	0	0	0	0	0	0	0			
+XP_027045049.1	XP_027045049.1	Death	1	0	0	0	0	0	0	0			
+XP_027049984.1	XP_027049984.1	Death	1	0	0	0	0	0	0	0			
+XP_027050444.1	XP_027050444.1	Death	1	0	0	0	0	0	0	0			
+XP_027050900.1	XP_027050900.1	Death	6	0	0	0	0	0	0	0			
+XP_027051570.1	XP_027051570.1	Death	1	0	0	0	0	0	0	0			
+XP_027052146.1	XP_027052146.1	Death	1	0	0	0	0	0	0	0			
+XP_027052147.1	XP_027052147.1	Death–F5_F8_type_C_2–Death	1	0	0	0	0	0	0	0			
+XP_027054282.1	XP_027054282.1	Death	2	0	0	0	0	0	0	0			
+XP_068725416.1	XP_068725416.1	Death	5	0	0	0	0	0	0	0			
+XP_068727423.1	XP_068727423.1	Death–TPR_8–TPR_12–TPR_6	18	0	0	0	0	0	0	0			
+XP_068727882.1	XP_068727882.1	Death	1	0	0	0	0	0	0	0			
+XP_068732965.1	XP_068732965.1	NACHT–LRR_6 ×13–Roc–COR-A–Death	1	0	0	0	0	0	0	0			
+XP_068735888.1	XP_068735888.1	PNP_UDP_1–Death	33	0	0	0	0	0	0	0			
+XP_068737301.1	XP_068737301.1	Death	1	0	0	0	0	0	0	0			
+XP_068741774.1	XP_068741774.1	Myb_DNA-bind_4–GT4-conflict–Death	1	0	0	0	0	0	0	0			
+XP_068751274.1	XP_068751274.1	KH_1 ×2–Roc–COR-A–Death	1	0	0	0	0	0	0	0			
+XP_068755509.1	XP_068755509.1	DED–Death	1	0	0	0	0	0	0	0			
+XP_031562416.1	XP_031562416.1	IgGFc_binding–Ig_3–SEA–fn3–PK_Tyr_Ser-Thr	2	0	0	0	0	0	0	0			
+XP_029209624.2	XP_029209624.2	Death	1	0	0	0	0	0	0	0			
+XP_029209625.2	XP_029209625.2	Death	1	0	0	0	0	0	0	0			
+XP_044164847.1	XP_044164847.1	Death ×3	2	0	0	0	0	0	0	0			
+XP_044167138.1	XP_044167138.1	Death	1	0	0	0	0	0	0	0			
+XP_044167718.1	XP_044167718.1	ZU5–Death–Roc	1	0	0	0	0	0	0	0			
+XP_044167723.1	XP_044167723.1	Death	1	0	0	0	0	0	0	0			
+XP_044169019.1	XP_044169019.1	Death	1	0	0	0	0	0	0	0			
+XP_048577267.1	XP_048577267.1	Death	4	0	0	0	0	0	0	0			
+XP_048577273.1	XP_048577273.1	Death	2	0	0	0	0	0	0	0			
+XP_048577716.1	XP_048577716.1	DED–Death	6	0	0	0	0	0	0	0			
+XP_048587111.1	XP_048587111.1	Death	6	0	0	0	0	0	0	0			
+XP_048587118.1	XP_048587118.1	Death	2	0	0	0	0	0	0	0			
+XP_048590151.1	XP_048590151.1	Death	1	0	0	0	0	0	0	0			
+XP_073228555.1	XP_073228555.1	Death–Peptidase_C14	2	0	0	0	0	0	0	0			
+XP_073229688.1	XP_073229688.1	HEPN_DZIP3–TRADD-like_N–Death ×4	1	0	0	0	0	0	0	0			
+XP_073231005.1	XP_073231005.1	GT4-conflict–Roc–COR-A–Death	1	0	0	0	0	0	0	0			
+XP_073234721.1	XP_073234721.1	GT4-conflict–PNP_UDP_1–Death	6	0	0	0	0	0	0	0			
+XP_028410105.1	XP_028410105.1	Death	5	0	0	0	0	0	0	0			
+XP_028410110.1	XP_028410110.1	Death	2	0	0	0	0	0	0	0			
+XP_028410348.1	XP_028410348.1	Death	1	0	0	0	0	0	0	0			
+XP_028410351.1	XP_028410351.1	Death	1	0	0	0	0	0	0	0			
+XP_028410927.1	XP_028410927.1	Death	5	0	0	0	0	0	0	0			
+XP_028411008.1	XP_028411008.1	Death	1	0	0	0	0	0	0	0			
+XP_028414761.1	XP_028414761.1	Death	1	0	0	0	0	0	0	0			
+XP_028414784.1	XP_028414784.1	ZU5–Death	2	0	0	0	0	0	0	0			
+XP_031550219.1	XP_031550219.1	Death	1	0	0	0	0	0	0	0			
+XP_031551624.1	XP_031551624.1	Death ×2	2	0	0	0	0	0	0	0			
+XP_031555063.1	XP_031555063.1	Death	3	0	0	0	0	0	0	0			
+XP_031555073.1	XP_031555073.1	Death ×2	2	0	0	0	0	0	0	0			
+XP_031555288.1	XP_031555288.1	Death	1	0	0	0	0	0	0	0			
+XP_031555423.1	XP_031555423.1	Death	1	0	0	0	0	0	0	0			
+XP_031555731.1	XP_031555731.1	TNFR_c6–Death	1	0	0	0	0	0	0	0			
+XP_031556429.1	XP_031556429.1	Death	1	0	0	0	0	0	0	0			
+XP_031556431.1	XP_031556431.1	Death	1	0	0	0	0	0	0	0			
+XP_031560103.1	XP_031560103.1	TNFR_c6–Death	3	0	0	0	0	0	0	0			
+XP_031561199.1	XP_031561199.1	Death	1	0	0	0	0	0	0	0			
+XP_031565228.1	XP_031565228.1	Death	1	0	0	0	0	0	0	0			
+XP_031565794.1	XP_031565794.1	Death ×2	1	0	0	0	0	0	0	0			
+XP_031566497.1	XP_031566497.1	Death	1	0	0	0	0	0	0	0			
+XP_031567815.1	XP_031567815.1	TNFR_c6 ×2–Death	12	0	0	0	0	0	0	0			
+XP_031570746.1	XP_031570746.1	Death	1	0	0	0	0	0	0	0			
+XP_031572093.1	XP_031572093.1	ZU5–UPA_2–Death	2	0	0	0	0	0	0	0			
+XP_031573782.1	XP_031573782.1	Death	1	0	0	0	0	0	0	0			
+XP_068706916.1	XP_068706916.1	Death	5	0	0	0	0	0	0	0			
+XP_068711473.1	XP_068711473.1	Death	9	0	0	0	0	0	0	0			
+XP_068741739.1	XP_068741739.1	DED	5	0	0	0	0	0	0	0			
+KAK2560109.1	KAK2560109.1	ZU5–Death	1	0	0	0	0	0	0	0			
+KAK2560322.1	KAK2560322.1	ZU5–Death–ZU5–Death	1	0	0	0	0	0	0	0			
+KAK2563902.1	KAK2563902.1	Death	1	0	0	0	0	0	0	0			
+KAK2568420.1	KAK2568420.1	Death–Peptidase_C14–Alpha_adaptinC2	1	0	0	0	0	0	0	0			
+KAK2569044.1	KAK2569044.1	ZU5–Death–ZU5–Death	2	0	0	0	0	0	0	0			
+KAK2569046.1	KAK2569046.1	Death	1	0	0	0	0	0	0	0			
+KAK2573684.1	KAK2573684.1	Death	1	0	0	0	0	0	0	0			
+KAK3699938.1	KAK3699938.1	ZU5–Death	3	0	0	0	0	0	0	0			
+KAK3713721.1	KAK3713721.1	LRR_14–Roc–Death	1	0	0	0	0	0	0	0			
+KAK3715943.1	KAK3715943.1	Death	1	0	0	0	0	0	0	0			
+KAK3717522.1	KAK3717522.1	CARD_2–Death–Peptidase_C14	3	0	0	0	0	0	0	0			
+KAK3732215.1	KAK3732215.1	Death–TPR_12–TPR_10	1	0	0	0	0	0	0	0			
+KAK3737613.1	KAK3737613.1	Death	1	0	0	0	0	0	0	0			
+KAK3738879.1	KAK3738879.1	Death	3	2	0	2	1	0	0	0	KAK3738879.1		
+KAK3746761.1	KAK3746761.1	Death	1	0	0	0	0	0	0	0			
+KAK3750214.1	KAK3750214.1	Death	1	0	0	0	0	0	0	0			
+KAK3750566.1	KAK3750566.1	Death–TPR_12	1	0	0	0	0	0	0	0			
+KAK3754245.1	KAK3754245.1	Death	1	1	0	1	1	0	0	0	KAK3754245.1		
+CAB3977568.1	CAB3977568.1	Death	1	0	0	0	0	0	0	0			
+CAB3989119.1	CAB3989119.1	Ank_2 ×5–ZU5–UPA_2–Death	2	2	0	2	1	0	0	0	CAB3989119.1		
+CAB3989578.1	CAB3989578.1	Death	3	1	0	1	1	0	0	0	CAB4045187.1		
+CAB4000035.1	CAB4000035.1	Death–ZU5–Pentapeptide	1	0	0	0	0	0	0	0			
+CAB4002729.1	CAB4002729.1	CARD ×2–Death–Acetyltransf_16	1	1	0	1	1	0	0	0	CAB4002729.1		
+CAB4003655.1	CAB4003655.1	Death	1	0	0	0	0	0	0	0			
+CAB4004765.1	CAB4004765.1	Death	2	0	0	0	0	0	0	0			
+CAB4007715.1	CAB4007715.1	Death	1	0	0	0	0	0	0	0			
+CAB4013315.1	CAB4013315.1	COR-A–Death	2	0	0	0	0	0	0	0			
+CAB4014724.1	CAB4014724.1	Death–Trypsin_2	1	0	0	0	0	0	0	0			
+CAB4017765.1	CAB4017765.1	Death	4	1	0	1	1	0	0	0	CAB4017764.1		
+CAB4019456.1	CAB4019456.1	Death	11	0	0	0	0	0	0	0			
+CAB4019669.1	CAB4019669.1	Death	2	0	0	0	0	0	0	0			
+CAB4022332.1	CAB4022332.1	Death	1	0	0	0	0	0	0	0			
+CAB4022947.1	CAB4022947.1	Death	2	0	0	0	0	0	0	0			
+CAB4023008.1	CAB4023008.1	Death	1	0	0	0	0	0	0	0			
+CAB4027802.1	CAB4027802.1	Death	1	0	0	0	0	0	0	0			
+CAB4032077.1	CAB4032077.1	Death	1	0	0	0	0	0	0	0			
+CAB4032968.1	CAB4032968.1	Death	2	0	0	0	0	0	0	0			
+CAH3136448.1	CAH3136448.1	Death ×2–ZU5–Death	1	0	0	0	0	0	0	0			
+CAH3158455.1	CAH3158455.1	Death	1	0	0	0	0	0	0	0			
+CAH3160555.1	CAH3160555.1	Death	2	0	0	0	0	0	0	0			
+CAH3160966.1	CAH3160966.1	Death	2	0	0	0	0	0	0	0			
+CAH3164962.1	CAH3164962.1	Death	2	0	0	0	0	0	0	0			
+CAH3168129.1	CAH3168129.1	Death ×2	3	0	0	0	0	0	0	0			
+CAH3169110.1	CAH3169110.1	OTU–GT4-conflict–Death	1	0	0	0	0	0	0	0			
+CAH3169150.1	CAH3169150.1	Death ×2	5	0	0	0	0	0	0	0			
+CAH3183838.1	CAH3183838.1	HEPN_DZIP3–Death	1	0	0	0	0	0	0	0			
+CAH3188860.1	CAH3188860.1	Death	1	0	0	0	0	0	0	0			
+CAH3030990.1	CAH3030990.1	Death	1	0	0	0	0	0	0	0			
+CAH3031206.1	CAH3031206.1	Death	1	0	0	0	0	0	0	0			
+CAH3033057.1	CAH3033057.1	Death	1	0	0	0	0	0	0	0			
+CAH3034335.1	CAH3034335.1	Death	2	0	0	0	0	0	0	0			
+CAH3034339.1	CAH3034339.1	Death ×2	1	0	0	0	0	0	0	0			
+CAH3034342.1	CAH3034342.1	Death	2	0	0	0	0	0	0	0			
+CAH3034344.1	CAH3034344.1	Death	1	0	0	0	0	0	0	0			
+CAH3034350.1	CAH3034350.1	Death	1	0	0	0	0	0	0	0			
+CAH3037810.1	CAH3037810.1	Death	9	0	0	0	0	0	0	0			
+CAH3037911.1	CAH3037911.1	Death	2	0	0	0	0	0	0	0			
+CAH3037915.1	CAH3037915.1	Death	1	0	0	0	0	0	0	0			
+XP_015767508.1	XP_015767508.1	Death	2	0	0	0	0	0	0	0			
+XP_015767798.1	XP_015767798.1	Death	2	0	0	0	0	0	0	0			
+XP_015768434.1	XP_015768434.1	Death	10	0	0	0	0	0	0	0			
+XP_015769705.1	XP_015769705.1	Death	3	0	0	0	0	0	0	0			
+XP_015770130.1	XP_015770130.1	Death	1	0	0	0	0	0	0	0			
+XP_015770336.1	XP_015770336.1	CAP_GLY–Death–CAP_GLY–UCH	10	0	0	0	0	0	0	0			
+XP_015770344.1	XP_015770344.1	Death–CAP_GLY–UCH	2	0	0	0	0	0	0	0			
+XP_015771062.1	XP_015771062.1	Death	1	0	0	0	0	0	0	0			
+XP_015771243.1	XP_015771243.1	Death ×2	3	0	0	0	0	0	0	0			
+XP_015772955.1	XP_015772955.1	Death	1	0	0	0	0	0	0	0			
+XP_015775019.1	XP_015775019.1	ZU5–Death	1	0	0	0	0	0	0	0			
+XP_015775033.1	XP_015775033.1	Death	2	0	0	0	0	0	0	0			
+XP_015775828.1	XP_015775828.1	Death	9	0	0	0	0	0	0	0			
+XP_015776301.1	XP_015776301.1	Death–NACHT	4	0	0	0	0	0	0	0			
+XP_015776375.1	XP_015776375.1	Death	1	0	0	0	0	0	0	0			
+XP_022791720.1	XP_022791720.1	Death	1	0	0	0	0	0	0	0			
+XP_022791722.1	XP_022791722.1	Death	1	0	0	0	0	0	0	0			
+XP_022791901.1	XP_022791901.1	GT4-conflict–Death	1	0	0	0	0	0	0	0			
+XP_022792920.1	XP_022792920.1	CARD–Death	1	0	0	0	0	0	0	0			
+XP_022793002.1	XP_022793002.1	CARD–Death	1	0	0	0	0	0	0	0			
+XP_022794414.1	XP_022794414.1	Death	3	0	0	0	0	0	0	0			
+XP_022794581.1	XP_022794581.1	Death ×2	1	0	0	0	0	0	0	0			
+XP_022795821.1	XP_022795821.1	Death	1	0	0	0	0	0	0	0			
+XP_022799009.1	XP_022799009.1	Death ×4	1	0	0	0	0	0	0	0			
+XP_022799466.1	XP_022799466.1	Death	1	0	0	0	0	0	0	0			
+XP_022799486.1	XP_022799486.1	DED–Death	13	0	0	0	0	0	0	0			
+XP_022799508.1	XP_022799508.1	Death	1	0	0	0	0	0	0	0			
+XP_022802332.1	XP_022802332.1	Death	1	0	0	0	0	0	0	0			
+XP_022803051.1	XP_022803051.1	Death–TRADD-like_N–PIN-like_DDX60–TPR_DDX60–DEAD–Helicase_C–WHD_DDX60	1	0	0	0	0	0	0	0			
+XP_022805163.1	XP_022805163.1	Death	1	0	0	0	0	0	0	0			
+XP_022805167.1	XP_022805167.1	Death	1	0	0	0	0	0	0	0			
+XP_022805599.1	XP_022805599.1	Death	1	0	0	0	0	0	0	0			
+XP_022806615.1	XP_022806615.1	Death ×2	1	0	0	0	0	0	0	0			
+XP_022807056.1	XP_022807056.1	Death	1	0	0	0	0	0	0	0			
+XP_058943713.1	XP_058943713.1	Death	10	0	0	0	0	0	0	0			
+XP_058943724.1	XP_058943724.1	Death	1	0	0	0	0	0	0	0			
+XP_058946750.1	XP_058946750.1	Death	2	0	0	0	0	0	0	0			
+XP_058949216.1	XP_058949216.1	Death ×2	1	0	0	0	0	0	0	0			
+XP_058950280.1	XP_058950280.1	Death	2	0	0	0	0	0	0	0			
+XP_058953423.1	XP_058953423.1	Death	3	0	0	0	0	0	0	0			
+XP_058953722.1	XP_058953722.1	Death	2	0	0	0	0	0	0	0			
+XP_058956660.1	XP_058956660.1	GT4-conflict–Death	5	0	0	0	0	0	0	0			
+XP_058956679.1	XP_058956679.1	Death	2	0	0	0	0	0	0	0			
+XP_066019498.1	XP_066019498.1	Death	1	0	0	0	0	0	0	0			
+XP_066019514.1	XP_066019514.1	Death	2	0	0	0	0	0	0	0			
+XP_066020034.1	XP_066020034.1	Death ×3	8	0	0	0	0	0	0	0			
+XP_066020163.1	XP_066020163.1	Death	2	0	0	0	0	0	0	0			
+XP_066021680.1	XP_066021680.1	Ldl_recept_b ×2–Death	5	0	0	0	0	0	0	0			
+XP_066022468.1	XP_066022468.1	TPR_12 ×4–TPR_7–TPR_12 ×4–Death	5	0	0	0	0	0	0	0			
+XP_066023667.1	XP_066023667.1	HEPN_DZIP3–Death	1	0	0	0	0	0	0	0			
+XP_066025451.1	XP_066025451.1	Death	12	0	0	0	0	0	0	0			
+XP_066026731.1	XP_066026731.1	GT4-conflict–Death ×2	1	0	0	0	0	0	0	0			
+CAH3046085.1	CAH3046085.1	TNFR_c6 ×2–ZU5–TNFR_c6	1	0	0	0	0	0	0	0			
+CAB4033517.1	CAB4033517.1	Death	1	0	0	0	0	0	0	0			
+CAB4033914.1	CAB4033914.1	Death	1	0	0	0	0	0	0	0			
+CAB4036736.1	CAB4036736.1	Death–TIR_2	1	0	0	0	0	0	0	0			
+CAB4037080.1	CAB4037080.1	Death	2	0	0	0	0	0	0	0			
+CAB4038010.1	CAB4038010.1	Death	2	0	0	0	0	0	0	0			
+CAB4038621.1	CAB4038621.1	ZU5 ×2–Death	3	0	0	0	0	0	0	0			
+CAB4038911.1	CAB4038911.1	Death	1	0	0	0	0	0	0	0			
+CAB4040424.1	CAB4040424.1	Death	1	0	0	0	0	0	0	0			
+CAB4042272.1	CAB4042272.1	Death	1	0	0	0	0	0	0	0			
+CAB4042526.1	CAB4042526.1	Death	1	0	0	0	0	0	0	0			
+CAB4043088.1	CAB4043088.1	Trypsin_2–Death	1	0	0	0	0	0	0	0			
+CAB4043519.1	CAB4043519.1	Death	1	0	0	0	0	0	0	0			
+CAB4044838.1	CAB4044838.1	Death	1	0	0	0	0	0	0	0			
+CAH3014108.1	CAH3014108.1	Death	1	0	0	0	0	0	0	0			
+CAH3014803.1	CAH3014803.1	PNP_UDP_1–Death	1	0	0	0	0	0	0	0			
+CAH3014812.1	CAH3014812.1	Death	2	0	0	0	0	0	0	0			
+CAH3020065.1	CAH3020065.1	Death	6	0	0	0	0	0	0	0			
+CAH3022831.1	CAH3022831.1	Death	2	0	0	0	0	0	0	0			
+CAH3022857.1	CAH3022857.1	Death	1	0	0	0	0	0	0	0			
+CAH3023718.1	CAH3023718.1	Death	1	0	0	0	0	0	0	0			
+CAH3023834.1	CAH3023834.1	Death	1	0	0	0	0	0	0	0			
+CAH3023839.1	CAH3023839.1	Death	1	0	0	0	0	0	0	0			
+CAH3024113.1	CAH3024113.1	Death	1	0	0	0	0	0	0	0			
+CAH3024135.1	CAH3024135.1	GT4-conflict ×2–Death	2	0	0	0	0	0	0	0			
+CAH3024570.1	CAH3024570.1	Death	9	0	0	0	0	0	0	0			
+CAH3026146.1	CAH3026146.1	Death	1	0	0	0	0	0	0	0			
+CAH3026577.1	CAH3026577.1	Death	1	0	0	0	0	0	0	0			
+CAH3027045.1	CAH3027045.1	UBX–TNFR_c6 ×3–Death	1	0	0	0	0	0	0	0			
+CAH3030902.1	CAH3030902.1	Ank_2–Death	3	0	0	0	0	0	0	0			
+CAH3144597.1	CAH3144597.1	Death–OTU	1	0	0	0	0	0	0	0			
+CAH3162591.1	CAH3162591.1	Death–Peptidase_C14	1	0	0	0	0	0	0	0			
+CAH3163773.1	CAH3163773.1	SH2–ubiquitin–SH2–COR-A–Death	4	0	0	0	0	0	0	0			
+CAH3041108.1	CAH3041108.1	Death	1	0	0	0	0	0	0	0			
+CAH3041110.1	CAH3041110.1	Death ×2	1	0	0	0	0	0	0	0			
+CAH3041116.1	CAH3041116.1	DUF229 ×2–Death ×2	1	0	0	0	0	0	0	0			
+CAH3117371.1	CAH3117371.1	Death–NACHT	4	0	0	0	0	0	0	0			
+CAH3127526.1	CAH3127526.1	CARD–Death	1	0	0	0	0	0	0	0			
+CAH3136487.1	CAH3136487.1	Death	1	0	0	0	0	0	0	0			
+CAH3139803.1	CAH3139803.1	Death	1	0	0	0	0	0	0	0			
+CAH3139823.1	CAH3139823.1	GT4-conflict–Death	40	0	0	0	0	0	0	0			
+CAH3141738.1	CAH3141738.1	Death	6	0	0	0	0	0	0	0			
+CAH3147670.1	CAH3147670.1	F5_F8_type_C_2–Death	1	0	0	0	0	0	0	0			
+CAH3147686.1	CAH3147686.1	Death ×2	1	0	0	0	0	0	0	0			
+CAH3147720.1	CAH3147720.1	Death	5	0	0	0	0	0	0	0			
+CAH3159098.1	CAH3159098.1	TPR_12 ×5–Death	1	0	0	0	0	0	0	0			
+CAH3164236.1	CAH3164236.1	Death	6	0	0	0	0	0	0	0			
+CAH3166120.1	CAH3166120.1	Death	7	0	0	0	0	0	0	0			
+CAH3166140.1	CAH3166140.1	Death	1	0	0	0	0	0	0	0			
+XP_015777283.1	XP_015777283.1	Death–Roc–Death–ZU5	1	0	0	0	0	0	0	0			
+XP_015777685.1	XP_015777685.1	Death	1	0	0	0	0	0	0	0			
+XP_015779388.1	XP_015779388.1	Death	1	0	0	0	0	0	0	0			
+XP_015779664.1	XP_015779664.1	NACHT–Death	1	0	0	0	0	0	0	0			
+XP_020892738.1	XP_020892738.1	DED–Death	5	0	0	0	0	0	0	0			
+XP_020895001.1	XP_020895001.1	Death	1	0	0	0	0	0	0	0			
+XP_020904620.2	XP_020904620.2	Death–TIR_2	2	0	0	0	0	0	0	0			
+XP_020906622.1	XP_020906622.1	Death	15	0	0	0	0	0	0	0			
+XP_020911824.1	XP_020911824.1	Death	1	0	0	0	0	0	0	0			
+XP_020912724.1	XP_020912724.1	Death–ZU5–UPA–Death	5	0	0	0	0	0	0	0			
+XP_020914192.1	XP_020914192.1	Death	5	0	0	0	0	0	0	0			
+XP_020915579.1	XP_020915579.1	Death	2	0	0	0	0	0	0	0			
+XP_028512424.1	XP_028512424.1	Death	2	0	0	0	0	0	0	0			
+XP_028513719.1	XP_028513719.1	Death	1	0	0	0	0	0	0	0			
+XP_028514581.1	XP_028514581.1	Death ×2–SLFN_AlbA_2	1	0	0	0	0	0	0	0			
+XP_028518484.1	XP_028518484.1	Death ×2	1	0	0	0	0	0	0	0			
+XP_020600445.1	XP_020600445.1	Ldl_recept_b ×2–FXa_inhibition–Sushi–HYR–Sushi–ZU5–Death	4	0	0	0	0	0	0	0			
+XP_020601054.1	XP_020601054.1	Death	1	0	0	0	0	0	0	0			
+XP_020601372.1	XP_020601372.1	Death	2	0	0	0	0	0	0	0			
+XP_044170368.1	XP_044170368.1	Death	6	0	0	0	0	0	0	0			
+XP_044170395.1	XP_044170395.1	HEPN_DZIP3–Death	2	0	0	0	0	0	0	0			
+XP_044171261.1	XP_044171261.1	TRADD-like_N–Death	1	0	0	0	0	0	0	0			
+XP_044171358.1	XP_044171358.1	Death	1	0	0	0	0	0	0	0			
+XP_044171360.1	XP_044171360.1	Death	1	0	0	0	0	0	0	0			
+XP_044171361.1	XP_044171361.1	Death	1	0	0	0	0	0	0	0			
+XP_044173111.1	XP_044173111.1	Death	1	0	0	0	0	0	0	0			
+XP_044175090.1	XP_044175090.1	Death	7	0	0	0	0	0	0	0			
+XP_044179105.1	XP_044179105.1	Death	3	0	0	0	0	0	0	0			
+XP_067044815.1	XP_067044815.1	Death–zf-CCHC	9	0	0	0	0	0	0	0			
+XP_067049437.1	XP_067049437.1	TPR_12 ×4–Death	1	0	0	0	0	0	0	0			
+XP_067052968.1	XP_067052968.1	ELMO_ARM–ELMO_CED12–CAP_GLY–Death–CAP_GLY–Pkinase	2	0	0	0	0	0	0	0			
+XP_067054625.1	XP_067054625.1	Death–PH	3	0	0	0	0	0	0	0			
+XP_067057114.1	XP_067057114.1	GT4-conflict–Death	1	0	0	0	0	0	0	0			
+XP_047272301.1	XP_020601115.1	TSP_1–ZU5–UPA–Death	2	0	0	0	0	0	0	0			
+XP_027056588.1	XP_027056588.1	Death	1	0	0	0	0	0	0	0			
+XP_027057984.1	XP_027057984.1	ZU5–UPA–Death	1	1	0	1	1	0	0	0	XP_027057984.1		
+XP_029182880.1	XP_029182880.1	Death	1	0	0	0	0	0	0	0			
+XP_029183551.1	XP_029183551.1	Death	2	0	0	0	0	0	0	0			
+XP_029183793.1	XP_029183793.1	Death	1	0	0	0	0	0	0	0			
+XP_029184007.1	XP_029184007.1	Death	1	0	0	0	0	0	0	0			
+XP_029184080.1	XP_029184080.1	Death	2	0	0	0	0	0	0	0			
+XP_029187750.1	XP_029187750.1	Unc5_NetrinR_N–I-set–TSP_1–ZU5–UPA–Death	17	0	0	0	0	0	0	0			
+XP_029187849.1	XP_029187849.1	Death–ZU5–GT4-conflict	1	0	0	0	0	0	0	0			
+XP_029195600.1	XP_029195600.1	Death	1	0	0	0	0	0	0	0			
+XP_067018272.1	XP_067018272.1	ZU5–Death	4	0	0	0	0	0	0	0			
+XP_067020026.1	XP_067020026.1	GT4-conflict–Death	1	0	0	0	0	0	0	0			
+XP_067029842.1	XP_067029842.1	Death ×4	6	0	0	0	0	0	0	0			
+XP_067029895.1	XP_067029895.1	Death	1	0	0	0	0	0	0	0			
+XP_067035087.1	XP_067035087.1	Death	1	0	0	0	0	0	0	0			
+XP_067039897.1	XP_067039897.1	Death–Roc	1	0	0	0	0	0	0	0			
+XP_067040031.1	XP_067040031.1	Death	1	0	0	0	0	0	0	0			
+XP_029202604.1	XP_029202604.1	ZU5–Death	6	0	0	0	0	0	0	0			
+XP_029208846.1	XP_029208846.1	Death–TRAP-delta	1	0	0	0	0	0	0	0			
+XP_029208849.1	XP_029208849.1	Death	4	0	0	0	0	0	0	0			
+XP_029210167.1	XP_029210167.1	Death	3	0	0	0	0	0	0	0			
+XP_029210546.1	XP_029210546.1	Death	1	0	0	0	0	0	0	0			
+XP_029211764.1	XP_029211764.1	TNFR_c6–Death	7	0	0	0	0	0	0	0			
+XP_029212369.1	XP_029212369.1	Death	2	0	0	0	0	0	0	0			
+XP_028391225.1	XP_028391225.1	Death–TIR_2	5	0	0	0	0	0	0	0			
+XP_028392645.1	XP_028392645.1	Ank_2–Ank_5–Ank_2 ×3–Ank–Ank_2 ×15–Death	1	0	0	0	0	0	0	0			
+XP_028394863.1	XP_028394863.1	Death	1	0	0	0	0	0	0	0			
+XP_028395168.1	XP_028395168.1	Death	2	0	0	0	0	0	0	0			
+XP_028399862.1	XP_028399862.1	AAA_11–AAA_12–Death	1	0	0	0	0	0	0	0			
+XP_066029176.1	XP_066029176.1	CARD–Death	4	0	0	0	0	0	0	0			
+XP_066029620.1	XP_066029620.1	Death	2	0	0	0	0	0	0	0			
+XP_066029685.1	XP_066029685.1	Trypsin_2–Death	14	0	0	0	0	0	0	0			
+XP_066029755.1	XP_066029755.1	Death	2	0	0	0	0	0	0	0			
+XP_066029933.1	XP_066029933.1	HEPN_DZIP3–CARD–Death	1	0	0	0	0	0	0	0			
+XP_068718143.1	XP_068718143.1	TNFR_c6–ZU5–UPA–Death	3	0	0	0	0	0	0	0			
+XP_068718549.1	XP_068718549.1	Death	1	0	0	0	0	0	0	0			
+XP_068719825.1	XP_068719825.1	Death	1	0	0	0	0	0	0	0			
+XP_068721273.1	XP_068721273.1	Death	6	0	0	0	0	0	0	0			
+XP_068721283.1	XP_068721283.1	Death	2	0	0	0	0	0	0	0			
+XP_068721804.1	XP_068721804.1	Death	1	0	0	0	0	0	0	0			
+XP_068724195.1	XP_068724195.1	Death	1	0	0	0	0	0	0	0			
+CAH3023725.1	CAH3023725.1	CARD_2–Peptidase_C14 ×2	1	0	0	0	0	0	0	0			
+XP_058968438.1	XP_058968438.1	TNFR_c6 ×2	1	0	0	0	0	0	0	0			
+KAJ7318903.1	KAJ7318903.1	Death	1	0	0	0	0	0	0	0			
+KAJ7326127.1	KAJ7326127.1	Death–AAA	3	0	0	0	0	0	0	0			
+KAJ7326133.1	KAJ7326133.1	Death	1	0	0	0	0	0	0	0			
+KAJ7327373.1	KAJ7327373.1	ZU5–Death	1	0	0	0	0	0	0	0			
+KAJ7339414.1	KAJ7339414.1	Death	1	0	0	0	0	0	0	0			
+KAJ7349508.1	KAJ7349508.1	SLFN_AlbA_2–Death	1	0	0	0	0	0	0	0			
+KAJ7360209.1	KAJ7360209.1	Death	1	0	0	0	0	0	0	0			
+KAJ7360233.1	KAJ7360233.1	Death	2	0	0	0	0	0	0	0			
+KAJ7361869.1	KAJ7361869.1	Death	1	0	0	0	0	0	0	0			
+KAJ7363111.1	KAJ7363111.1	Death	1	0	0	0	0	0	0	0			
+KAJ7363114.1	KAJ7363114.1	CARD–Death	1	0	0	0	0	0	0	0			
+KAJ7363120.1	KAJ7363120.1	CARD–Death	1	1	0	1	1	0	0	0	KAJ7363120.1		
+KAJ7363124.1	KAJ7363124.1	Death	2	0	0	0	0	0	0	0			
+KAJ7369728.1	KAJ7369728.1	Death	1	0	0	0	0	0	0	0			
+KAJ7369981.1	KAJ7369981.1	Death	1	0	0	0	0	0	0	0			
+KAJ7370042.1	KAJ7370042.1	ZU5–Death	1	0	0	0	0	0	0	0			
+KAJ7371306.1	KAJ7371306.1	Death–TIR_2–ECH_2 ×2	1	0	0	0	0	0	0	0			
+KAJ7371900.1	KAJ7371900.1	CARD–Death	1	0	0	0	0	0	0	0			
+KAJ7375320.1	KAJ7375320.1	Death	1	0	0	0	0	0	0	0			
+KAJ7375431.1	KAJ7375431.1	Death	1	0	0	0	0	0	0	0			
+KAJ7375910.1	KAJ7375910.1	Death	2	0	0	0	0	0	0	0			
+KAJ7377789.1	KAJ7377789.1	Death	1	1	0	1	1	0	0	0	KAJ7377789.1		
+KAJ7378157.1	KAJ7378157.1	Death	1	1	0	1	1	0	0	0	KAJ7378157.1		
+KAJ7380271.1	KAJ7380271.1	Death	1	0	0	0	0	0	0	0			
+KAJ7380272.1	KAJ7380272.1	Death–TIR_2	1	0	0	0	0	0	0	0			
+KAJ7380902.1	KAJ7380902.1	Death	1	0	0	0	0	0	0	0			
+KAJ7381197.1	KAJ7381197.1	Death	1	1	0	1	1	0	0	0	KAJ7381197.1		
+KAJ7383099.1	KAJ7383099.1	Death	1	0	0	0	0	0	0	0			
+KAJ7383147.1	KAJ7383147.1	Death ×2	1	1	0	1	1	0	0	0	KAJ7383147.1		
+KAJ7383312.1	KAJ7383312.1	Death	1	0	0	0	0	0	0	0			
+KAJ7383348.1	KAJ7383348.1	Death	3	1	0	1	1	0	0	0	KAJ7383348.1		
+KAJ7383420.1	KAJ7383420.1	Roc–Death–TIR_2	1	0	0	0	0	0	0	0			
+KAJ7383813.1	KAJ7383813.1	Death	1	0	0	0	0	0	0	0			
+KAJ7388303.1	KAJ7388303.1	Death	1	0	0	0	0	0	0	0			
+KAJ7388344.1	KAJ7388344.1	Death	1	0	0	0	0	0	0	0			
+KAJ7388407.1	KAJ7388407.1	Death	1	0	0	0	0	0	0	0			
+KAJ7391055.1	KAJ7391055.1	Death	2	0	0	0	0	0	0	0			
+KAJ7393451.1	KAJ7393451.1	Death	1	0	0	0	0	0	0	0			
+KAK2551608.1	KAK2551608.1	Death	1	0	0	0	0	0	0	0			
+KAK2555542.1	KAK2555542.1	TNFR_c6 ×3–Death	1	0	0	0	0	0	0	0			
+CAH3180571.1	CAH3180571.1	Death	1	0	0	0	0	0	0	0			
+CAH3182386.1	CAH3182386.1	Death ×2	2	0	0	0	0	0	0	0			
+CAH3183535.1	CAH3183535.1	Death ×2	1	0	0	0	0	0	0	0			
+CAH3184798.1	CAH3184798.1	ZU5–Death	2	0	0	0	0	0	0	0			
+CAH3186422.1	CAH3186422.1	HEPN_DZIP3–TRADD-like_N–Death ×3–TPR_12 ×7–TPR_7	1	0	0	0	0	0	0	0			
+CAH3194285.1	CAH3194285.1	Death	2	0	0	0	0	0	0	0			
+CAH3041716.1	CAH3041716.1	Death	1	0	0	0	0	0	0	0			
+CAH3041830.1	CAH3041830.1	Death	1	0	0	0	0	0	0	0			
+CAH3041838.1	CAH3041838.1	Death	1	0	0	0	0	0	0	0			
+CAH3042537.1	CAH3042537.1	Death	1	0	0	0	0	0	0	0			
+CAH3045194.1	CAH3045194.1	Death	1	0	0	0	0	0	0	0			
+CAH3045206.1	CAH3045206.1	PNP_UDP_1–Death	3	0	0	0	0	0	0	0			
+CAH3105893.1	CAH3105893.1	Death	1	0	0	0	0	0	0	0			
+CAH3105920.1	CAH3105920.1	Death	1	0	0	0	0	0	0	0			
+CAH3110727.1	CAH3110727.1	TPR_12 ×4–TPR_10–ZU5–Death	1	0	0	0	0	0	0	0			
+XP_015748516.1	XP_015748516.1	Death	1	0	0	0	0	0	0	0			
+XP_015749616.1	XP_015749616.1	Death–Roc	1	0	0	0	0	0	0	0			
+XP_015749936.1	XP_015749936.1	Death–TIR_2	3	0	0	0	0	0	0	0			
+XP_015750224.1	XP_015750224.1	Death	8	0	0	0	0	0	0	0			
+XP_015755021.1	XP_015755021.1	Death	1	0	0	0	0	0	0	0			
+XP_015755271.1	XP_015755271.1	Death	1	0	0	0	0	0	0	0			
+XP_015755595.1	XP_015755595.1	Death	15	0	0	0	0	0	0	0			
+XP_015755967.1	XP_015755967.1	Death–TIR_2 ×2	2	0	0	0	0	0	0	0			
+XP_015761088.1	XP_015761088.1	Death	1	0	0	0	0	0	0	0			
+XP_015762140.1	XP_015762140.1	Death	1	0	0	0	0	0	0	0			
+XP_015763458.1	XP_015763458.1	Death	1	0	0	0	0	0	0	0			
+XP_015763622.1	XP_015763622.1	Death	1	0	0	0	0	0	0	0			
+XP_015764935.1	XP_015764935.1	Death	3	0	0	0	0	0	0	0			
+XP_020627644.1	XP_020627644.1	Death	1	0	0	0	0	0	0	0			
+XP_020629205.1	XP_020629205.1	Death	1	0	0	0	0	0	0	0			
+XP_020629268.1	XP_020629268.1	Death	1	0	0	0	0	0	0	0			
+XP_020629949.1	XP_020629949.1	Death	2	0	0	0	0	0	0	0			
+XP_020629984.1	XP_020629984.1	Death	1	0	0	0	0	0	0	0			
+XP_020630927.1	XP_020630927.1	Death	4	0	0	0	0	0	0	0			
+XP_020631559.1	XP_020631559.1	GT4-conflict–Death	48	0	0	0	0	0	0	0			
+XP_020631593.1	XP_020631593.1	Death	1	0	0	0	0	0	0	0			
+XP_020632372.1	XP_020632372.1	Death	1	0	0	0	0	0	0	0			
+XP_022778190.1	XP_022778190.1	Death	1	0	0	0	0	0	0	0			
+XP_022779098.1	XP_022779098.1	Roc–COR-A–Death	2	0	0	0	0	0	0	0			
+XP_022780467.1	XP_022780467.1	Death	1	0	0	0	0	0	0	0			
+XP_022782962.1	XP_022782962.1	OTU ×2–Death–TPR_12 ×3–NACHT	1	0	0	0	0	0	0	0			
+XP_022783811.1	XP_022783811.1	Death	1	0	0	0	0	0	0	0			
+XP_022785866.1	XP_022785866.1	CARD–Death	1	0	0	0	0	0	0	0			
+XP_022785875.1	XP_022785875.1	Death	1	0	0	0	0	0	0	0			
+XP_022786039.1	XP_022786039.1	Death	1	0	0	0	0	0	0	0			
+XP_022786049.1	XP_022786049.1	CARD–Death	1	0	0	0	0	0	0	0			
+XP_022786056.1	XP_022786056.1	GT4-conflict–Death	1	0	0	0	0	0	0	0			
+XP_022786057.1	XP_022786057.1	Death	1	0	0	0	0	0	0	0			
+XP_022786058.1	XP_022786058.1	Death	1	0	0	0	0	0	0	0			
+XP_022786059.1	XP_022786059.1	CARD–Death	4	0	0	0	0	0	0	0			
+XP_022786090.1	XP_022786090.1	Death	1	0	0	0	0	0	0	0			
+XP_022786091.1	XP_022786091.1	Death	2	0	0	0	0	0	0	0			
+XP_022790067.1	XP_022790067.1	PNP_UDP_1–Death	1	0	0	0	0	0	0	0			
+XP_022790757.1	XP_022790757.1	Ank_2 ×3–Death	1	0	0	0	0	0	0	0			
+XP_058963275.1	XP_058963275.1	Death	1	0	0	0	0	0	0	0			
+XP_058965285.1	XP_058965285.1	Death	1	0	0	0	0	0	0	0			
+XP_058967598.1	XP_058967598.1	GT4-conflict–Death	2	0	0	0	0	0	0	0			
+XP_058968292.1	XP_058968292.1	Death	1	0	0	0	0	0	0	0			
+XP_058968294.1	XP_058968294.1	RVT_1–Death	1	0	0	0	0	0	0	0			
+XP_058969294.1	XP_058969294.1	Death	2	0	0	0	0	0	0	0			
+XP_067017483.1	XP_067017483.1	TPR_12 ×15–Death–Roc	19	0	0	0	0	0	0	0			
+XP_058943703.2	XP_058943703.2	Death	6	0	0	0	0	0	0	0			
+XP_058943705.2	XP_058943705.2	Death	26	0	0	0	0	0	0	0			
+XP_058958063.2	XP_058958063.2	Death–TIR_2	2	0	0	0	0	0	0	0			
+XP_066019309.1	XP_066019309.1	Death–NACHT	1	0	0	0	0	0	0	0			
+XP_066019362.1	XP_066019362.1	Death	2	0	0	0	0	0	0	0			
+XP_066019462.1	XP_066019462.1	OTU–Death	4	0	0	0	0	0	0	0			
+NP_001361716.1	CAB4033274.1	Death–TIR_2	1	0	0	0	0	0	0	0			

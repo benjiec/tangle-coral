@@ -1,7 +1,13 @@
-Cluster XP_05860502
+Cluster XP_058960502
 Architecture: DD
-There is a SLIM of the pattern P[AST]ERI[FY] that appear to be conserved across several coral species
-This SLIM scored not as well on our AF screen, binding appears to be non-canonoical
+There is a SLIM of the pattern P[AST]ERI[FY] that appear to be conserved across
+several coral species. Unusually conserved sequence surrounding a potential
+TRAF6 motif across nine other species.
+
+
+Cluser XP_028405064.1
+RIP1-leading DD profile combined with a STE-leading kinase profile. Functional
+identity remains unresolved.
 
 
 Cluster XP_027043735
