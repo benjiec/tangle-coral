@@ -247,4 +247,6 @@ those sequence clusters are on subtrees with specific human references, then
 the sequences in the sequence clusters likely are related to the human
 references.
 
+The above can be done for DD, DED, and CARD domain trees as well, to see if
+there are clades of domains with well known human references.
 
