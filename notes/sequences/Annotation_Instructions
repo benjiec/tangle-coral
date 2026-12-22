@@ -235,3 +235,10 @@ multiple plausible candidates and identified proteins with an unresolved
 connection. Keep this synthesis in the dated run directory. Do not create
 placeholder proteins or introduce new controlled values for missing steps.
 
+
+Specifics:
+
+BIR domain clades - consult which human references are in which clade, and how
+to split up the coral BIR domains into type I and type II.
+
+

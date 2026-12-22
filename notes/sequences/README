@@ -16,7 +16,7 @@ query_accession column joins Cluster Member column of domain_cluster.tsv.
 
 domain_tree_members.tsv: Domain cluster representatives were grouped into a
 phylogenetic tree using IQTree. This table includes all leaves (including those
-from subtree) within a tree node. Domain accession joins with Cluster Repr
+from subtree) within a tree node. Domain accession joins with Cluster Member
 column of domain_cluster.tsv.
 
 domain_tree_nodes.tsv: Node ID column joins the Node ID column of

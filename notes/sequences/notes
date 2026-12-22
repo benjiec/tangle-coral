@@ -99,6 +99,7 @@ tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py \
   ../card/domain_tree_nodes.tsv \
   ../tir/domain_tree_nodes.tsv \
   ../nacht/domain_tree_nodes.tsv \
+  ../birc2/domain_tree_nodes.tsv \
   > domain_tree_nodes.tsv
 
 tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py \
@@ -107,6 +108,7 @@ tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py \
   ../card/domain_tree_members.tsv \
   ../tir/domain_tree_members.tsv \
   ../nacht/domain_tree_members.tsv \
+  ../birc2/domain_tree_members.tsv \
   > domain_tree_members.tsv
 
 
