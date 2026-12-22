@@ -14,7 +14,6 @@ cat res-pf00531_an.faa res-pf00531_hs.faa > sequences_all.faa
 tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF00531 1 4 dd.faa --domain-only --merge
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/dd.faa /work/dd /tmp --cluster-reassign 1
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain DD dd_cluster.tsv domain_cluster.tsv
-cp dd_rep_seq.fasta dd.rep.faa
 rm dd_*
 
 heap-py ~/git/tangle/heap/scripts/hmmscan.py \
@@ -25,14 +24,17 @@ heap-py ~/git/tangle/heap/scripts/hmmscan.py \
 awk -F'\t' 'NR==1 || ($16 + 0) >= 25' domain_profile_all.tsv > domain_profile.tsv
 rm domain_profile_all.tsv
 
-docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/dd.rep.faa -out /app/dd.rep.msa
-~/iqtree-3.1.3-macOS/bin/iqtree3 -s dd.rep.msa -B 1000 --alrt 1000
+docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/dd.faa /work/dd /tmp --cluster-reassign 1 --min-seq-id 0.8 --cov-mode 0 -c 0.8 --cluster-mode 0
+docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/dd_rep_seq.fasta -out /app/dd.msa
+~/iqtree-3.1.3-macOS/bin/iqtree3 -s dd.msa -B 1000 --alrt 1000
 
 tangle-py ~/git/tangle/tangle/scripts/domain_tree.py \
-    dd.rep.msa.iqtree \
+    dd.msa.iqtree \
+    --cluster-tsv dd_cluster.tsv \
     --domain-type DD \
     --output-dir . --output-prefix domain_tree
-mv dd.rep.msa.iqtree domain_tree.iqtree
-mv dd.rep.msa.treefile domain_tree.treefile
-rm dd.rep.*
+mv dd.msa.iqtree domain_tree.iqtree
+mv dd.msa.treefile domain_tree.treefile
+rm dd.msa*
+rm dd_*
 
