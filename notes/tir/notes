@@ -15,17 +15,5 @@ mv res-pf13676.faa sequences_all.faa
 tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py sequences_all.faa ~/git/tangle/play/assets/protein_pfam.tsv PF13676 1 2 tir.faa --domain-only --merge
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/tir.faa /work/tir /tmp --cluster-reassign 1
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain TIR tir_cluster.tsv domain_cluster.tsv
-cp tir_rep_seq.fasta tir.rep.faa
 rm tir_*
-
-docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/tir.rep.faa -out /app/tir.rep.msa
-~/iqtree-3.1.3-macOS/bin/iqtree3 -s tir.rep.msa -B 1000 --alrt 1000
-
-tangle-py ~/git/tangle/tangle/scripts/domain_tree.py \
-    tir.rep.msa.iqtree \
-    --domain-type TIR \
-    --output-dir . --output-prefix domain_tree
-mv tir.rep.msa.iqtree domain_tree.iqtree
-mv tir.rep.msa.treefile domain_tree.treefile
-rm tir.rep.*
 
