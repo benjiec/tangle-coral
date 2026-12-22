@@ -3,23 +3,23 @@
 # Sequences
 #
 
-rm -f sequences_all.faa
-
-cat ../dd/sequences_all.faa >> sequences_all.faa
-cat ../ded/sequences_all.faa >> sequences_all.faa
-cat ../card/sequences_all.faa >> sequences_all.faa
-cat ../tir/sequences_all.faa >> sequences_all.faa
-cat ../pk/sequences_all.faa >> sequences_all.faa
-cat ../tnfr/sequences_all.faa >> sequences_all.faa
-cat ../traf/sequences_all.faa >> sequences_all.faa
-cat ../nacht/sequences_all.faa >> sequences_all.faa
-cat ../p62/sequences_all.faa >> sequences_all.faa
-cat ../birc2/sequences_all.faa >> sequences_all.faa
-cat ../tak1/sequences_all.faa >> sequences_all.faa
-cat ../ikk/sequences_all.faa >> sequences_all.faa
-cat ../ikb/sequences_all.faa >> sequences_all.faa
-cat ../nfkb/sequences_all.faa >> sequences_all.faa
-cat ../sod2/sequences_all.faa >> sequences_all.faa
+cat \
+  ../dd/sequences_all.faa \
+  ../ded/sequences_all.faa \
+  ../card/sequences_all.faa \
+  ../tir/sequences_all.faa \
+  ../pk/sequences_all.faa \
+  ../tnfr/sequences_all.faa \
+  ../traf/sequences_all.faa \
+  ../nacht/sequences_all.faa \
+  ../p62/sequences_all.faa \
+  ../birc2/sequences_all.faa \
+  ../ring/sequences_all.faa \
+  ../tak1/sequences_all.faa \
+  ../ikk/sequences_all.faa \
+  ../ikb/sequences_all.faa \
+  ../nfkb/sequences_all.faa \
+  ../sod2/sequences_all.faa > sequences_all.faa
 
 tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py sequences_all.faa sequences_all_unique.faa
 tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py sequences_all_unique.faa > sequences.tsv
@@ -54,19 +54,15 @@ sieve-py ~/git/tangle/sieve/scripts/manifest-to-genomic-loci.py \
   sequences.tsv genomic_loci.tsv
 
 # sequence to profile assignments
-rm profiles.tsv
-cat ../p62/profile_*.tsv >> profiles.tsv
-cat ../birc2/profile_*.tsv >> profiles.tsv
-cat ../tak1/profile_*.tsv >> profiles.tsv
-cat ../ikk/profile_*.tsv >> profiles.tsv
-cat ../ikb/profile_*.tsv >> profiles.tsv
-cat ../nfkb/profile_*.tsv >> profiles.tsv
-cat ../sod2/profile_*.tsv >> profiles.tsv
-
-head -1 profiles.tsv > profiles.tsv.tmp
-grep -v "Protein Accession" profiles.tsv >> profiles.tsv.tmp
-mv profiles.tsv.tmp profiles.tsv
-
+tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py \
+  ../p62/profile_*.tsv \
+  ../birc2/profile_*.tsv \
+  ../tak1/profile_*.tsv \
+  ../ikk/profile_*.tsv \
+  ../ikb/profile_*.tsv \
+  ../nfkb/profile_*.tsv \
+  ../sod2/profile_*.tsv \
+  > profiles.tsv
 
 
 #
@@ -74,77 +70,58 @@ mv profiles.tsv.tmp profiles.tsv
 #
 
 # clusters
-rm -rf domain_cluster.tsv
-cat ../dd/domain_cluster.tsv >> domain_cluster.tsv
-cat ../ded/domain_cluster.tsv >> domain_cluster.tsv
-cat ../card/domain_cluster.tsv >> domain_cluster.tsv
-cat ../tir/domain_cluster.tsv >> domain_cluster.tsv
-cat ../pk/domain_cluster.tsv >> domain_cluster.tsv
-cat ../tnfr/domain_cluster.tsv >> domain_cluster.tsv
-cat ../traf/domain_cluster.tsv >> domain_cluster.tsv
-cat ../nacht/domain_cluster.tsv >> domain_cluster.tsv
-
-head -1 domain_cluster.tsv > domain_cluster.tsv.tmp
-grep -v "Cluster Repr" domain_cluster.tsv >> domain_cluster.tsv.tmp
-mv domain_cluster.tsv.tmp domain_cluster.tsv
+tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py \
+  ../dd/domain_cluster.tsv \
+  ../ded/domain_cluster.tsv \
+  ../card/domain_cluster.tsv \
+  ../tir/domain_cluster.tsv \
+  ../pk/domain_cluster.tsv \
+  ../tnfr/domain_cluster.tsv \
+  ../traf/domain_cluster.tsv \
+  ../nacht/domain_cluster.tsv \
+  ../birc2/domain_cluster.tsv \
+  ../ring/domain_cluster.tsv \
+  > domain_cluster.tsv
 
 # subfamily profiles
-rm -rf domain_profile.tsv
-cat ../traf/domain_profile.tsv >> domain_profile.tsv
-cat ../pk/domain_profile.tsv >> domain_profile.tsv
-cat ../dd/domain_profile.tsv >> domain_profile.tsv
-cat ../card/domain_profile.tsv >> domain_profile.tsv
-cat ../ded/domain_profile.tsv >> domain_profile.tsv
-
-head -1 domain_profile.tsv > domain_profile.tsv.tmp
-grep -v "query_accession" domain_profile.tsv >> domain_profile.tsv.tmp
-mv domain_profile.tsv.tmp domain_profile.tsv
+tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py \
+  ../traf/domain_profile.tsv \
+  ../pk/domain_profile.tsv \
+  ../dd/domain_profile.tsv \
+  ../card/domain_profile.tsv \
+  ../ded/domain_profile.tsv \
+  > domain_profile.tsv
 
 # trees
-rm -rf domain_tree_nodes.tsv
-rm -rf domain_tree_members.tsv
+tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py \
+  ../ded/domain_tree_nodes.tsv \
+  ../dd/domain_tree_nodes.tsv \
+  ../card/domain_tree_nodes.tsv \
+  ../tir/domain_tree_nodes.tsv \
+  ../nacht/domain_tree_nodes.tsv \
+  > domain_tree_nodes.tsv
 
-cat ../ded/domain_tree_nodes.tsv >> domain_tree_nodes.tsv
-cat ../ded/domain_tree_members.tsv >> domain_tree_members.tsv
-cat ../dd/domain_tree_nodes.tsv >> domain_tree_nodes.tsv
-cat ../dd/domain_tree_members.tsv >> domain_tree_members.tsv
-cat ../card/domain_tree_nodes.tsv >> domain_tree_nodes.tsv
-cat ../card/domain_tree_members.tsv >> domain_tree_members.tsv
-cat ../tir/domain_tree_nodes.tsv >> domain_tree_nodes.tsv
-cat ../tir/domain_tree_members.tsv >> domain_tree_members.tsv
-cat ../nacht/domain_tree_nodes.tsv >> domain_tree_nodes.tsv
-cat ../nacht/domain_tree_members.tsv >> domain_tree_members.tsv
-
-head -1 domain_tree_nodes.tsv > domain_tree_nodes.tsv.tmp
-grep -v "Node ID" domain_tree_nodes.tsv >> domain_tree_nodes.tsv.tmp
-mv domain_tree_nodes.tsv.tmp domain_tree_nodes.tsv
-
-head -1 domain_tree_members.tsv > domain_tree_members.tsv.tmp
-grep -v "Node ID" domain_tree_members.tsv >> domain_tree_members.tsv.tmp
-mv domain_tree_members.tsv.tmp domain_tree_members.tsv
-
+tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py \
+  ../ded/domain_tree_members.tsv \
+  ../dd/domain_tree_members.tsv \
+  ../card/domain_tree_members.tsv \
+  ../tir/domain_tree_members.tsv \
+  ../nacht/domain_tree_members.tsv \
+  > domain_tree_members.tsv
 
 
 # DeepTHHMM
 # make multiple .faa files from sequences_repr.faa to submit to DeepTHHMM, max
 # 250 sequences per file
 
-rm sequence_deeptm.tsv
-sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth1.3line - > sequence_deeptm.tsv
-sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth2.3line - | grep -v detection_method >> sequence_deeptm.tsv
-sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth3.3line - | grep -v detection_method >> sequence_deeptm.tsv
-sieve-py ~/git/tangle/sieve/scripts/deeptm-to-detected.py dth4.3line - | grep -v detection_method >> sequence_deeptm.tsv
-
+tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py dth*.3line > sequence_deeptm.tsv
 
 
 # DeepLoc
 # make multiple .faa files from sequences_repr.faa to submit to DeepLoc, max
 # 500 sequences per file
 
-rm sequence_deeploc.tsv
-head -1 results_6B1FF74300256CE91B05E83E.csv > sequence_deeploc.tsv
-grep -v Protein_ID results* >> sequence_deeploc.tsv
-
+tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py --csv results_*.csv > sequence_deeploc.tsv
 
 
 # More specific analysis

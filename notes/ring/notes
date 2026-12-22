@@ -1,0 +1,10 @@
+
+sieve-py ~/git/tangle/sieve/scripts/pfam-find-matches.py PF13920 --sequence-source ncbi --taxon anthozoa -o res-pf13920_an.faa
+sieve-py ~/git/tangle/sieve/scripts/pfam-find-matches.py PF13920 --sequence-source ncbi --taxon homo -o res-pf13920_hs.faa
+cat res-pf13920_an.faa res-pf13920_hs.faa > res-pf13920.faa
+cp res-pf13920.faa sequences_all.faa
+
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py res-pf13920.faa ~/git/tangle/play/assets/protein_pfam.tsv PF13920 1 4 ring_13920.faa --domain-only --merge
+docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/ring_13920.faa /work/ring_13920 /tmp --cluster-reassign 1
+tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain RING ring_13920_cluster.tsv domain_cluster.tsv
+rm ring_13920_*

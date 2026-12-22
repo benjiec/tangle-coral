@@ -8686,7 +8686,6 @@ XP_032221863.1	Codex Annotation	Review receptor-proximal recruitment separately 
 XP_032221863.1	Receptor Signaling Role	Adaptor/Bridge
 XP_032221863.1	Involved in NFkB signaling	Yes
 XP_032221863.1	Codex Citation	PMID:9734363, PMID:12140561, PMID:11598011, Pfam:PF00097, Pfam:PF02176, Pfam:PF21355, KEGG:K09848, KEGG:K03175, RefSeq:NP_004611.1
-XP_032221863.1	Human Curated Name	TRAF6
 XP_032221863.1	Immune System Role	Pro-inflammatory
 XP_068676050.1	Codex Annotation	Speculative (40% confidence, docking review). Compare the N-terminal effector regions with TRAF and non-TRAF scaffolds. Receptor recruitment and ubiquitin dependence remain open. A MATH fold suggests protein docking in several possible families. Compare the binding groove and N-terminal architecture before assigning a TRAF paralog. Pfam order TRAF-mep_MATH. MATH best profile traf6_math_anthozoa 34.6 bits (at or above 0% of reported hits, human median 117.5). MATH domain cluster XP_068676051.1_PF21355_1_2_domain_1 spans 1 species (0 human proteins). Below all retained human scores for this model. Check competing families before transferring function. DeepLoc predicts Cytoplasm or Nucleus. Pfam order agrees across 2 comparable members (1 species).
 XP_068676050.1	Codex Citation	PMID:17633013, Pfam:PF21355
