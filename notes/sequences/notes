@@ -15,6 +15,7 @@ cat \
   ../p62/sequences_all.faa \
   ../birc2/sequences_all.faa \
   ../ring/sequences_all.faa \
+  ../caspase/sequences_all.faa \
   ../tak1/sequences_all.faa \
   ../ikk/sequences_all.faa \
   ../ikb/sequences_all.faa \
@@ -81,6 +82,7 @@ tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py \
   ../nacht/domain_cluster.tsv \
   ../birc2/domain_cluster.tsv \
   ../ring/domain_cluster.tsv \
+  ../caspase/domain_cluster.tsv \
   > domain_cluster.tsv
 
 # subfamily profiles

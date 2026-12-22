@@ -1,0 +1,10 @@
+
+sieve-py ~/git/tangle/sieve/scripts/pfam-find-matches.py PF00656 --sequence-source ncbi --taxon anthozoa -o res-pf00656_an.faa
+sieve-py ~/git/tangle/sieve/scripts/pfam-find-matches.py PF00656 --sequence-source ncbi --taxon homo -o res-pf00656_hs.faa
+cat res-pf00656_an.faa res-pf00656_hs.faa > res-pf00656.faa
+cp res-pf00656.faa sequences_all.faa
+
+tangle-py ~/git/tangle/tangle/scripts/detected-extract-region.py res-pf00656.faa ~/git/tangle/play/assets/protein_pfam.tsv PF00656 1 4 caspase.faa --domain-only --merge
+docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/caspase.faa /work/caspase /tmp --cluster-reassign 1
+tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain Caspase caspase_cluster.tsv domain_cluster.tsv
+rm caspase_*

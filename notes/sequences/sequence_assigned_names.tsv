@@ -42,6 +42,7 @@ CAB3979128.1	serine threonine- kinase tousled-like 2
 CAB3979129.1	serine threonine- kinase tousled-like 2 isoform X4
 CAB3979165.1	tumor necrosis factor receptor superfamily member 16
 CAB3979181.1	serine threonine- kinase WNK1-like
+CAB3979186.1	caspase-3
 CAB3979242.1	serine threonine- kinase STY46-like
 CAB3979250.1	serine threonine- kinase pats1
 CAB3979251.1	serine threonine- kinase pats1
@@ -150,6 +151,7 @@ CAB3985127.1	Tyrosine- kinase SPK-1
 CAB3985290.1	PAS domain-containing serine threonine-kinase-like
 CAB3985433.1	Hypothetical predicted protein
 CAB3985443.1	inactive tyrosine- kinase transmembrane receptor ROR1-like isoform X1
+CAB3985530.1	caspase-3-like
 CAB3985540.1	Platelet-derived growth factor receptor alpha, partial
 CAB3985560.1	TNF receptor-associated factor 3-like
 CAB3985561.1	TNF receptor-associated factor 3-like
@@ -204,6 +206,7 @@ CAB3987724.1	fibroblast growth factor receptor homolog 1
 CAB3987801.1	RAC family serine threonine- kinase homolog
 CAB3987802.1	serine threonine- kinase S6KL-like isoform X2
 CAB3987835.1	microtubule-associated serine threonine- kinase 3-like, partial
+CAB3987859.1	mucosa-associated lymphoid tissue lymphoma translocation 1-like isoform X1
 CAB3987867.1	Nephrocystin-3
 CAB3987975.1	kinase C delta type-like isoform X1
 CAB3987976.1	kinase C delta type-like isoform X1
@@ -228,6 +231,8 @@ CAB3989119.1	ankyrin-2 isoform X5
 CAB3989121.1	ankyrin-3-like isoform X5
 CAB3989128.1	fibroblast growth factor receptor homolog 1-like isoform X2
 CAB3989129.1	fibroblast growth factor receptor homolog 1-like isoform X2
+CAB3989257.1	caspase-3-like, partial
+CAB3989272.1	mucosa-associated lymphoid tissue lymphoma translocation 1 homolog
 CAB3989276.1	Beta-adrenergic receptor kinase 2
 CAB3989347.1	vascular endothelial growth factor receptor 2-like, partial
 CAB3989381.1	E3 ubiquitin- ligase DZIP3
@@ -322,6 +327,8 @@ CAB3992826.1	TP53-regulating kinase
 CAB3992901.1	mitotic checkpoint serine threonine- kinase BUB1-like
 CAB3992932.1	serine threonine- kinase Nek6-like
 CAB3992933.1	E3 ubiquitin- ligase RING2
+CAB3992936.1	caspase 3
+CAB3992937.1	caspase 3
 CAB3992964.1	tyrosine- kinase ZAP-70 isoform X1, partial
 CAB3992965.1	tyrosine- kinase ZAP-70 isoform X1
 CAB3992966.1	TNF receptor-associated factor 4-like, partial
@@ -408,6 +415,7 @@ CAB3997549.1	B-cell lymphoma 3
 CAB3997627.1	serine threonine- kinase MAK-like
 CAB3997636.1	nephrocystin-3-like
 CAB3997725.1	serine threonine- kinase HT1-like
+CAB3997953.1	volume-regulated anion channel subunit LRRC8A-like
 CAB3997966.1	tyrosine kinase
 CAB3998009.1	NACHT, LRR and PYD domains-containing 14-like
 CAB3998070.1	serine threonine- kinase Nek5-like
@@ -479,6 +487,7 @@ CAB4002560.1	fibroblast growth factor receptor 4-like isoform X2
 CAB4002685.1	intraflagellar transport 56-like
 CAB4002729.1	alpha-tubulin N-acetyltransferase 1-like
 CAB4002810.1	hormonally up-regulated neu tumor-associated kinase-like, partial
+CAB4002829.1	caspase-8-like isoform X2
 CAB4002831.1	angiopoietin-1 receptor-like
 CAB4002832.1	partial, partial
 CAB4002833.1	TNF receptor-associated factor 3-like, partial
@@ -582,6 +591,7 @@ CAB4007733.1	probable serine threonine- kinase DDB_G0271682
 CAB4007734.1	probable serine threonine- kinase DDB_G0271682
 CAB4007832.1	tyrosine- kinase Src42A-like, partial
 CAB4007855.1	serine threonine- kinase endoribonuclease IRE1-like, partial
+CAB4007880.1	caspase-3-like
 CAB4007920.1	Hypothetical predicted protein
 CAB4007955.1	tumor necrosis factor receptor superfamily member 4-like isoform X1
 CAB4007956.1	tumor necrosis factor receptor superfamily member 4-like isoform X1
@@ -631,6 +641,7 @@ CAB4009534.1	stress-activated kinase JNK, partial
 CAB4009650.1	RING finger 113A
 CAB4009933.1	E3 ubiquitin- ligase DZIP3
 CAB4009952.1	serine threonine- kinase ppk4-like, partial
+CAB4010257.1	volume-regulated anion channel subunit LRRC8A-like
 CAB4010270.1	serine threonine- kinase LATS1 isoform X1
 CAB4010301.1	serine threonine- kinase endoribonuclease IRE1
 CAB4010302.1	serine threonine- kinase endoribonuclease IRE1-like
@@ -758,6 +769,7 @@ CAB4015806.1	---NA---
 CAB4015807.1	---NA---
 CAB4015921.1	serine threonine- kinase ppk4-like
 CAB4016019.1	TELO2-interacting 1 homolog, partial
+CAB4016071.1	caspase-8
 CAB4016159.1	serine threonine- kinase ppk4-like
 CAB4016160.1	serine threonine- kinase ppk4-like
 CAB4016189.1	fibrillin-2-like isoform X48, partial
@@ -929,10 +941,12 @@ CAB4026082.1	ephrin type-B receptor 1 isoform X4, partial
 CAB4026216.1	Tyrosine- kinase SPK-1
 CAB4026425.1	receptor-type tyrosine- kinase FLT3 isoform X1
 CAB4026479.1	serine threonine- kinase HT1-like, partial
+CAB4026543.1	caspase-8, partial
 CAB4026566.1	probable serine threonine- kinase DDB_G0271682, partial
 CAB4026677.1	TNF receptor-associated factor 4-like
 CAB4026853.1	serine threonine- kinase endoribonuclease IRE1
 CAB4026952.1	NACHT, LRR and PYD domains-containing 14-like, partial
+CAB4026986.1	caspase-3, partial
 CAB4027072.1	calcium calmodulin-dependent kinase type IV-like
 CAB4027089.1	fibroblast growth factor receptor 1-like, partial
 CAB4027090.1	fibroblast growth factor receptor 1-like, partial
@@ -1001,6 +1015,7 @@ CAB4029617.1	ankyrin repeat
 CAB4029667.1	Tyrosine- kinase HTK16, partial
 CAB4029727.1	Tyrosine- kinase SPK-1
 CAB4029758.1	Hypothetical predicted protein
+CAB4029878.1	caspase-10 beta isoform X1
 CAB4029940.1	TNF receptor-associated factor 3-like
 CAB4030054.1	NACHT, LRR and PYD domains-containing 14-like, partial
 CAB4030162.1	fibroblast growth factor receptor 3-like isoform X1, partial
@@ -1020,6 +1035,7 @@ CAB4030738.1	E3 ubiquitin- ligase rnf168-like isoform X1
 CAB4030748.1	partial, partial
 CAB4030749.1	partial, partial
 CAB4030781.1	Mitogen-activated kinase kinase kinase 7
+CAB4030807.1	caspase 8, partial
 CAB4030878.1	kinase domain and Serine threonine- dual specificity kinase, catalytic domain and kinase-like
 CAB4030879.1	kinase domain and Serine threonine- dual specificity kinase, catalytic domain and kinase-like
 CAB4030916.1	mitogen-activated kinase 14 isoform X1
@@ -1058,6 +1074,8 @@ CAB4033517.1	IMD, partial, partial
 CAB4033644.1	serine threonine- kinase, partial
 CAB4033681.1	TNF receptor-associated factor 4, partial
 CAB4033682.1	TNF receptor-associated factor 4-like isoform X2, partial
+CAB4033684.1	caspase-3-like isoform X1
+CAB4033685.1	caspase-3-like
 CAB4033740.1	TNF receptor-associated factor 3-like, partial
 CAB4033821.1	serine threonine- kinase ppk4-like isoform X2, partial
 CAB4033822.1	serine threonine- kinase endoribonuclease IRE1-like, partial
@@ -1124,6 +1142,9 @@ CAB4037399.1	probable serine threonine- kinase DDB_G0271682, partial
 CAB4037450.1	vascular endothelial growth factor receptor 2-like, partial
 CAB4037465.1	serine threonine- kinase endoribonuclease IRE1, partial
 CAB4037592.1	serine threonine- kinase BRSK2-like isoform X2, partial
+CAB4037612.1	mucosa-associated lymphoid tissue lymphoma translocation 1-like, partial
+CAB4037735.1	caspase-3-like
+CAB4037736.1	caspase-3-like
 CAB4037768.1	ephrin type-A receptor 5 isoform X4, partial
 CAB4037797.1	tyrosine- kinase Fes Fps, partial
 CAB4037807.1	TK kinase
@@ -1131,6 +1152,8 @@ CAB4037826.1	Serine threonine- kinase PINK1, mitochondrial
 CAB4037827.1	Serine threonine- kinase PINK1, mitochondrial
 CAB4037841.1	serine threonine- kinase PDIK1L-like, partial
 CAB4038010.1	Netrin receptor UNC5C, partial
+CAB4038235.1	caspase-3-like
+CAB4038236.1	caspase, partial, partial
 CAB4038435.1	TNF receptor-associated factor 3-like
 CAB4038513.1	serine threonine- kinase, partial
 CAB4038524.1	Hypothetical predicted protein, partial
@@ -1197,6 +1220,7 @@ CAB4043088.1	Thioredoxin-related transmembrane 2, partial
 CAB4043138.1	Hypothetical predicted protein
 CAB4043146.1	serine threonine- kinase endoribonuclease IRE1-like
 CAB4043354.1	TNF receptor-associated factor 3-like, partial
+CAB4043425.1	caspase-3
 CAB4043434.1	cyclin-dependent kinase-like 1, partial
 CAB4043468.1	TNF receptor-associated factor 3-like
 CAB4043519.1	---NA---, partial
@@ -1205,10 +1229,12 @@ CAB4043898.1	High affinity nerve growth factor receptor
 CAB4043916.1	TNF receptor-associated factor 4-like
 CAB4044358.1	predicted protein, partial
 CAB4044488.1	kinase C alpha type-like
+CAB4044522.1	caspase 8, partial
 CAB4044634.1	hypothetical protein AWC38_SpisGene2023
 CAB4044685.1	interferon-induced, double-stranded RNA-activated kinase
 CAB4044686.1	interferon-induced, double-stranded RNA-activated kinase
 CAB4044838.1	myeloid differentiation primary response 88
+CAB4044884.1	caspase-3-like, partial
 CAB4044962.1	cGMP-dependent kinase 1-like, partial
 CAB4044963.1	cGMP-dependent kinase 1-like isoform X2, partial
 CAB4045125.1	interferon-induced, double-stranded RNA-activated kinase
@@ -1217,6 +1243,7 @@ CAB4045214.1	serine threonine- kinase ppk4-like, partial
 CAB4045220.1	Serine threonine- kinase SSK22
 CAB4045256.1	serine threonine- kinase endoribonuclease IRE1, partial
 CAB4045342.1	TNF receptor-associated factor 4-like
+CAB4045343.1	caspase 8, partial
 CAB4045373.1	wee1 kinase, partial
 CAB4045374.1	Wee1-like kinase
 CAB4045375.1	Wee1-like kinase, partial, partial
@@ -1282,6 +1309,10 @@ CAH3015108.1	unnamed protein product
 CAH3015109.1	unnamed protein product
 CAH3015114.1	unnamed protein product
 CAH3015304.1	unnamed protein product, partial
+CAH3015329.1	unnamed protein product
+CAH3015330.1	unnamed protein product
+CAH3015336.1	unnamed protein product
+CAH3015358.1	unnamed protein product
 CAH3015420.1	unnamed protein product
 CAH3015435.1	unnamed protein product, partial
 CAH3015436.1	unnamed protein product
@@ -1416,6 +1447,7 @@ CAH3019123.1	unnamed protein product
 CAH3019265.1	unnamed protein product
 CAH3019272.1	unnamed protein product
 CAH3019279.1	unnamed protein product
+CAH3019289.1	unnamed protein product
 CAH3019326.1	unnamed protein product, partial
 CAH3019343.1	unnamed protein product
 CAH3019395.1	unnamed protein product, partial
@@ -1507,6 +1539,9 @@ CAH3022278.1	unnamed protein product, partial
 CAH3022279.1	unnamed protein product
 CAH3022281.1	unnamed protein product
 CAH3022282.1	unnamed protein product
+CAH3022285.1	unnamed protein product, partial
+CAH3022286.1	unnamed protein product
+CAH3022295.1	unnamed protein product
 CAH3022301.1	unnamed protein product
 CAH3022371.1	unnamed protein product
 CAH3022388.1	unnamed protein product
@@ -1543,6 +1578,7 @@ CAH3023381.1	unnamed protein product, partial
 CAH3023382.1	unnamed protein product
 CAH3023383.1	unnamed protein product, partial
 CAH3023449.1	unnamed protein product
+CAH3023520.1	unnamed protein product, partial
 CAH3023640.1	unnamed protein product
 CAH3023641.1	unnamed protein product
 CAH3023643.1	unnamed protein product
@@ -1709,12 +1745,14 @@ CAH3027064.1	unnamed protein product
 CAH3027102.1	unnamed protein product
 CAH3027105.1	unnamed protein product
 CAH3027137.1	unnamed protein product
+CAH3027284.1	unnamed protein product
 CAH3027333.1	unnamed protein product
 CAH3027381.1	unnamed protein product
 CAH3027395.1	unnamed protein product
 CAH3027416.1	unnamed protein product
 CAH3027454.1	unnamed protein product
 CAH3027457.1	unnamed protein product
+CAH3027460.1	unnamed protein product
 CAH3027500.1	unnamed protein product
 CAH3027515.1	unnamed protein product
 CAH3027522.1	unnamed protein product
@@ -1753,6 +1791,7 @@ CAH3028068.1	unnamed protein product
 CAH3028069.1	unnamed protein product
 CAH3028081.1	unnamed protein product
 CAH3028273.1	unnamed protein product
+CAH3028309.1	unnamed protein product
 CAH3028379.1	unnamed protein product
 CAH3028469.1	unnamed protein product
 CAH3028521.1	unnamed protein product
@@ -1811,6 +1850,7 @@ CAH3030271.1	unnamed protein product
 CAH3030289.1	unnamed protein product
 CAH3030291.1	unnamed protein product
 CAH3030295.1	unnamed protein product
+CAH3030302.1	unnamed protein product
 CAH3030372.1	unnamed protein product
 CAH3030374.1	unnamed protein product
 CAH3030375.1	unnamed protein product, partial
@@ -1892,6 +1932,8 @@ CAH3032927.1	unnamed protein product, partial
 CAH3032933.1	unnamed protein product, partial
 CAH3032936.1	unnamed protein product, partial
 CAH3032937.1	unnamed protein product
+CAH3033022.1	unnamed protein product
+CAH3033023.1	unnamed protein product
 CAH3033040.1	unnamed protein product
 CAH3033055.1	unnamed protein product
 CAH3033057.1	unnamed protein product
@@ -1921,6 +1963,7 @@ CAH3033694.1	unnamed protein product, partial
 CAH3033706.1	unnamed protein product, partial
 CAH3033849.1	unnamed protein product
 CAH3033861.1	unnamed protein product
+CAH3033899.1	unnamed protein product
 CAH3033982.1	unnamed protein product
 CAH3033991.1	unnamed protein product
 CAH3033999.1	unnamed protein product, partial
@@ -2007,6 +2050,7 @@ CAH3035909.1	unnamed protein product
 CAH3035931.1	unnamed protein product
 CAH3035951.1	unnamed protein product
 CAH3036003.1	unnamed protein product
+CAH3036021.1	unnamed protein product
 CAH3036066.1	unnamed protein product
 CAH3036138.1	unnamed protein product, partial
 CAH3036140.1	unnamed protein product
@@ -2042,6 +2086,7 @@ CAH3036913.1	unnamed protein product
 CAH3037052.1	unnamed protein product
 CAH3037128.1	unnamed protein product
 CAH3037130.1	unnamed protein product
+CAH3037244.1	unnamed protein product
 CAH3037250.1	unnamed protein product
 CAH3037260.1	unnamed protein product
 CAH3037376.1	unnamed protein product
@@ -2102,6 +2147,7 @@ CAH3038717.1	unnamed protein product, partial
 CAH3038737.1	unnamed protein product
 CAH3038739.1	unnamed protein product
 CAH3038743.1	unnamed protein product
+CAH3038754.1	unnamed protein product, partial
 CAH3038790.1	unnamed protein product
 CAH3038825.1	unnamed protein product
 CAH3038835.1	unnamed protein product
@@ -2357,6 +2403,7 @@ CAH3045153.1	unnamed protein product
 CAH3045155.1	unnamed protein product
 CAH3045162.1	unnamed protein product
 CAH3045164.1	unnamed protein product
+CAH3045170.1	unnamed protein product, partial
 CAH3045180.1	unnamed protein product
 CAH3045190.1	unnamed protein product
 CAH3045194.1	unnamed protein product
@@ -2653,10 +2700,18 @@ CAH3111039.1	unnamed protein product
 CAH3111043.1	unnamed protein product
 CAH3111048.1	unnamed protein product
 CAH3111060.1	unnamed protein product
+CAH3111081.1	unnamed protein product
+CAH3111083.1	unnamed protein product
+CAH3111085.1	unnamed protein product
 CAH3111086.1	unnamed protein product
+CAH3111087.1	unnamed protein product
+CAH3111090.1	unnamed protein product
+CAH3111093.1	unnamed protein product
+CAH3111096.1	unnamed protein product
 CAH3111173.1	unnamed protein product
 CAH3111198.1	unnamed protein product
 CAH3111218.1	unnamed protein product
+CAH3111225.1	unnamed protein product
 CAH3111271.1	unnamed protein product
 CAH3111297.1	unnamed protein product, partial
 CAH3111309.1	unnamed protein product
@@ -2681,6 +2736,8 @@ CAH3112079.1	unnamed protein product, partial
 CAH3112295.1	unnamed protein product
 CAH3112410.1	unnamed protein product
 CAH3112423.1	unnamed protein product, partial
+CAH3112477.1	unnamed protein product
+CAH3112479.1	unnamed protein product
 CAH3112492.1	unnamed protein product
 CAH3112552.1	unnamed protein product
 CAH3112771.1	unnamed protein product
@@ -2746,7 +2803,11 @@ CAH3116370.1	unnamed protein product, partial
 CAH3116376.1	unnamed protein product
 CAH3116385.1	unnamed protein product, partial
 CAH3116397.1	unnamed protein product
+CAH3116405.1	unnamed protein product
 CAH3116407.1	unnamed protein product
+CAH3116413.1	unnamed protein product
+CAH3116419.1	unnamed protein product
+CAH3116422.1	unnamed protein product
 CAH3116423.1	unnamed protein product
 CAH3116438.1	unnamed protein product
 CAH3116551.1	unnamed protein product
@@ -2882,6 +2943,7 @@ CAH3121341.1	unnamed protein product
 CAH3121488.1	unnamed protein product
 CAH3121663.1	unnamed protein product
 CAH3121669.1	unnamed protein product
+CAH3121804.1	unnamed protein product
 CAH3121820.1	unnamed protein product
 CAH3121841.1	unnamed protein product
 CAH3121915.1	unnamed protein product
@@ -3040,7 +3102,10 @@ CAH3128834.1	unnamed protein product
 CAH3128837.1	unnamed protein product
 CAH3128911.1	unnamed protein product
 CAH3129141.1	unnamed protein product, partial
+CAH3129168.1	unnamed protein product, partial
+CAH3129172.1	unnamed protein product
 CAH3129174.1	unnamed protein product, partial
+CAH3129179.1	unnamed protein product, partial
 CAH3129199.1	unnamed protein product
 CAH3129536.1	unnamed protein product
 CAH3129550.1	unnamed protein product
@@ -3064,6 +3129,8 @@ CAH3130397.1	unnamed protein product
 CAH3130401.1	unnamed protein product
 CAH3130403.1	unnamed protein product
 CAH3130546.1	unnamed protein product
+CAH3130562.1	unnamed protein product, partial
+CAH3130576.1	unnamed protein product, partial
 CAH3130583.1	unnamed protein product, partial
 CAH3130586.1	unnamed protein product
 CAH3130641.1	unnamed protein product
@@ -3073,6 +3140,8 @@ CAH3130727.1	unnamed protein product
 CAH3130733.1	unnamed protein product
 CAH3130853.1	unnamed protein product
 CAH3130870.1	unnamed protein product
+CAH3130885.1	unnamed protein product
+CAH3130887.1	unnamed protein product
 CAH3130954.1	unnamed protein product
 CAH3131002.1	unnamed protein product
 CAH3131004.1	unnamed protein product
@@ -3157,6 +3226,8 @@ CAH3134366.1	unnamed protein product
 CAH3134369.1	unnamed protein product
 CAH3134499.1	unnamed protein product
 CAH3134615.1	unnamed protein product
+CAH3134632.1	unnamed protein product
+CAH3134634.1	unnamed protein product
 CAH3134794.1	unnamed protein product
 CAH3134965.1	unnamed protein product
 CAH3135105.1	unnamed protein product
@@ -3178,6 +3249,7 @@ CAH3135900.1	unnamed protein product, partial
 CAH3135906.1	unnamed protein product
 CAH3135908.1	unnamed protein product
 CAH3136029.1	unnamed protein product
+CAH3136040.1	unnamed protein product
 CAH3136077.1	unnamed protein product, partial
 CAH3136086.1	unnamed protein product, partial
 CAH3136286.1	unnamed protein product
@@ -3422,6 +3494,7 @@ CAH3144801.1	unnamed protein product
 CAH3144812.1	unnamed protein product
 CAH3144831.1	unnamed protein product
 CAH3144855.1	unnamed protein product
+CAH3144892.1	unnamed protein product
 CAH3144935.1	unnamed protein product, partial
 CAH3145104.1	unnamed protein product
 CAH3145127.1	unnamed protein product
@@ -3430,6 +3503,7 @@ CAH3145234.1	unnamed protein product
 CAH3145249.1	unnamed protein product
 CAH3145260.1	unnamed protein product
 CAH3145272.1	unnamed protein product
+CAH3145279.1	unnamed protein product, partial
 CAH3145301.1	unnamed protein product
 CAH3145342.1	unnamed protein product
 CAH3145354.1	unnamed protein product
@@ -3437,6 +3511,7 @@ CAH3145357.1	unnamed protein product
 CAH3145361.1	unnamed protein product
 CAH3145365.1	unnamed protein product
 CAH3145369.1	unnamed protein product
+CAH3145394.1	unnamed protein product, partial
 CAH3145436.1	unnamed protein product
 CAH3145487.1	unnamed protein product
 CAH3145604.1	unnamed protein product
@@ -3446,6 +3521,7 @@ CAH3145645.1	unnamed protein product
 CAH3145664.1	unnamed protein product
 CAH3145715.1	unnamed protein product, partial
 CAH3145846.1	unnamed protein product
+CAH3145849.1	unnamed protein product
 CAH3145857.1	unnamed protein product
 CAH3145899.1	unnamed protein product
 CAH3145903.1	unnamed protein product, partial
@@ -3475,6 +3551,7 @@ CAH3146167.1	unnamed protein product, partial
 CAH3146247.1	unnamed protein product
 CAH3146249.1	unnamed protein product
 CAH3146251.1	unnamed protein product
+CAH3146335.1	unnamed protein product
 CAH3146436.1	unnamed protein product
 CAH3146465.1	unnamed protein product
 CAH3146467.1	unnamed protein product
@@ -3779,7 +3856,10 @@ CAH3154887.1	unnamed protein product, partial
 CAH3154995.1	unnamed protein product
 CAH3155081.1	unnamed protein product, partial
 CAH3155087.1	unnamed protein product, partial
+CAH3155117.1	unnamed protein product
 CAH3155120.1	unnamed protein product
+CAH3155123.1	unnamed protein product
+CAH3155125.1	unnamed protein product, partial
 CAH3155132.1	unnamed protein product, partial
 CAH3155138.1	unnamed protein product
 CAH3155168.1	unnamed protein product, partial
@@ -3801,6 +3881,7 @@ CAH3155859.1	unnamed protein product
 CAH3155866.1	unnamed protein product
 CAH3155888.1	unnamed protein product
 CAH3155896.1	unnamed protein product
+CAH3155943.1	unnamed protein product
 CAH3155946.1	unnamed protein product, partial
 CAH3155954.1	unnamed protein product
 CAH3155969.1	unnamed protein product
@@ -3832,7 +3913,10 @@ CAH3156860.1	unnamed protein product, partial
 CAH3156887.1	unnamed protein product
 CAH3156888.1	unnamed protein product
 CAH3156890.1	unnamed protein product, partial
+CAH3157030.1	unnamed protein product
 CAH3157034.1	unnamed protein product
+CAH3157053.1	unnamed protein product, partial
+CAH3157063.1	unnamed protein product
 CAH3157094.1	unnamed protein product, partial
 CAH3157232.1	unnamed protein product
 CAH3157235.1	unnamed protein product
@@ -4109,6 +4193,7 @@ CAH3162530.1	unnamed protein product
 CAH3162553.1	unnamed protein product
 CAH3162589.1	unnamed protein product, partial
 CAH3162591.1	unnamed protein product
+CAH3162593.1	unnamed protein product
 CAH3162621.1	unnamed protein product
 CAH3162628.1	unnamed protein product
 CAH3162632.1	unnamed protein product
@@ -4116,6 +4201,7 @@ CAH3162638.1	unnamed protein product
 CAH3162648.1	unnamed protein product
 CAH3162652.1	unnamed protein product
 CAH3162656.1	unnamed protein product, partial
+CAH3162667.1	unnamed protein product
 CAH3162671.1	unnamed protein product, partial
 CAH3162789.1	unnamed protein product
 CAH3162871.1	unnamed protein product
@@ -4294,6 +4380,7 @@ CAH3167199.1	unnamed protein product, partial
 CAH3167201.1	unnamed protein product
 CAH3167291.1	unnamed protein product
 CAH3167338.1	unnamed protein product
+CAH3167402.1	unnamed protein product
 CAH3167437.1	unnamed protein product
 CAH3167441.1	unnamed protein product
 CAH3167457.1	unnamed protein product
@@ -4324,6 +4411,9 @@ CAH3167766.1	unnamed protein product
 CAH3167847.1	unnamed protein product
 CAH3167855.1	unnamed protein product, partial
 CAH3167891.1	unnamed protein product
+CAH3167928.1	unnamed protein product
+CAH3167930.1	unnamed protein product
+CAH3167932.1	unnamed protein product
 CAH3167935.1	unnamed protein product, partial
 CAH3167962.1	unnamed protein product, partial
 CAH3167965.1	unnamed protein product, partial
@@ -4361,6 +4451,7 @@ CAH3168278.1	unnamed protein product
 CAH3168280.1	unnamed protein product, partial
 CAH3168282.1	unnamed protein product
 CAH3168299.1	unnamed protein product
+CAH3168342.1	unnamed protein product
 CAH3168344.1	unnamed protein product
 CAH3168346.1	unnamed protein product
 CAH3168428.1	unnamed protein product
@@ -4422,6 +4513,7 @@ CAH3170105.1	unnamed protein product
 CAH3170138.1	unnamed protein product
 CAH3170142.1	unnamed protein product
 CAH3170146.1	unnamed protein product
+CAH3170185.1	unnamed protein product
 CAH3170234.1	unnamed protein product
 CAH3170283.1	unnamed protein product
 CAH3170291.1	unnamed protein product
@@ -4769,6 +4861,7 @@ CAH3177806.1	unnamed protein product
 CAH3177810.1	unnamed protein product, partial
 CAH3177853.1	unnamed protein product
 CAH3177917.1	unnamed protein product
+CAH3177930.1	unnamed protein product
 CAH3177937.1	unnamed protein product
 CAH3177942.1	unnamed protein product
 CAH3177954.1	unnamed protein product
@@ -4813,6 +4906,7 @@ CAH3178911.1	unnamed protein product
 CAH3178912.1	unnamed protein product
 CAH3178918.1	unnamed protein product
 CAH3178920.1	unnamed protein product, partial
+CAH3178950.1	unnamed protein product
 CAH3178991.1	unnamed protein product
 CAH3178992.1	unnamed protein product
 CAH3178994.1	unnamed protein product
@@ -4923,6 +5017,7 @@ CAH3181113.1	unnamed protein product
 CAH3181121.1	unnamed protein product, partial
 CAH3181188.1	unnamed protein product
 CAH3181339.1	unnamed protein product, partial
+CAH3181456.1	unnamed protein product
 CAH3181559.1	unnamed protein product
 CAH3181655.1	unnamed protein product, partial
 CAH3181656.1	unnamed protein product, partial
@@ -5104,6 +5199,7 @@ CAH3185440.1	unnamed protein product
 CAH3185463.1	unnamed protein product
 CAH3185525.1	unnamed protein product
 CAH3185611.1	unnamed protein product
+CAH3185631.1	unnamed protein product
 CAH3185689.1	unnamed protein product
 CAH3185722.1	unnamed protein product
 CAH3185733.1	unnamed protein product
@@ -5194,6 +5290,8 @@ CAH3187544.1	unnamed protein product, partial
 CAH3187546.1	unnamed protein product
 CAH3187547.1	unnamed protein product, partial
 CAH3187585.1	unnamed protein product, partial
+CAH3187594.1	unnamed protein product, partial
+CAH3187595.1	unnamed protein product, partial
 CAH3187628.1	unnamed protein product, partial
 CAH3187637.1	unnamed protein product
 CAH3187677.1	unnamed protein product
@@ -5215,6 +5313,7 @@ CAH3187975.1	unnamed protein product
 CAH3187976.1	unnamed protein product
 CAH3188073.1	unnamed protein product
 CAH3188076.1	unnamed protein product
+CAH3188080.1	unnamed protein product
 CAH3188137.1	unnamed protein product
 CAH3188167.1	unnamed protein product
 CAH3188174.1	unnamed protein product, partial
@@ -5500,6 +5599,7 @@ CAH3197536.1	unnamed protein product, partial
 CAH3197549.1	unnamed protein product, partial
 CAH3197552.1	unnamed protein product, partial
 CAH3197851.1	unnamed protein product, partial
+CAH3198267.1	unnamed protein product, partial
 CAH3198392.1	unnamed protein product, partial
 CAH3198638.1	unnamed protein product, partial
 CAH3198654.1	unnamed protein product, partial
@@ -5578,6 +5678,7 @@ KAJ7330665.1	Mitogen-activated protein kinase kinase kinase kinase 4
 KAJ7330674.1	hypothetical protein OS493_022289
 KAJ7330771.1	hypothetical protein OS493_021701
 KAJ7330775.1	ribosomal protein S6 kinase-like 1
+KAJ7331227.1	Caspase-7
 KAJ7331255.1	dendritic cell proliferation
 KAJ7331273.1	TNF receptor-associated factor 6
 KAJ7331633.1	peroxisome biogenesis factor 10
@@ -5817,12 +5918,15 @@ KAJ7370664.1	hypothetical protein OS493_030778
 KAJ7370787.1	hypothetical protein OS493_029777
 KAJ7370832.1	Mitogen-activated protein kinase 14
 KAJ7371094.1	hypothetical protein OS493_027782
+KAJ7371218.1	hypothetical protein OS493_027332
 KAJ7371305.1	Myeloid differentiation primary response protein MyD88
 KAJ7371306.1	hypothetical protein OS493_026950
 KAJ7371307.1	Superoxide dismutase [Mn], mitochondrial
 KAJ7371314.1	Myeloid differentiation primary response protein MyD88
 KAJ7371371.1	hypothetical protein OS493_025833
 KAJ7371374.1	hypothetical protein OS493_025836
+KAJ7371511.1	hypothetical protein OS493_024850
+KAJ7371513.1	lymphoid tissue lymphoma translocation
 KAJ7371520.1	miRNA binding
 KAJ7371525.1	Casein kinase I isoform gamma-2
 KAJ7371774.1	hypothetical protein OS493_023112
@@ -6044,6 +6148,7 @@ KAJ7381140.1	Nuclear factor NF-kappa-B p105 subunit
 KAJ7381157.1	hypothetical protein OS493_004756
 KAJ7381194.1	Serine/threonine-protein kinase plk1
 KAJ7381197.1	hypothetical protein OS493_004798
+KAJ7381198.1	B-1 B cell differentiation
 KAJ7381379.1	Macrophage stimulating 1 receptor (c-met- tyrosine kinase), a
 KAJ7381636.1	Serine threonine-protein kinase pink1, mitochondrial
 KAJ7381687.1	hypothetical protein OS493_039611, partial
@@ -6107,6 +6212,12 @@ KAJ7383926.1	hypothetical protein OS493_024611
 KAJ7383956.1	Serine/threonine-protein kinase Nek6
 KAJ7384002.1	Serine/threonine-protein kinase Nek11
 KAJ7384096.1	Cyclin-dependent kinase 6
+KAJ7384114.1	Caspase 8, apoptosis- cysteine peptidase
+KAJ7384116.1	hypothetical protein OS493_023440
+KAJ7384122.1	Caspase-8 isoform X1
+KAJ7384123.1	hypothetical protein OS493_023449
+KAJ7384124.1	hypothetical protein OS493_023450
+KAJ7384125.1	Caspase-7
 KAJ7384289.1	TNF receptor-associated factor 3
 KAJ7384290.1	TNF receptor-associated factor 3
 KAJ7384384.1	hypothetical protein OS493_021791
@@ -6182,6 +6293,7 @@ KAJ7387415.1	hypothetical protein OS493_004410
 KAJ7387416.1	hypothetical protein OS493_004411
 KAJ7387417.1	hypothetical protein OS493_004412
 KAJ7387422.1	LIM domain kinase 1
+KAJ7387434.1	hypothetical protein OS493_004431
 KAJ7387475.1	MAP kinase-activated protein kinase 5
 KAJ7387509.1	hypothetical protein OS493_000840
 KAJ7387520.1	Immunoglobulin C-2 Type
@@ -6221,6 +6333,7 @@ KAJ7389177.1	hypothetical protein OS493_032981
 KAJ7389178.1	hypothetical protein OS493_032982
 KAJ7389182.1	hypothetical protein OS493_032986
 KAJ7389412.1	hypothetical protein OS493_031656
+KAJ7389413.1	Caspase-7
 KAJ7389414.1	Caspase-7
 KAJ7389415.1	Bone morphogenetic protein receptor type-1A
 KAJ7389463.1	hypothetical protein OS493_031432
@@ -6258,6 +6371,7 @@ KAJ7391780.1	hypothetical protein OS493_016067
 KAJ7391811.1	hypothetical protein OS493_016100
 KAJ7391813.1	Serine/threonine-protein kinase tousled-like 2
 KAJ7391951.1	Cyclin-dependent kinase 12
+KAJ7391986.1	Caspase-7
 KAJ7392015.1	hypothetical protein OS493_014951
 KAJ7392030.1	axis elongation
 KAJ7392032.1	axis elongation
@@ -6293,7 +6407,12 @@ KAJ7393165.1	hypothetical protein OS493_006131
 KAJ7393197.1	hypothetical protein OS493_006165
 KAJ7393202.1	E3 ubiquitin-protein ligase mib2
 KAJ7393224.1	hypothetical protein OS493_006193
+KAJ7393240.1	hypothetical protein OS493_006209
+KAJ7393241.1	Caspase, interleukin-1 beta converting enzyme (ICE) ues
+KAJ7393253.1	hypothetical protein OS493_006222
 KAJ7393254.1	hypothetical protein OS493_006223
+KAJ7393289.1	hypothetical protein OS493_006258
+KAJ7393290.1	hypothetical protein OS493_006259
 KAJ7393293.1	hypothetical protein OS493_006262
 KAJ7393338.1	Casein kinase I isoform alpha
 KAJ7393370.1	hypothetical protein OS493_006341
@@ -6302,6 +6421,7 @@ KAJ7393451.1	hypothetical protein OS493_006425
 KAJ7393455.1	hypothetical protein OS493_006432
 KAJ7393574.1	hypothetical protein OS493_006559
 KAJ7393581.1	phosphoinositide-3-kinase, regulatory subunit 4
+KAJ7393597.1	hypothetical protein OS493_006582
 KAJ7393787.1	hypothetical protein OS493_003446, partial
 KAJ7393840.1	hypothetical protein OS493_003507
 KAJ7394006.1	transmembrane receptor protein tyrosine kinase
@@ -6325,6 +6445,7 @@ KAK2547019.1	Cyclin-dependent kinase 20
 KAK2547027.1	Hemicentin-2
 KAK2547057.1	TNF receptor-associated factor 3
 KAK2547059.1	TNF receptor-associated factor 3
+KAK2547069.1	Caspase-8
 KAK2547143.1	hypothetical protein P5673_033068
 KAK2547145.1	Dual specificity mitogen-activated protein kinase kinase 1, partial
 KAK2547147.1	hypothetical protein P5673_033072
@@ -6399,6 +6520,8 @@ KAK2551020.1	TNF receptor-associated factor 4
 KAK2551052.1	putative serine/threonine-protein kinase pats1
 KAK2551070.1	Toll-like receptor 2 type-2
 KAK2551177.1	Casein kinase I isoform alpha
+KAK2551216.1	Neuroblastoma suppressor of tumorigenicity 1
+KAK2551219.1	Caspase-3
 KAK2551608.1	hypothetical protein P5673_027594
 KAK2551692.1	Tyrosine-protein kinase Btk29A
 KAK2551715.1	Protein toll
@@ -6579,6 +6702,9 @@ KAK2561200.1	U-box domain-containing protein 34
 KAK2561218.1	Toll-like receptor 2
 KAK2561225.1	Toll-like receptor 2
 KAK2561257.1	Toll-like receptor 6
+KAK2561266.1	Caspase-8
+KAK2561267.1	Caspase-3
+KAK2561269.1	Caspase-8
 KAK2561384.1	Myosin light chain kinase
 KAK2561385.1	Twitchin
 KAK2561390.1	Toll-like receptor 2
@@ -6738,6 +6864,8 @@ KAK2567677.1	Zinc finger and BTB domain-containing protein 8A
 KAK2567796.1	Casein kinase I isoform gamma-3
 KAK2567807.1	Serine/threonine-protein kinase Nek1
 KAK2567834.1	Angiopoietin-1 receptor, partial
+KAK2567935.1	Mucosa-associated lymphoid tissue lymphoma translocation protein 1-like protein
+KAK2567941.1	Mucosa-associated lymphoid tissue lymphoma translocation protein 1
 KAK2567943.1	E3 ubiquitin-protein ligase TRIM71
 KAK2568048.1	Serine/threonine-protein kinase Nek1
 KAK2568142.1	Inactive serine/threonine-protein kinase TEX14
@@ -6827,6 +6955,8 @@ KAK2571327.1	Mitogen-activated protein kinase 14A
 KAK2571346.1	Tyrosine kinase receptor Cad96Ca
 KAK2571403.1	E3 ubiquitin-protein ligase RNF113A
 KAK2571439.1	Serine/threonine-protein kinase WNK1
+KAK2571522.1	Caspase-3
+KAK2571523.1	Caspase-3
 KAK2571534.1	Serine/threonine-protein kinase PkaA
 KAK2571567.1	Resact receptor
 KAK2571573.1	Atrial natriuretic peptide receptor 1
@@ -6892,6 +7022,7 @@ KAK2574018.1	Serine/threonine-protein kinase 36
 KAK2574055.1	Beta-adrenergic receptor kinase 2
 KAK2574131.1	Serine/threonine-protein kinase TAO3
 KAK2574202.1	TNF receptor-associated factor 2
+KAK2574227.1	Caspase-3
 KAK2574400.1	LIM domain kinase 1
 KAK2574410.1	hypothetical protein P5673_000572
 KAK2574425.1	LON peptidase N-terminal domain and RING finger protein 3
@@ -6910,6 +7041,8 @@ KAK3697507.1	hypothetical protein QZH41_002097
 KAK3697935.1	hypothetical protein QZH41_013017, partial
 KAK3697936.1	hypothetical protein QZH41_013018, partial
 KAK3697937.1	hypothetical protein QZH41_013019, partial
+KAK3697980.1	hypothetical protein QZH41_003965
+KAK3697982.1	hypothetical protein QZH41_003967
 KAK3697991.1	hypothetical protein QZH41_014373, partial
 KAK3697997.1	hypothetical protein QZH41_014365, partial
 KAK3698088.1	hypothetical protein QZH41_017526
@@ -7019,6 +7152,7 @@ KAK3720306.1	hypothetical protein QZH41_020387
 KAK3720308.1	hypothetical protein QZH41_020389, partial
 KAK3721841.1	hypothetical protein QZH41_000185
 KAK3722074.1	hypothetical protein QZH41_019817, partial
+KAK3722092.1	hypothetical protein QZH41_019853, partial
 KAK3722587.1	hypothetical protein QZH41_010103, partial
 KAK3724024.1	hypothetical protein QZH41_008873, partial
 KAK3724605.1	hypothetical protein QZH41_016404
@@ -7112,11 +7246,13 @@ KAK3734062.1	hypothetical protein QZH41_015834
 KAK3734150.1	hypothetical protein QZH41_017121, partial
 KAK3734269.1	hypothetical protein QZH41_008856
 KAK3734278.1	hypothetical protein QZH41_015128, partial
+KAK3734355.1	hypothetical protein QZH41_016658, partial
 KAK3734688.1	hypothetical protein QZH41_002106
 KAK3734823.1	hypothetical protein QZH41_002400
 KAK3734993.1	hypothetical protein QZH41_015094
 KAK3735015.1	hypothetical protein QZH41_010664
 KAK3735135.1	hypothetical protein QZH41_000005
+KAK3735174.1	hypothetical protein QZH41_018130
 KAK3735391.1	hypothetical protein QZH41_003465
 KAK3735399.1	hypothetical protein QZH41_013394, partial
 KAK3735401.1	hypothetical protein QZH41_013396, partial
@@ -7125,6 +7261,7 @@ KAK3735478.1	hypothetical protein QZH41_020533, partial
 KAK3735480.1	hypothetical protein QZH41_020535
 KAK3735595.1	hypothetical protein QZH41_013712, partial
 KAK3735713.1	hypothetical protein QZH41_010147
+KAK3735750.1	hypothetical protein QZH41_000626
 KAK3735756.1	hypothetical protein QZH41_008915
 KAK3735760.1	hypothetical protein QZH41_008916
 KAK3735941.1	hypothetical protein QZH41_013938, partial
@@ -7151,6 +7288,8 @@ KAK3736983.1	hypothetical protein QZH41_015625
 KAK3737345.1	hypothetical protein QZH41_000332
 KAK3737450.1	hypothetical protein QZH41_008334
 KAK3737613.1	hypothetical protein QZH41_000731
+KAK3737645.1	hypothetical protein QZH41_007517
+KAK3737646.1	hypothetical protein QZH41_007519
 KAK3738054.1	hypothetical protein QZH41_012922
 KAK3738523.1	hypothetical protein QZH41_012055
 KAK3738590.1	hypothetical protein QZH41_008673, partial
@@ -7340,6 +7479,7 @@ KAK3754778.1	hypothetical protein QZH41_019690
 KAK3754779.1	hypothetical protein QZH41_019691, partial
 KAK3754845.1	hypothetical protein QZH41_011322
 KAK3754886.1	hypothetical protein QZH41_018941, partial
+KAK3754908.1	hypothetical protein QZH41_012650
 KAK3755297.1	hypothetical protein QZH41_014605
 KAK3755310.1	hypothetical protein QZH41_014618
 KAK3755423.1	hypothetical protein QZH41_016623, partial
@@ -7526,6 +7666,7 @@ NP_001129212.1	calcium/calmodulin-dependent protein kinase type 1B isoform b
 NP_001129472.1	tyrosine-protein kinase ABL2 isoform d
 NP_001129473.1	tyrosine-protein kinase ABL2 isoform e
 NP_001129581.1	caspase-5 isoform b
+NP_001129582.1	caspase-5 isoform c
 NP_001129584.1	caspase-5 isoform f
 NP_001129610.1	ribosomal protein S6 kinase delta-1 isoform b
 NP_001130008.2	death domain-containing protein 1 isoform 2
@@ -7677,6 +7818,7 @@ NP_001186578.1	focal adhesion kinase 1 isoform 3
 NP_001186753.1	uncharacterized serine/threonine-protein kinase SBK3
 NP_001186796.1	MAP/microtubule affinity-regulating kinase 4 isoform 1
 NP_001188386.1	inactive serine/threonine-protein kinase TEX14 isoform c
+NP_001189444.1	CASP8 and FADD-like apoptosis regulator isoform 3
 NP_001189445.1	CASP8 and FADD-like apoptosis regulator isoform 4
 NP_001189446.1	CASP8 and FADD-like apoptosis regulator isoform 5
 NP_001189447.1	CASP8 and FADD-like apoptosis regulator isoform 6
@@ -7704,6 +7846,8 @@ NP_001213.2	calcium/calmodulin-dependent protein kinase type II subunit gamma is
 NP_001214.1	caspase-1 isoform beta precursor
 NP_001215.1	caspase-2 isoform 2
 NP_001216.1	caspase-4 isoform alpha precursor
+NP_001217.2	caspase-6 isoform alpha precursor
+NP_001218.1	caspase-7 isoform alpha precursor
 NP_001219.2	caspase-8 isoform 1 precursor
 NP_001220.2	caspase-9 isoform alpha precursor
 NP_001221.2	caspase-10 isoform 3 preproprotein
@@ -7781,6 +7925,8 @@ NP_001248745.1	3-phosphoinositide-dependent protein kinase 1 isoform 3
 NP_001249.1	cyclin-dependent kinase 3
 NP_001251.1	cyclin-dependent kinase 8 isoform 1
 NP_001252.1	cyclin-dependent kinase 9
+NP_001253986.1	caspase-7 isoform e
+NP_001253987.1	caspase-7 isoform f
 NP_001254479.2	titin isoform IC
 NP_001257327.1	inactive tyrosine-protein kinase 7 isoform e
 NP_001257354.1	mitogen-activated protein kinase kinase kinase kinase 3 isoform 2
@@ -8011,6 +8157,7 @@ NP_001307729.1	dual specificity testis-specific protein kinase 2 isoform 2
 NP_001307795.1	cytoplasmic tyrosine-protein kinase BMX isoform 2
 NP_001307803.1	ankyrin-3 isoform 5
 NP_001307827.1	calcium/calmodulin-dependent protein kinase type II subunit gamma isoform 8
+NP_001307840.1	caspase-7 isoform g
 NP_001307847.1	cyclin-dependent kinase 1 isoform 1
 NP_001307852.1	tyrosine-protein kinase JAK1 isoform 1
 NP_001307857.1	inhibitor of nuclear factor kappa-B kinase subunit alpha isoform 2
@@ -8314,6 +8461,11 @@ NP_001341620.1	RAF proto-oncogene serine/threonine-protein kinase isoform c
 NP_001341622.1	RAF proto-oncogene serine/threonine-protein kinase isoform d
 NP_001341623.1	RAF proto-oncogene serine/threonine-protein kinase isoform e
 NP_001341624.1	RAF proto-oncogene serine/threonine-protein kinase isoform f
+NP_001341706.1	caspase-3 isoform a preproprotein
+NP_001341708.1	caspase-3 isoform b
+NP_001341710.1	caspase-3 isoform c
+NP_001341712.1	caspase-3 isoform d
+NP_001341713.1	caspase-3 isoform e
 NP_001341738.1	fibroblast growth factor receptor 3 isoform 4 precursor
 NP_001341739.1	fibroblast growth factor receptor 3 isoform 5 precursor
 NP_001341778.1	nucleotide-binding oligomerization domain-containing protein 1 isoform 2
@@ -8798,6 +8950,9 @@ NP_001387595.1	caspase-8 isoform 12
 NP_001387596.1	caspase-8 isoform 13
 NP_001387598.1	caspase-8 isoform 14
 NP_001387599.1	caspase-8 isoform 15
+NP_001387600.1	caspase-8 isoform 16
+NP_001387603.1	caspase-8 isoform 17
+NP_001387604.1	caspase-8 isoform 18
 NP_001387608.1	caspase-8 isoform 5
 NP_001393390.1	non-receptor tyrosine-protein kinase TYK2 isoform 2
 NP_001393417.1	activin receptor type-1-like isoform 2 precursor
@@ -9035,6 +9190,7 @@ NP_001427712.1	cyclin-dependent kinase 16 isoform 4
 NP_001427713.1	cyclin-dependent kinase 16 isoform 5
 NP_001427714.1	cyclin-dependent kinase 16 isoform 6
 NP_001427715.1	cyclin-dependent kinase 16 isoform 7
+NP_001427875.1	caspase-3 isoform f
 NP_001427991.1	inhibitor of nuclear factor kappa-B kinase subunit alpha isoform 3
 NP_001427992.1	inhibitor of nuclear factor kappa-B kinase subunit alpha isoform 5
 NP_001427993.1	inhibitor of nuclear factor kappa-B kinase subunit alpha isoform 6
@@ -9286,6 +9442,7 @@ NP_006639.3	serine/threonine-protein kinase WNK2 isoform 2
 NP_006715.3	mitogen-activated protein kinase kinase kinase 4 isoform b
 NP_006733.1	serine/threonine-protein kinase H1
 NP_006769.2	tripartite motif-containing protein 10 isoform 1
+NP_006776.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 isoform a
 NP_006862.2	receptor-interacting serine/threonine-protein kinase 3
 NP_006866.2	serine/threonine-protein kinase pim-2
 NP_008844.1	E3 ubiquitin-protein ligase RNF5
@@ -9302,6 +9459,7 @@ NP_009143.1	E3 ubiquitin-protein ligase RING2
 NP_009230.2	breast cancer type 1 susceptibility protein isoform 5
 NP_009297.2	tyrosine-protein kinase ABL1 isoform b
 NP_009298.1	tyrosine-protein kinase ABL2 isoform b
+NP_036246.1	caspase-14 precursor
 NP_036248.3	E3 ubiquitin-protein ligase CBL-C isoform 1
 NP_036251.2	cyclin-dependent kinase 20 isoform 2
 NP_036422.3	serine/threonine-protein kinase tousled-like 1 isoform 1
@@ -9458,6 +9616,8 @@ NP_116758.1	caspase-10 isoform 4
 NP_116759.2	caspase-10 isoform 1 preproprotein
 NP_116764.2	caspase-2 isoform 1 preproprotein
 NP_116765.2	caspase-2 isoform 3
+NP_116787.1	caspase-6 isoform beta
+NP_127463.2	caspase-9 isoform 3
 NP_127497.1	NACHT, LRR and PYD domains-containing protein 1 isoform 1
 NP_127499.1	NACHT, LRR and PYD domains-containing protein 1 isoform 3
 NP_127500.1	NACHT, LRR and PYD domains-containing protein 1 isoform 4
@@ -9468,6 +9628,11 @@ NP_149109.1	myosin light chain kinase 2, skeletal/cardiac muscle
 NP_149117.1	serine/threonine-protein kinase H2
 NP_149132.2	mitogen-activated protein kinase kinase kinase 9 isoform 1
 NP_150296.4	serine/threonine-protein kinase/endoribonuclease IRE2 isoform a precursor
+NP_150635.1	caspase-1 isoform gamma
+NP_150637.1	caspase-1 isoform epsilon
+NP_150649.1	caspase-4 isoform gamma precursor
+NP_203124.1	caspase-7 isoform delta
+NP_203126.1	caspase-7 isoform beta
 NP_203698.1	cyclin-dependent kinase 1 isoform 2
 NP_208382.1	serine/threonine-protein kinase DCLK3 isoform 2
 NP_258411.2	E3 ubiquitin-protein ligase TRIM47
@@ -9601,6 +9766,7 @@ NP_775832.2	UNC5C-like protein
 NP_775846.2	serine/threonine-protein kinase 32C isoform b
 NP_775869.4	kinase suppressor of Ras 2
 NP_775926.1	ephrin type-A receptor 6 isoform b
+NP_776216.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 isoform b
 NP_777563.2	RING finger protein 151 isoform 1
 NP_777604.2	testis-specific serine/threonine-protein kinase 4 isoform 2
 NP_787062.1	serine/threonine-protein kinase Kist isoform 1
@@ -9683,6 +9849,7 @@ XP_001622852.3	dual specificity protein kinase Ttk isoform X1
 XP_001622917.2	uncharacterized protein LOC5501647
 XP_001623085.2	atrial natriuretic peptide receptor 1
 XP_001623085.3	receptor-type guanylate cyclase Gyc76C
+XP_001623327.2	volume-regulated anion channel subunit LRRC8A isoform X1
 XP_001623434.2	E3 ubiquitin-protein ligase RNF146 isoform X2
 XP_001623451.2	NACHT, LRR and PYD domains-containing protein 9 isoform X4
 XP_001623471.2	uncharacterized protein LOC5502266
@@ -9691,6 +9858,7 @@ XP_001623644.2	serine/threonine-protein kinase 36
 XP_001623790.1	TNF receptor-associated factor 6
 XP_001623792.1	TNF receptor-associated factor 6
 XP_001623880.2	uncharacterized protein LOC5502719 isoform X1
+XP_001623955.2	caspase-3
 XP_001624108.2	rho-associated protein kinase 2
 XP_001624116.2	serine/threonine-protein kinase mos
 XP_001624367.2	uncharacterized protein LOC5503260, partial
@@ -9769,6 +9937,7 @@ XP_001629265.1	uncharacterized protein LOC5508685 isoform X1
 XP_001629407.1	E3 ubiquitin-protein ligase RNF185
 XP_001629476.2	serine/threonine-protein kinase Nek2 isoform X1
 XP_001629498.2	mitogen-activated protein kinase 1
+XP_001629506.2	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog
 XP_001629538.1	serine/threonine-protein kinase mos
 XP_001629538.2	serine/threonine-protein kinase mos
 XP_001629545.2	E3 ubiquitin-protein ligase MIB2 isoform X3
@@ -10084,6 +10253,7 @@ XP_006717773.1	fibroblast growth factor receptor 2 isoform X2
 XP_006717882.1	tumor necrosis factor receptor superfamily member 6 isoform X3
 XP_006718059.1	calcium/calmodulin-dependent protein kinase type II subunit gamma isoform X2
 XP_006718061.1	calcium/calmodulin-dependent protein kinase type II subunit gamma isoform X6
+XP_006718080.1	caspase-7 isoform X2
 XP_006718437.1	serine/threonine-protein kinase BRSK2 isoform X5
 XP_006718439.1	serine/threonine-protein kinase BRSK2 isoform X11
 XP_006718719.1	ribosomal protein S6 kinase beta-2 isoform X2
@@ -10141,6 +10311,7 @@ XP_011509959.1	cyclin-dependent kinase 15 isoform X7
 XP_011509989.1	bone morphogenetic protein receptor type-2 isoform X1
 XP_011510193.1	mitogen-activated protein kinase kinase kinase 19 isoform X1
 XP_011510198.1	mitogen-activated protein kinase kinase kinase 19 isoform X3
+XP_011510271.1	caspase-8 isoform X3
 XP_011510473.1	serine/threonine-protein kinase 17B isoform X2
 XP_011510540.1	serine/threonine-protein kinase tousled-like 1 isoform X1
 XP_011510619.2	activated CDC42 kinase 1 isoform X2
@@ -10317,6 +10488,7 @@ XP_011523808.1	TNF receptor-associated factor 4 isoform X3
 XP_011523809.1	TNF receptor-associated factor 4 isoform X4
 XP_011524074.1	THO complex subunit 1 isoform X1
 XP_011524076.1	THO complex subunit 1 isoform X3
+XP_011524096.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 isoform X1
 XP_011524315.1	meprin A subunit beta isoform X1
 XP_011524316.1	meprin A subunit beta isoform X2
 XP_011524318.1	E3 ubiquitin-protein ligase ARK2C isoform X1
@@ -10335,6 +10507,7 @@ XP_011525284.1	mitogen-activated protein kinase kinase kinase 10 isoform X2
 XP_011525781.1	NACHT, LRR and PYD domains-containing protein 12 isoform X2
 XP_011525782.1	NACHT, LRR and PYD domains-containing protein 12 isoform X1
 XP_011525784.1	NACHT, LRR and PYD domains-containing protein 12 isoform X6
+XP_011526163.1	caspase-14 isoform X1
 XP_011526231.1	NACHT domain- and WD repeat-containing protein 1 isoform X1
 XP_011526290.2	insulin receptor isoform X1
 XP_011526291.2	insulin receptor isoform X2
@@ -10439,6 +10612,7 @@ XP_011537990.1	serine/threonine-protein kinase 32C isoform X1
 XP_011537992.1	serine/threonine-protein kinase 32C isoform X2
 XP_011538066.1	tumor necrosis factor receptor superfamily member 6 isoform X1
 XP_011538067.1	tumor necrosis factor receptor superfamily member 6 isoform X2
+XP_011538562.1	caspase-7 isoform X3
 XP_011538703.1	STE20-like serine/threonine-protein kinase isoform X1
 XP_011539039.2	E3 ubiquitin-protein ligase MIB2 isoform X2
 XP_011539043.2	E3 ubiquitin-protein ligase MIB2 isoform X5
@@ -10476,6 +10650,7 @@ XP_011541028.1	serine/threonine-protein kinase SIK3 isoform X10
 XP_011541038.1	ankyrin repeat and protein kinase domain-containing protein 1 isoform X1
 XP_011541039.1	ankyrin repeat and protein kinase domain-containing protein 1 isoform X3
 XP_011541040.1	ankyrin repeat and protein kinase domain-containing protein 1 isoform X4
+XP_011541321.1	caspase-4 isoform X1
 XP_011541396.1	cyclin-dependent kinase 7 isoform X2
 XP_011541571.1	tyrosine-protein kinase Fer isoform X1
 XP_011541578.1	tyrosine-protein kinase Fer isoform X10
@@ -10606,6 +10781,8 @@ XP_015748618.1	PREDICTED: dual specificity protein kinase shkC-like isoform X2
 XP_015748619.1	PREDICTED: dual specificity protein kinase shkC-like
 XP_015748620.1	PREDICTED: nucleotide-binding oligomerization domain-containing protein 1-like
 XP_015748689.1	PREDICTED: uncharacterized protein LOC107328476
+XP_015748692.1	PREDICTED: uncharacterized protein LOC107328480, partial
+XP_015748693.1	PREDICTED: uncharacterized protein LOC107328481
 XP_015748713.1	PREDICTED: uncharacterized protein LOC107328506
 XP_015748729.1	PREDICTED: ephrin type-A receptor 7-like
 XP_015748731.1	PREDICTED: serine/threonine-protein kinase pim-2-like
@@ -10664,6 +10841,8 @@ XP_015749876.1	PREDICTED: uncharacterized protein LOC107329721, partial
 XP_015749903.1	PREDICTED: serine/threonine-protein kinase/endoribonuclease IRE2-like isoform X2
 XP_015749917.1	PREDICTED: uncharacterized protein LOC107329761
 XP_015749936.1	PREDICTED: uncharacterized protein LOC107329778
+XP_015749947.1	PREDICTED: uncharacterized protein LOC107329787
+XP_015749948.1	PREDICTED: caspase-3-like
 XP_015749967.1	PREDICTED: serine/threonine-protein kinase/endoribonuclease IRE1-like isoform X3
 XP_015749973.1	PREDICTED: RING finger and SPRY domain-containing protein 1-like
 XP_015749997.1	PREDICTED: uncharacterized protein LOC107329850
@@ -10691,6 +10870,7 @@ XP_015750688.1	PREDICTED: uncharacterized protein LOC107330631 isoform X2
 XP_015750690.1	PREDICTED: uncharacterized protein LOC107330630
 XP_015750799.1	PREDICTED: probable serine/threonine-protein kinase MARK-C
 XP_015750845.1	PREDICTED: E3 ubiquitin-protein ligase TRIM58-like
+XP_015750874.1	PREDICTED: caspase-3-like
 XP_015750969.1	PREDICTED: golgin subfamily A member 6-like protein 2 isoform X1
 XP_015750970.1	PREDICTED: golgin subfamily A member 6-like protein 2 isoform X2
 XP_015750973.1	PREDICTED: trichohyalin-like isoform X3
@@ -10771,10 +10951,12 @@ XP_015753543.1	PREDICTED: mitogen-activated protein kinase kinase kinase kinase 
 XP_015753638.1	PREDICTED: serine/threonine-protein kinase pakA-like isoform X1
 XP_015753639.1	PREDICTED: serine/threonine-protein kinase pakA-like isoform X2
 XP_015753640.1	PREDICTED: serine/threonine-protein kinase PAK 6-like isoform X3
+XP_015753707.1	PREDICTED: caspase-3-like, partial
 XP_015753726.1	PREDICTED: tumor necrosis factor receptor superfamily member 1B-like isoform X1
 XP_015753728.1	PREDICTED: uncharacterized protein LOC107333426 isoform X2
 XP_015753729.1	PREDICTED: tumor necrosis factor receptor superfamily member 1B-like isoform X3
 XP_015753730.1	PREDICTED: uncharacterized protein LOC107333426 isoform X4
+XP_015753767.1	PREDICTED: caspase-3-like
 XP_015753827.1	PREDICTED: tyrosine-protein kinase HTK16-like
 XP_015753853.1	PREDICTED: inactive tyrosine-protein kinase 7-like
 XP_015753854.1	PREDICTED: inactive tyrosine-protein kinase 7-like
@@ -10975,6 +11157,8 @@ XP_015759265.1	PREDICTED: uncharacterized protein LOC107338542
 XP_015759294.1	PREDICTED: casein kinase I isoform gamma-3-like isoform X1
 XP_015759295.1	PREDICTED: casein kinase I isoform gamma-3-like isoform X2
 XP_015759298.1	PREDICTED: E3 ubiquitin-protein ligase TRIM71-like
+XP_015759307.1	PREDICTED: mucosa-associated lymphoid tissue lymphoma translocation protein 1-like isoform X1
+XP_015759308.1	PREDICTED: mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog isoform X2
 XP_015759313.1	PREDICTED: uncharacterized protein LOC107338581
 XP_015759335.1	PREDICTED: uncharacterized protein LOC107338614
 XP_015759336.1	PREDICTED: uncharacterized protein LOC107338615
@@ -10989,6 +11173,8 @@ XP_015759443.1	PREDICTED: serine/threonine-protein kinase ULK3-like isoform X1
 XP_015759444.1	PREDICTED: serine/threonine-protein kinase ULK3-like isoform X2
 XP_015759461.1	PREDICTED: G protein-coupled receptor kinase 5-like
 XP_015759551.1	PREDICTED: testis-specific serine/threonine-protein kinase 1-like
+XP_015759570.1	PREDICTED: caspase-1-like isoform X1
+XP_015759571.1	PREDICTED: caspase-8-like isoform X2
 XP_015759576.1	PREDICTED: uncharacterized protein LOC107338839 isoform X1
 XP_015759578.1	PREDICTED: uncharacterized protein LOC107338839 isoform X2
 XP_015759674.1	PREDICTED: 5'-AMP-activated protein kinase catalytic subunit alpha-2-like
@@ -11059,6 +11245,7 @@ XP_015761026.1	PREDICTED: uncharacterized protein LOC107340178
 XP_015761027.1	PREDICTED: NACHT domain- and WD repeat-containing protein 1-like
 XP_015761049.1	PREDICTED: NACHT and WD repeat domain-containing protein 2-like
 XP_015761088.1	PREDICTED: uncharacterized protein LOC107340256
+XP_015761120.1	PREDICTED: caspase-8-like
 XP_015761283.1	PREDICTED: myosin-IIIa-like
 XP_015761363.1	PREDICTED: cell division control protein 6 homolog, partial
 XP_015761407.1	PREDICTED: STE20-related kinase adapter protein alpha-like isoform X1
@@ -11102,17 +11289,20 @@ XP_015762225.1	PREDICTED: platelet-derived growth factor receptor alpha-like iso
 XP_015762337.1	PREDICTED: speract receptor-like
 XP_015762338.1	PREDICTED: speract receptor-like
 XP_015762359.1	PREDICTED: shaggy-related protein kinase iota-like
+XP_015762375.1	PREDICTED: caspase-3-like isoform X1
 XP_015762410.1	PREDICTED: serine/threonine-protein kinase PAK 7-like
 XP_015762427.1	PREDICTED: serine/threonine-protein kinase CTR1-like isoform X1
 XP_015762432.1	PREDICTED: serine/threonine-protein kinase CTR1-like isoform X2
 XP_015762440.1	PREDICTED: serine/threonine-protein kinase CTR1-like isoform X3
 XP_015762445.1	PREDICTED: E3 ubiquitin-protein ligase RNF34-like
+XP_015762449.1	PREDICTED: caspase-3-like isoform X2
 XP_015762450.1	PREDICTED: serine/threonine-protein kinase CTR1-like isoform X4
 XP_015762457.1	PREDICTED: serine/threonine-protein kinase CTR1-like isoform X5
 XP_015762464.1	PREDICTED: serine/threonine-protein kinase CTR1-like isoform X6
 XP_015762467.1	PREDICTED: serine/threonine-protein kinase Chk2-like
 XP_015762476.1	PREDICTED: serine/threonine-protein kinase CTR1-like isoform X1
 XP_015762484.1	PREDICTED: serine/threonine-protein kinase CTR1-like isoform X2
+XP_015762525.1	PREDICTED: caspase-3-like isoform X3
 XP_015762531.1	PREDICTED: protein kinase C beta type-like
 XP_015762578.1	PREDICTED: wee1-like protein kinase 1-A
 XP_015762582.1	PREDICTED: inactive tyrosine-protein kinase 7-like
@@ -11199,6 +11389,7 @@ XP_015764735.1	PREDICTED: LOW QUALITY PROTEIN: phosphoinositide 3-kinase regulat
 XP_015764740.1	PREDICTED: nucleotide-binding oligomerization domain-containing protein 2-like
 XP_015764761.1	PREDICTED: TNF receptor-associated factor 1-like
 XP_015764809.1	PREDICTED: uncharacterized protein LOC107343733
+XP_015764875.1	PREDICTED: caspase-3-like
 XP_015764931.1	PREDICTED: serine/threonine-protein kinase B-raf-like
 XP_015764934.1	PREDICTED: uncharacterized protein LOC107343860 isoform X1
 XP_015764935.1	PREDICTED: uncharacterized protein LOC107343860 isoform X2
@@ -11220,6 +11411,9 @@ XP_015765382.1	PREDICTED: platelet-derived growth factor receptor alpha-like iso
 XP_015765383.1	PREDICTED: platelet-derived growth factor receptor alpha-like isoform X2
 XP_015765384.1	PREDICTED: platelet-derived growth factor receptor alpha-like isoform X3
 XP_015765482.1	PREDICTED: cyclin-dependent kinase 8-like
+XP_015765495.1	PREDICTED: uncharacterized protein LOC107344358
+XP_015765496.1	PREDICTED: uncharacterized protein LOC107344359 isoform X1
+XP_015765497.1	PREDICTED: caspase-3-like isoform X2
 XP_015765500.1	PREDICTED: rasGEF domain-containing serine/threonine-protein kinase X-like
 XP_015765508.1	PREDICTED: tyrosine kinase receptor Cad96Ca-like
 XP_015765526.1	PREDICTED: TNF receptor-associated factor 5-like
@@ -11233,6 +11427,7 @@ XP_015765640.1	PREDICTED: uncharacterized protein LOC107344490 isoform X3
 XP_015765643.1	PREDICTED: uncharacterized protein LOC107344493
 XP_015765673.1	PREDICTED: tyrosine kinase receptor Cad96Ca-like
 XP_015765693.1	PREDICTED: receptor-like tyrosine-protein kinase kin-15
+XP_015765694.1	PREDICTED: uncharacterized protein LOC107344536
 XP_015765797.1	PREDICTED: dual specificity protein kinase Ttk-like
 XP_015765823.1	PREDICTED: uncharacterized protein LOC107344644
 XP_015766034.1	PREDICTED: serine/threonine-protein kinase Nek4-like
@@ -11448,6 +11643,7 @@ XP_015770212.1	PREDICTED: nucleotide-binding oligomerization domain-containing p
 XP_015770213.1	PREDICTED: nucleotide-binding oligomerization domain-containing protein 2-like isoform X2
 XP_015770214.1	PREDICTED: nucleotide-binding oligomerization domain-containing protein 2-like isoform X3
 XP_015770215.1	PREDICTED: nucleotide-binding oligomerization domain-containing protein 2-like isoform X4
+XP_015770233.1	PREDICTED: mucosa-associated lymphoid tissue lymphoma translocation protein 1-like
 XP_015770331.1	PREDICTED: uncharacterized protein LOC107348782 isoform X1
 XP_015770332.1	PREDICTED: uncharacterized protein LOC107348782 isoform X2
 XP_015770333.1	PREDICTED: uncharacterized protein LOC107348782 isoform X3
@@ -11475,6 +11671,12 @@ XP_015770923.1	PREDICTED: uncharacterized protein LOC107349309 isoform X1
 XP_015770924.1	PREDICTED: uncharacterized protein LOC107349309 isoform X2
 XP_015770925.1	PREDICTED: uncharacterized protein LOC107349309 isoform X3
 XP_015770926.1	PREDICTED: uncharacterized protein LOC107349309 isoform X4
+XP_015770984.1	PREDICTED: uncharacterized protein LOC107349355
+XP_015770985.1	PREDICTED: caspase-8-like
+XP_015770991.1	PREDICTED: uncharacterized protein LOC107349363
+XP_015770992.1	PREDICTED: uncharacterized protein LOC107349364 isoform X1
+XP_015770993.1	PREDICTED: uncharacterized protein LOC107349364 isoform X2
+XP_015770994.1	PREDICTED: caspase-3-like
 XP_015771027.1	PREDICTED: protein NLRC3-like isoform X1
 XP_015771028.1	PREDICTED: protein NLRC5-like isoform X2
 XP_015771029.1	PREDICTED: protein NLRC5-like isoform X3
@@ -11603,6 +11805,7 @@ XP_015773245.1	PREDICTED: uncharacterized protein LOC107351460
 XP_015773247.1	PREDICTED: uncharacterized protein LOC107351463
 XP_015773265.1	PREDICTED: girdin-like
 XP_015773270.1	PREDICTED: uncharacterized protein LOC107351483
+XP_015773273.1	PREDICTED: uncharacterized protein LOC107351491 isoform X2
 XP_015773278.1	PREDICTED: serine/threonine-protein kinase pim-1-like
 XP_015773312.1	PREDICTED: mitogen-activated protein kinase kinase kinase 14-like
 XP_015773316.1	PREDICTED: cyclin-dependent kinase 18-like
@@ -11665,6 +11868,7 @@ XP_015774236.1	PREDICTED: serine/threonine-protein kinase Nek8-like
 XP_015774269.1	PREDICTED: activin receptor type-1C-like
 XP_015774340.1	PREDICTED: nucleotide-binding oligomerization domain-containing protein 1-like
 XP_015774352.1	PREDICTED: NACHT, LRR and PYD domains-containing protein 12-like
+XP_015774399.1	PREDICTED: uncharacterized protein LOC107352599, partial
 XP_015774403.1	PREDICTED: serine/threonine-protein kinase DCLK1-like
 XP_015774575.1	PREDICTED: NACHT, LRR and PYD domains-containing protein 12-like, partial
 XP_015774593.1	PREDICTED: uncharacterized protein LOC107352796
@@ -11727,8 +11931,10 @@ XP_015775398.1	PREDICTED: nucleotide-binding oligomerization domain-containing p
 XP_015775399.1	PREDICTED: nucleotide-binding oligomerization domain-containing protein 2-like isoform X2
 XP_015775400.1	PREDICTED: nucleotide-binding oligomerization domain-containing protein 2-like isoform X3
 XP_015775402.1	PREDICTED: nucleotide-binding oligomerization domain-containing protein 2-like isoform X4
+XP_015775433.1	PREDICTED: caspase-3-like
 XP_015775434.1	PREDICTED: cyclin-dependent kinase 2-like
 XP_015775437.1	PREDICTED: E3 ubiquitin-protein ligase RNF213-like
+XP_015775441.1	PREDICTED: caspase-3-like
 XP_015775453.1	PREDICTED: MAP kinase-interacting serine/threonine-protein kinase 1-like isoform X1
 XP_015775495.1	PREDICTED: laminin subunit alpha-1-like isoform X1
 XP_015775496.1	PREDICTED: laminin subunit alpha-1-like isoform X2
@@ -11778,6 +11984,7 @@ XP_015775844.1	PREDICTED: ephrin type-B receptor 1-B-like isoform X2
 XP_015775845.1	PREDICTED: ephrin type-B receptor 1-B-like isoform X3
 XP_015775865.1	PREDICTED: leucine-rich repeat serine/threonine-protein kinase 2-like
 XP_015775945.1	PREDICTED: bone morphogenetic protein receptor type-1B-like
+XP_015775957.1	PREDICTED: uncharacterized protein LOC107354064
 XP_015775965.1	PREDICTED: uncharacterized protein LOC107354065 isoform X12
 XP_015775966.1	PREDICTED: uncharacterized protein LOC107354065 isoform X13
 XP_015775967.1	PREDICTED: uncharacterized protein LOC107354065 isoform X14
@@ -11799,6 +12006,7 @@ XP_015776065.1	PREDICTED: uncharacterized protein LOC107354137 isoform X12
 XP_015776066.1	PREDICTED: uncharacterized protein LOC107354137 isoform X13
 XP_015776067.1	PREDICTED: uncharacterized protein LOC107354137 isoform X14
 XP_015776068.1	PREDICTED: uncharacterized protein LOC107354139
+XP_015776086.1	PREDICTED: caspase-3-like
 XP_015776124.1	PREDICTED: uncharacterized protein LOC107354197 isoform X1
 XP_015776125.1	PREDICTED: uncharacterized protein LOC107354197 isoform X2
 XP_015776126.1	PREDICTED: uncharacterized protein LOC107354197 isoform X3
@@ -12029,6 +12237,8 @@ XP_015779761.1	PREDICTED: fibroblast growth factor receptor 1-like
 XP_015779806.1	PREDICTED: protein kinase C-like 1B
 XP_015779885.1	PREDICTED: fibroblast growth factor receptor homolog 1-like
 XP_015779905.1	PREDICTED: protein kinase C epsilon type-like
+XP_015780003.1	PREDICTED: volume-regulated anion channel subunit LRRC8A-like
+XP_015780009.1	PREDICTED: volume-regulated anion channel subunit LRRC8A-like
 XP_015780019.1	PREDICTED: uncharacterized protein LOC107357901
 XP_015780020.1	PREDICTED: uncharacterized protein LOC107357902 isoform X1
 XP_015780023.1	PREDICTED: uncharacterized protein LOC107357902 isoform X2
@@ -12053,6 +12263,7 @@ XP_015780422.1	PREDICTED: NACHT, LRR and PYD domains-containing protein 9-like
 XP_015780432.1	PREDICTED: kinase suppressor of Ras 2-like
 XP_015780490.1	PREDICTED: serine/threonine-protein kinase 26-like
 XP_015780499.1	PREDICTED: protein NLRC3-like
+XP_015780504.1	PREDICTED: caspase-3-like
 XP_015780590.1	PREDICTED: TNF receptor-associated factor 4-like
 XP_015780670.1	PREDICTED: dual specificity protein kinase CLK2-like
 XP_015780700.1	PREDICTED: NACHT, LRR and PYD domains-containing protein 12-like
@@ -12283,6 +12494,7 @@ XP_016871409.1	fibroblast growth factor receptor 2 isoform X3
 XP_016871410.1	fibroblast growth factor receptor 2 isoform X4
 XP_016871902.1	cGMP-dependent protein kinase 1 isoform X1
 XP_016872219.1	calcium/calmodulin-dependent protein kinase type II subunit gamma isoform X11
+XP_016872252.1	caspase-7 isoform X1
 XP_016872341.1	serine/threonine-protein kinase greatwall isoform X3
 XP_016872342.1	serine/threonine-protein kinase greatwall isoform X5
 XP_016872344.1	serine/threonine-protein kinase greatwall isoform X12
@@ -12877,6 +13089,7 @@ XP_020613479.1	TNF receptor-associated factor 6-B-like
 XP_020613611.1	E3 ubiquitin-protein ligase MIB1-like
 XP_020613652.1	beta-adrenergic receptor kinase 2-like
 XP_020613655.1	mitogen-activated protein kinase 7-like
+XP_020613679.1	caspase-3-like
 XP_020613701.1	serine/threonine-protein kinase NLK-like
 XP_020613702.1	uncharacterized protein LOC110051934
 XP_020613719.1	serine/threonine-protein kinase 36-like
@@ -12893,6 +13106,7 @@ XP_020613872.1	serine/threonine-protein kinase 17B-like
 XP_020613966.1	tyrosine-protein kinase SRK2-like
 XP_020614015.1	B-cell lymphoma 3 protein homolog
 XP_020614060.1	B-cell lymphoma 3 protein homolog
+XP_020614086.1	caspase-3-like
 XP_020614199.1	tumor necrosis factor receptor superfamily member 10B-like
 XP_020614245.1	uncharacterized protein LOC110052456
 XP_020614350.1	uncharacterized protein LOC110052560 isoform X1
@@ -13020,6 +13234,13 @@ XP_020617704.1	RING finger protein 11-like
 XP_020617798.1	PAS domain-containing serine/threonine-protein kinase-like
 XP_020617879.1	uncharacterized protein LOC110055808
 XP_020617909.1	AP2-associated protein kinase 1-like
+XP_020617926.1	uncharacterized protein LOC110055858 isoform X1
+XP_020617931.1	uncharacterized protein LOC110055858 isoform X2
+XP_020617932.1	uncharacterized protein LOC110055858 isoform X3
+XP_020617933.1	uncharacterized protein LOC110055858 isoform X4
+XP_020617934.1	uncharacterized protein LOC110055858 isoform X5
+XP_020617935.1	uncharacterized protein LOC110055858 isoform X6
+XP_020617936.1	uncharacterized protein LOC110055858 isoform X7
 XP_020618000.1	proto-oncogene tyrosine-protein kinase receptor Ret-like
 XP_020618001.1	platelet-derived growth factor receptor alpha-like
 XP_020618040.1	uncharacterized protein LOC110055941 isoform X1
@@ -13227,6 +13448,7 @@ XP_020625432.1	E3 ubiquitin-protein ligase MYLIP-B-like
 XP_020625453.1	interferon regulatory factor 1-like
 XP_020625583.1	uncharacterized protein LOC110062977
 XP_020625597.1	uncharacterized protein LOC110062991
+XP_020625600.1	uncharacterized protein LOC110062993
 XP_020625622.1	uncharacterized protein LOC110063010
 XP_020625690.1	MAP kinase-interacting serine/threonine-protein kinase 1-like
 XP_020625715.1	TNF receptor-associated factor 4-like isoform X1
@@ -13242,6 +13464,7 @@ XP_020626094.1	serine/threonine-protein kinase/endoribonuclease IRE1-like
 XP_020626142.1	myosin-IIIb-like
 XP_020626277.1	cyclin-dependent kinase 11B-like
 XP_020626283.1	ephrin type-A receptor 7-like
+XP_020626380.1	caspase-8-like, partial
 XP_020626392.1	protein kinase C iota type-like
 XP_020626447.1	E3 ubiquitin-protein ligase LRSAM1-like
 XP_020626453.1	E3 ubiquitin-protein ligase LRSAM1-like
@@ -13330,6 +13553,8 @@ XP_020628745.1	NLR family CARD domain-containing protein 4-like
 XP_020628840.1	E3 ubiquitin-protein ligase TRIM71-like
 XP_020628843.1	casein kinase I-like
 XP_020628905.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog
+XP_020628906.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like isoform X1
+XP_020628907.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like isoform X2
 XP_020628914.1	tumor necrosis factor receptor superfamily member 1A-like
 XP_020628944.1	fibroblast growth factor receptor 4-like
 XP_020628949.1	fibroblast growth factor receptor 1-like
@@ -13353,6 +13578,8 @@ XP_020629305.1	cyclin-dependent kinase 1-like
 XP_020629316.1	wee1-like protein kinase
 XP_020629335.1	NACHT and WD repeat domain-containing protein 2-like
 XP_020629338.1	serine/threonine-protein kinase 33-like
+XP_020629413.1	caspase-3-like isoform X1
+XP_020629415.1	caspase-3-like isoform X2
 XP_020629416.1	fibroblast growth factor receptor 1-like isoform X1
 XP_020629417.1	fibroblast growth factor receptor 1-like isoform X2
 XP_020629418.1	uncharacterized protein LOC110066527 isoform X3
@@ -13374,6 +13601,8 @@ XP_020629846.1	uncharacterized protein LOC110066929
 XP_020629946.1	uncharacterized protein LOC110067018
 XP_020629949.1	uncharacterized protein LOC110067022, partial
 XP_020629984.1	uncharacterized protein LOC110067049
+XP_020629986.1	uncharacterized protein LOC110067051 isoform X1
+XP_020629987.1	uncharacterized protein LOC110067051 isoform X2
 XP_020629991.1	caspase-2-like
 XP_020630017.1	uncharacterized protein LOC110067067
 XP_020630019.1	uncharacterized protein LOC110067069
@@ -13395,7 +13624,11 @@ XP_020630484.1	serine/threonine-protein kinase mos-like
 XP_020630492.1	uncharacterized protein LOC110067500
 XP_020630510.1	probable serine/threonine-protein kinase DDB_G0271682 isoform X1
 XP_020630511.1	probable serine/threonine-protein kinase DDB_G0271682 isoform X2
+XP_020630525.1	caspase-3-like
+XP_020630526.1	caspase-3-like, partial
 XP_020630531.1	caspase-3-like
+XP_020630548.1	caspase-like
+XP_020630550.1	caspase-3-like
 XP_020630591.1	papilin-like
 XP_020630593.1	uncharacterized protein LOC110067588
 XP_020630609.1	uncharacterized protein LOC110067605
@@ -13446,6 +13679,7 @@ XP_020631476.1	uncharacterized protein LOC110068440
 XP_020631480.1	uncharacterized protein LOC110068443, partial
 XP_020631481.1	uncharacterized protein LOC110068444
 XP_020631553.1	uncharacterized protein LOC110068516
+XP_020631556.1	uncharacterized protein LOC110068518
 XP_020631558.1	uncharacterized protein LOC110068519 isoform X1
 XP_020631559.1	uncharacterized protein LOC110068519 isoform X2
 XP_020631583.1	mitogen-activated protein kinase kinase kinase 3-like isoform X1
@@ -13479,12 +13713,17 @@ XP_020632379.1	uncharacterized protein LOC110069226
 XP_020632390.1	uncharacterized protein LOC110069235
 XP_020632401.1	uncharacterized protein LOC110069245
 XP_020632500.1	fibroblast growth factor receptor 1-like
+XP_020632501.1	caspase-8-like
 XP_020632626.1	fibroblast growth factor receptor 1-like
 XP_020632653.1	E3 ubiquitin-protein ligase RNF170-like
 XP_020632656.1	ankyrin-1-like
 XP_020632667.1	muscle, skeletal receptor tyrosine-protein kinase-like
 XP_020632770.1	protein fem-1 homolog C-like
 XP_020632829.1	cyclin-dependent kinase 6-like
+XP_020632844.1	uncharacterized protein LOC110069655
+XP_020632846.1	uncharacterized protein LOC110069656
+XP_020632849.1	caspase-8-like
+XP_020632853.1	caspase-1-A-like
 XP_020632863.1	uncharacterized protein LOC110069677, partial
 XP_020632934.1	dual specificity mitogen-activated protein kinase kinase 6-like
 XP_020891801.1	uncharacterized protein LOC110231157
@@ -13503,7 +13742,9 @@ XP_020892244.1	serine/threonine-protein kinase Nek3-like isoform X1
 XP_020892264.1	TNF receptor-associated factor 3 isoform X2
 XP_020892265.2	TNF receptor-associated factor 6-like
 XP_020892321.1	E3 ubiquitin-protein ligase RNF8
+XP_020892531.1	volume-regulated anion channel subunit LRRC8A
 XP_020892540.1	TNF receptor-associated factor 5
+XP_020892542.2	uncharacterized protein LOC110231823
 XP_020892579.2	uncharacterized protein LOC110231856
 XP_020892596.1	LOW QUALITY PROTEIN: mitogen-activated protein kinase kinase kinase 10-like
 XP_020892597.1	E3 ubiquitin-protein ligase NRDP1
@@ -13533,6 +13774,7 @@ XP_020893316.1	protein NLRC5
 XP_020893326.1	transcription intermediary factor 1-beta
 XP_020893412.1	uncharacterized protein LOC110232539
 XP_020893492.1	MAP kinase-activated protein kinase 5
+XP_020893501.1	E3 ubiquitin-protein ligase MIB1
 XP_020893537.2	uncharacterized protein LOC110232656
 XP_020893623.1	serine/threonine-protein kinase Chk2
 XP_020893697.1	LIM domain kinase 1
@@ -13548,6 +13790,10 @@ XP_020893958.1	uncharacterized protein LOC110233054
 XP_020893982.1	uncharacterized protein LOC110233075
 XP_020893988.1	phosphorylase b kinase gamma catalytic chain, skeletal muscle/heart isoform
 XP_020894021.1	uncharacterized protein LOC110233101 isoform X1
+XP_020894023.1	uncharacterized protein LOC110233103 isoform X1
+XP_020894024.1	caspase-8
+XP_020894026.1	uncharacterized protein LOC110233106 isoform X1
+XP_020894027.1	uncharacterized protein LOC110233106 isoform X2
 XP_020894031.1	fibroblast growth factor receptor isoform X3
 XP_020894100.1	NACHT, LRR and PYD domains-containing protein 4C
 XP_020894215.1	fibroblast growth factor receptor 4 isoform X1
@@ -13596,6 +13842,8 @@ XP_020895710.1	uncharacterized protein LOC110234660
 XP_020895731.1	MAP kinase-interacting serine/threonine-protein kinase 1 isoform X1
 XP_020895805.1	TGF-beta receptor type-1
 XP_020895806.1	serine/threonine-protein kinase Nek8
+XP_020895909.1	uncharacterized protein LOC110234850 isoform X1
+XP_020895910.1	uncharacterized protein LOC110234850 isoform X2
 XP_020896029.1	tyrosine-protein kinase Src42A-like
 XP_020896185.1	serine/threonine-protein kinase pim-1 isoform X1
 XP_020896190.1	NACHT, LRR and PYD domains-containing protein 3-like
@@ -13616,6 +13864,7 @@ XP_020896717.1	cell growth regulator with RING finger domain protein 1
 XP_020896738.1	myoblast growth factor receptor egl-15
 XP_020896775.1	probable serine/threonine-protein kinase DDB_G0281745
 XP_020896793.2	malignant fibrous histiocytoma-amplified sequence 1
+XP_020896817.1	uncharacterized protein LOC110235680
 XP_020896825.1	inactive tyrosine-protein kinase 7
 XP_020896836.2	putative neurotrophin receptor LTRK 1
 XP_020896871.1	calcium/calmodulin-dependent protein kinase type 1 isoform X1
@@ -13638,6 +13887,8 @@ XP_020897752.1	eukaryotic translation initiation factor 2-alpha kinase 1
 XP_020897763.1	uncharacterized protein LOC110236563 isoform X2
 XP_020897779.1	calcium/calmodulin-dependent protein kinase type II subunit delta
 XP_020897782.1	cyclin-dependent kinase 10
+XP_020897785.1	caspase-3
+XP_020897796.2	uncharacterized protein LOC110236595
 XP_020897947.1	LOW QUALITY PROTEIN: E3 ubiquitin-protein ligase RNF113A-like
 XP_020897948.1	protein kinase C delta type isoform X1
 XP_020897949.1	protein kinase C delta type isoform X2
@@ -13646,6 +13897,7 @@ XP_020897992.1	cyclin-dependent kinase 18
 XP_020898046.1	uncharacterized protein LOC110236835
 XP_020898061.1	protein lin-41
 XP_020898074.1	uncharacterized protein LOC110236858
+XP_020898113.1	caspase-3
 XP_020898147.2	NACHT domain- and WD repeat-containing protein 1, partial
 XP_020898149.1	leucine-rich repeat serine/threonine-protein kinase 2
 XP_020898230.1	receptor-type tyrosine-protein kinase FLT3, partial
@@ -13685,6 +13937,9 @@ XP_020899651.1	cyclin-dependent kinase 2
 XP_020899654.1	bone morphogenetic protein receptor type-2
 XP_020899853.2	BDNF/NT-3 growth factors receptor
 XP_020899875.1	dual specificity mitogen-activated protein kinase kinase 4
+XP_020899952.1	uncharacterized protein LOC110238607 isoform X1
+XP_020899953.1	uncharacterized protein LOC110238607 isoform X2
+XP_020899954.1	uncharacterized protein LOC110238608
 XP_020899977.1	TNF receptor-associated factor 5 isoform X1
 XP_020900010.1	serine/threonine-protein kinase PRP4 homolog
 XP_020900164.1	MAPK/MAK/MRK overlapping kinase
@@ -13720,6 +13975,7 @@ XP_020901533.1	cyclin-dependent kinase 20
 XP_020901576.1	E3 ubiquitin-protein ligase AMFR
 XP_020901614.1	serine/threonine-protein kinase PLK1
 XP_020901670.1	angiopoietin-1 receptor
+XP_020901728.1	uncharacterized protein LOC110240272
 XP_020901899.1	B-cell lymphoma 3 protein
 XP_020901904.1	insulin-like peptide receptor
 XP_020901906.1	tyrosine-protein kinase receptor torso isoform X2
@@ -13741,6 +13997,7 @@ XP_020902264.1	cyclin-dependent kinase 8 isoform X2
 XP_020902267.1	serine/threonine-protein kinase Nek7
 XP_020902277.1	tripartite motif containing 13-like
 XP_020902279.2	E3 ubiquitin-protein ligase TRIM33
+XP_020902336.1	uncharacterized protein LOC110240863
 XP_020902351.1	serine/threonine-protein kinase SIK2 isoform X1
 XP_020902352.1	serine/threonine-protein kinase SIK2 isoform X2
 XP_020902353.1	serine/threonine-protein kinase SIK2 isoform X3
@@ -13815,6 +14072,7 @@ XP_020904620.2	uncharacterized protein LOC110242916
 XP_020904635.1	mitogen-activated protein kinase mpk-1
 XP_020904836.1	cyclin-dependent kinase 7
 XP_020904941.1	tumor necrosis factor receptor superfamily member 16
+XP_020905061.1	caspase-3
 XP_020905084.1	beta-adrenergic receptor kinase 2 isoform X1
 XP_020905085.1	beta-adrenergic receptor kinase 2 isoform X2
 XP_020905188.1	tripartite motif-containing protein 45-like
@@ -13980,6 +14238,8 @@ XP_020911913.1	kalirin isoform X4
 XP_020911959.1	tyrosine-protein kinase ZAP-70
 XP_020911976.1	probable serine/threonine-protein kinase DDB_G0271538
 XP_020912052.1	uncharacterized protein LOC110249811
+XP_020912109.1	uncharacterized protein LOC110249861
+XP_020912125.1	uncharacterized protein LOC110249882
 XP_020912170.1	fibroblast growth factor receptor
 XP_020912174.1	mitogen-activated protein kinase kinase kinase 7
 XP_020912177.1	NACHT, LRR and PYD domains-containing protein 14, partial
@@ -14013,7 +14273,10 @@ XP_020913021.1	serine/threonine-protein kinase pim-2
 XP_020913029.1	cyclin-dependent-like kinase 5
 XP_020913072.1	serine/threonine-protein kinase 17A isoform X1
 XP_020913073.1	serine/threonine-protein kinase 17A isoform X2
+XP_020913131.1	uncharacterized protein LOC110250828
+XP_020913132.1	uncharacterized protein LOC110250829
 XP_020913133.2	uncharacterized protein LOC110250831
+XP_020913135.1	E3 ubiquitin-protein ligase MIB1, partial
 XP_020913136.1	LOW QUALITY PROTEIN: calcium-independent protein kinase C-like
 XP_020913163.1	probable serine/threonine-protein kinase DDB_G0277165
 XP_020913178.1	E3 ubiquitin-protein ligase RNF34
@@ -14046,6 +14309,7 @@ XP_020914272.1	testis-specific serine/threonine-protein kinase 1
 XP_020914302.1	NACHT, LRR and PYD domains-containing protein 3 isoform X1
 XP_020914303.1	casein kinase I
 XP_020914350.2	serine/threonine-protein kinase ULK3
+XP_020914391.1	uncharacterized protein LOC110251980
 XP_020914476.1	leucine-rich repeat serine/threonine-protein kinase 1
 XP_020914523.1	ephrin type-B receptor 2 isoform X1
 XP_020914546.1	ephrin receptor 1
@@ -14066,6 +14330,7 @@ XP_020915022.1	uncharacterized protein LOC110252540 isoform X4
 XP_020915085.1	serine/threonine kinase-like domain-containing protein STKLD1
 XP_020915154.1	ribosomal protein S6 kinase delta-1
 XP_020915162.1	calcium/calmodulin-dependent protein kinase type 1
+XP_020915302.1	volume-regulated anion channel subunit LRRC8A
 XP_020915312.1	receptor-like serine/threonine-protein kinase SD1-6
 XP_020915330.2	uncharacterized protein LOC110252819 isoform X2
 XP_020915355.1	probable myosin light chain kinase DDB_G0271550 isoform X1
@@ -14107,6 +14372,7 @@ XP_020916409.1	serine/threonine-protein kinase/endoribonuclease IRE1 isoform X2
 XP_020916547.1	mitogen-activated protein kinase kinase kinase 3
 XP_020916591.1	serine/threonine-protein kinase PAK 5
 XP_020916608.1	NACHT domain- and WD repeat-containing protein 1
+XP_020916610.1	E3 ubiquitin-protein ligase MIB1 isoform X1
 XP_020916676.1	calcium/calmodulin-dependent protein kinase kinase 1 isoform X1
 XP_020916677.1	calcium/calmodulin-dependent protein kinase kinase 1 isoform X2
 XP_020916678.1	calcium/calmodulin-dependent protein kinase kinase 2 isoform X3
@@ -14150,6 +14416,7 @@ XP_020917728.1	maternal embryonic leucine zipper kinase isoform X2
 XP_020917757.2	uncharacterized protein LOC110255033
 XP_020917795.1	NACHT, LRR and PYD domains-containing protein 4
 XP_020917840.1	mitogen-activated protein kinase kinase kinase 1
+XP_022777426.1	caspase-3-like
 XP_022777430.1	tyrosine kinase receptor Cad96Ca-like
 XP_022777434.1	uncharacterized protein LOC111318831
 XP_022777458.1	uncharacterized protein LOC111318857
@@ -14379,6 +14646,12 @@ XP_022783811.1	uncharacterized protein LOC111324501
 XP_022783821.1	E3 ubiquitin-protein ligase rnf213-alpha-like
 XP_022783828.1	uncharacterized protein LOC111324516
 XP_022783849.1	protein NLRC5-like
+XP_022783872.1	uncharacterized protein LOC111324550 isoform X1
+XP_022783873.1	uncharacterized protein LOC111324550 isoform X2
+XP_022783874.1	uncharacterized protein LOC111324550 isoform X3
+XP_022783875.1	serine/arginine repetitive matrix protein 2-like isoform X4
+XP_022783876.1	uncharacterized protein LOC111324550 isoform X5
+XP_022783878.1	uncharacterized protein LOC111324550 isoform X6
 XP_022784078.1	tyrosine-protein kinase Fer-like
 XP_022784128.1	dual specificity mitogen-activated protein kinase kinase 6-like
 XP_022784199.1	casein kinase I-like
@@ -14386,7 +14659,15 @@ XP_022784305.1	TNF receptor-associated factor 4-like
 XP_022784318.1	uncharacterized protein LOC111324921
 XP_022784376.1	TNF receptor-associated factor 2-like isoform X1
 XP_022784377.1	TNF receptor-associated factor 2-like isoform X2
+XP_022784432.1	caspase-3-like
+XP_022784433.1	caspase-3-like isoform X1
+XP_022784434.1	caspase-3-like isoform X2
+XP_022784435.1	caspase-3-like isoform X3
 XP_022784454.1	serine/threonine-protein kinase TBK1-like
+XP_022784458.1	caspase-3-like
+XP_022784494.1	uncharacterized protein LOC111325054 isoform X1
+XP_022784495.1	uncharacterized protein LOC111325054 isoform X2
+XP_022784497.1	uncharacterized protein LOC111325054 isoform X3
 XP_022784543.1	serine/threonine-protein kinase chk-2-like isoform X2
 XP_022784557.1	uncharacterized protein LOC111325092
 XP_022784669.1	nucleotide-binding oligomerization domain-containing protein 1-like
@@ -14490,6 +14771,8 @@ XP_022786933.1	uncharacterized protein LOC111327093
 XP_022786977.1	nucleotide-binding oligomerization domain-containing protein 1-like
 XP_022787070.1	serine/threonine-protein kinase NIM1-like
 XP_022787075.1	E3 ubiquitin-protein ligase TRIM71-like
+XP_022787091.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like
+XP_022787098.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like
 XP_022787109.1	uncharacterized protein LOC111327244
 XP_022787113.1	uncharacterized protein LOC111327249
 XP_022787144.1	uncharacterized protein LOC111327268 isoform X1
@@ -14693,6 +14976,8 @@ XP_022791957.1	STE20-like serine/threonine-protein kinase
 XP_022792010.1	serine/threonine-protein kinase STY46-like
 XP_022792074.1	LIM domain kinase 1-like isoform X1
 XP_022792076.1	LIM domain kinase 1-like isoform X2
+XP_022792111.1	caspase-3-like
+XP_022792115.1	caspase-3-like
 XP_022792129.1	mitogen-activated protein kinase 7-like
 XP_022792264.1	dual serine/threonine and tyrosine protein kinase-like
 XP_022792293.1	probable serine/threonine-protein kinase DDB_G0267514
@@ -14746,6 +15031,7 @@ XP_022793486.1	tumor necrosis factor receptor superfamily member 16-like
 XP_022793493.1	uncharacterized protein LOC111332429
 XP_022793552.1	ankyrin repeat domain-containing protein 30B-like
 XP_022793596.1	serine/threonine-protein kinase PAK 3-like
+XP_022793628.1	uncharacterized protein LOC111332535
 XP_022793667.1	fibroblast growth factor receptor 3-like isoform X1
 XP_022793668.1	fibroblast growth factor receptor 3-like isoform X2
 XP_022793669.1	myoblast growth factor receptor egl-15-like isoform X3
@@ -15349,6 +15635,7 @@ XP_022806249.1	NACHT, LRR and PYD domains-containing protein 12-like
 XP_022806272.1	receptor-like tyrosine-protein kinase kin-16
 XP_022806393.1	RING finger and transmembrane domain-containing protein 2-like
 XP_022806407.1	ephrin type-B receptor 1-B-like
+XP_022806464.1	LOW QUALITY PROTEIN: caspase-7-like
 XP_022806512.1	probable ATP-dependent RNA helicase DDX58
 XP_022806513.1	probable ATP-dependent RNA helicase DHX58 isoform X1
 XP_022806514.1	probable ATP-dependent RNA helicase DHX58 isoform X2
@@ -15380,6 +15667,9 @@ XP_022806861.1	uncharacterized protein LOC111343925 isoform X2
 XP_022806862.1	uncharacterized protein LOC111343926
 XP_022806871.1	uncharacterized protein LOC111343935, partial
 XP_022806872.1	uncharacterized protein LOC111343936
+XP_022806885.1	uncharacterized protein LOC111343949 isoform X1
+XP_022806886.1	uncharacterized protein LOC111343949 isoform X2
+XP_022806887.1	uncharacterized protein LOC111343949 isoform X3
 XP_022806889.1	uncharacterized protein LOC111343950
 XP_022806967.1	fibroblast growth factor receptor 3-like
 XP_022806969.1	uncharacterized protein LOC111344030
@@ -15462,6 +15752,7 @@ XP_022807987.1	hemicentin-1-like
 XP_022807999.1	ribosomal protein S6 kinase beta-1-like isoform X1
 XP_022808003.1	ribosomal protein S6 kinase beta-1-like isoform X2
 XP_022808014.1	ribosomal protein S6 kinase beta-1-like isoform X3
+XP_022808070.1	caspase-3-like
 XP_022808085.1	dual specificity testis-specific protein kinase 2-like
 XP_022808094.1	tyrosine kinase receptor Cad96Ca-like isoform X1
 XP_022808095.1	tyrosine kinase receptor Cad96Ca-like isoform X2
@@ -15474,6 +15765,7 @@ XP_022808179.1	protein kinase byr2-like
 XP_022808202.1	tyrosine kinase receptor Cad96Ca-like
 XP_022808215.1	hemicentin-1-like isoform X1
 XP_022808217.1	nucleotide-binding oligomerization domain-containing protein 2-like
+XP_022808241.1	uncharacterized protein LOC111345226 isoform X3
 XP_022808324.1	uncharacterized protein LOC111345311 isoform X1
 XP_022808327.1	uncharacterized protein LOC111345311 isoform X2
 XP_022808328.1	uncharacterized protein LOC111345312
@@ -15686,6 +15978,8 @@ XP_024309682.1	serine/threonine-protein kinase DCLK2 isoform X5
 XP_024309683.1	serine/threonine-protein kinase DCLK2 isoform X6
 XP_024309837.1	nuclear factor NF-kappa-B p105 subunit isoform X2
 XP_024309968.1	tyrosine-protein kinase TXK isoform X1
+XP_027035647.1	putative inactive caspase B
+XP_027035648.1	caspase-7-like
 XP_027035694.1	ribosomal protein S6 kinase delta-1-like
 XP_027035709.1	uncharacterized protein LOC113664311, partial
 XP_027035711.1	NLR family CARD domain-containing protein 4-like
@@ -15820,6 +16114,7 @@ XP_027038907.1	proto-oncogene tyrosine-protein kinase receptor Ret-like
 XP_027038909.1	tyrosine-protein kinase receptor Tie-1-like
 XP_027038924.1	uncharacterized protein LOC113667313
 XP_027038937.1	cubilin-like
+XP_027038951.1	uncharacterized protein LOC113667335 isoform X2
 XP_027038961.1	uncharacterized protein LOC113667347
 XP_027039135.1	EKC/KEOPS complex subunit TP53RK-like
 XP_027039155.1	casein kinase II subunit alpha-like
@@ -15922,6 +16217,7 @@ XP_027041717.1	serine/threonine-protein kinase Nek2-like
 XP_027041805.1	NACHT, LRR and PYD domains-containing protein 12-like isoform X1
 XP_027041806.1	NACHT, LRR and PYD domains-containing protein 12-like isoform X2
 XP_027041810.1	cyclin-dependent kinase 6-like
+XP_027041822.1	uncharacterized protein LOC113669936
 XP_027041833.1	tumor necrosis factor receptor superfamily member 16-like
 XP_027041984.1	uncharacterized protein LOC113670094, partial
 XP_027042055.1	serine/threonine-protein kinase tousled-like 2
@@ -16153,6 +16449,8 @@ XP_027047936.1	inactive tyrosine-protein kinase transmembrane receptor ROR1-like
 XP_027047948.1	tyrosine-protein kinase transmembrane receptor Ror-like
 XP_027048039.1	protein NLRC3-like
 XP_027048050.1	uncharacterized protein LOC113675654, partial
+XP_027048064.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like
+XP_027048078.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog
 XP_027048108.1	mitogen-activated protein kinase 6-like
 XP_027048219.1	caspase-3-like
 XP_027048220.1	E3 ubiquitin-protein ligase MIB2-like
@@ -16191,6 +16489,8 @@ XP_027049113.1	E3 ubiquitin-protein ligase RNF170-like
 XP_027049168.1	mitogen-activated protein kinase 7-like
 XP_027049193.1	LIM domain kinase 1-like isoform X1
 XP_027049194.1	LIM domain kinase 1-like isoform X2
+XP_027049212.1	caspase-3-like
+XP_027049213.1	caspase-3-like
 XP_027049266.1	uncharacterized protein LOC113676771 isoform X1
 XP_027049267.1	uncharacterized protein LOC113676771 isoform X2
 XP_027049268.1	uncharacterized protein LOC113676771 isoform X3
@@ -16282,6 +16582,7 @@ XP_027051862.1	uncharacterized protein LOC113679112 isoform X2
 XP_027051865.1	death-associated protein kinase 2-like isoform X1
 XP_027051866.1	death-associated protein kinase 2-like isoform X2
 XP_027051891.1	mitogen-activated protein kinase kinase kinase 7-like
+XP_027051996.1	caspase-3-like
 XP_027052038.1	tyrosine-protein kinase receptor old-1-like
 XP_027052039.1	fibroblast growth factor receptor-like, partial
 XP_027052056.1	atrial natriuretic peptide receptor 1-like
@@ -16401,6 +16702,9 @@ XP_027055174.1	serine/threonine-protein kinase Nek7-like
 XP_027055176.1	serine/threonine-protein kinase D3-like isoform X1
 XP_027055177.1	serine/threonine-protein kinase D3-like isoform X2
 XP_027055178.1	serine/threonine-protein kinase D1-like isoform X3
+XP_027055203.1	caspase-3-like, partial
+XP_027055204.1	caspase-3-like isoform X1
+XP_027055205.1	caspase-3-like isoform X2
 XP_027055213.1	dual specificity tyrosine-phosphorylation-regulated kinase 4-like isoform X1
 XP_027055221.1	dual specificity tyrosine-phosphorylation-regulated kinase 4-like isoform X2
 XP_027055244.1	leucine-rich repeat serine/threonine-protein kinase 1-like
@@ -16629,6 +16933,7 @@ XP_028391957.1	NACHT, LRR and PYD domains-containing protein 4E-like
 XP_028391960.1	NACHT, LRR and PYD domains-containing protein 12-like
 XP_028391964.1	NACHT, LRR and PYD domains-containing protein 3-like
 XP_028391986.1	serine/threonine-protein kinase Aurora-2-like
+XP_028391987.1	caspase-7-like
 XP_028392172.1	E3 ubiquitin-protein ligase MYLIP-like
 XP_028392237.1	NACHT, LRR and PYD domains-containing protein 3-like, partial
 XP_028392346.1	uncharacterized protein LOC114516926 isoform X1
@@ -16666,6 +16971,7 @@ XP_028393161.1	TNF receptor-associated factor 2-like
 XP_028393168.1	TNF receptor-associated factor 4-like
 XP_028393171.1	serine/threonine-protein kinase Nek10-like
 XP_028393198.1	probable CTD kinase subunit alpha homolog
+XP_028393215.1	volume-regulated anion channel subunit LRRC8E-like
 XP_028393216.1	TNF receptor-associated factor 3-like, partial
 XP_028393236.1	serine/threonine-protein kinase Nek3-like
 XP_028393262.1	TNF receptor-associated factor 3-like isoform X1
@@ -16676,6 +16982,7 @@ XP_028393278.1	FAS-associated death domain protein-like
 XP_028393379.1	TNF receptor-associated factor 3-like
 XP_028393404.1	cyclin-dependent kinase-like 4 isoform X1
 XP_028393405.1	cyclin-dependent kinase-like 4 isoform X2
+XP_028393449.1	uncharacterized protein LOC114517824
 XP_028393451.1	TNF receptor-associated factor 4-like
 XP_028393471.1	myosin-IIIb-like isoform X1
 XP_028393472.1	myosin-IIIb-like isoform X2
@@ -16793,7 +17100,9 @@ XP_028395659.1	uncharacterized protein LOC114519688 isoform X2
 XP_028395670.1	serine/threonine-protein kinase DCLK1-like
 XP_028395677.1	dual serine/threonine and tyrosine protein kinase-like
 XP_028395678.1	uncharacterized protein LOC114519706
+XP_028395730.1	caspase-3-like
 XP_028395749.1	insulin-like growth factor 1 receptor
+XP_028395793.1	caspase-3-like
 XP_028395813.1	dual serine/threonine and tyrosine protein kinase-like
 XP_028395841.1	serine/threonine-protein kinase 36-like
 XP_028395924.1	inactive tyrosine-protein kinase 7-like isoform X1
@@ -16865,6 +17174,7 @@ XP_028397942.1	RING finger protein 141-like isoform X1
 XP_028397943.1	RING finger protein 141-like isoform X2
 XP_028398053.1	serine/threonine-protein kinase WNK3-like
 XP_028398116.1	protein kinase C delta type-like
+XP_028398125.1	caspase-3-like
 XP_028398140.1	SRSF protein kinase 3-like
 XP_028398175.1	calcium/calmodulin-dependent protein kinase type 1D-like isoform X1
 XP_028398176.1	calcium/calmodulin-dependent protein kinase type 1D-like isoform X2
@@ -16893,6 +17203,10 @@ XP_028398968.1	cyclin-dependent kinase 7-like
 XP_028398973.1	uncharacterized protein LOC114522483 isoform X1
 XP_028398974.1	uncharacterized protein LOC114522483 isoform X2
 XP_028399057.1	eIF-2-alpha kinase GCN2-like
+XP_028399095.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog isoform X1
+XP_028399097.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog isoform X2
+XP_028399098.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog isoform X3
+XP_028399099.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like
 XP_028399128.1	uncharacterized protein LOC114522594
 XP_028399153.1	uncharacterized protein LOC114522618
 XP_028399203.1	uncharacterized protein LOC114522665
@@ -16951,6 +17265,7 @@ XP_028400655.1	serine/threonine-protein kinase STY8-like
 XP_028400657.1	uncharacterized protein LOC114523822
 XP_028400667.1	probable serine/threonine-protein kinase DDB_G0271682
 XP_028400668.1	LOW QUALITY PROTEIN: golgin subfamily A member 6-like protein 7
+XP_028400678.1	caspase-7-like
 XP_028400734.1	ribosomal protein S6 kinase beta-1-like
 XP_028400783.1	dual serine/threonine and tyrosine protein kinase-like
 XP_028400784.1	uncharacterized protein LOC114523921
@@ -16989,6 +17304,7 @@ XP_028401025.1	LOW QUALITY PROTEIN: uncharacterized protein LOC114524107
 XP_028401092.1	dual specificity protein kinase zakA-like
 XP_028401197.1	proto-oncogene tyrosine-protein kinase receptor Ret-like
 XP_028401222.1	mast/stem cell growth factor receptor Kit-like
+XP_028401254.1	caspase-3-like
 XP_028401258.1	serine/threonine-protein kinase PAK 3-like isoform X1
 XP_028401259.1	serine/threonine-protein kinase PAK 3-like isoform X2
 XP_028401267.1	tyrosine-protein kinase HTK16-like
@@ -17158,8 +17474,13 @@ XP_028406642.1	serine/threonine-protein kinase/endoribonuclease IRE1b-like
 XP_028406702.1	bifunctional apoptosis regulator-like
 XP_028406855.1	leucine-rich repeat serine/threonine-protein kinase 1-like
 XP_028406966.1	uncharacterized protein LOC114529381
+XP_028406998.1	caspase-3-like
 XP_028407000.1	serine/threonine-protein kinase ATG1-like
 XP_028407006.1	serine/threonine-protein kinase/endoribonuclease IRE1-like
+XP_028407017.1	caspase-3-like isoform X1
+XP_028407019.1	caspase-3-like isoform X2
+XP_028407020.1	caspase-3-like isoform X3
+XP_028407021.1	caspase-3-like isoform X4
 XP_028407023.1	striated muscle preferentially expressed protein kinase-like
 XP_028407043.1	fibroblast growth factor receptor 4-like isoform X1
 XP_028407050.1	fibroblast growth factor receptor 4-like isoform X2
@@ -17210,6 +17531,7 @@ XP_028408566.1	mitogen-activated protein kinase kinase kinase 1-like
 XP_028408664.1	dual specificity testis-specific protein kinase 1-like
 XP_028408704.1	uncharacterized protein LOC114531264
 XP_028408719.1	serine/threonine-protein phosphatase 6 regulatory ankyrin repeat subunit A-like
+XP_028408733.1	uncharacterized protein LOC114531300
 XP_028408746.1	apoptotic protease-activating factor 1-like isoform X1
 XP_028408780.1	uncharacterized protein LOC114531345
 XP_028408782.1	tyrosine-protein kinase JAK3-like isoform X1
@@ -17271,6 +17593,8 @@ XP_028410140.1	uncharacterized protein LOC114532758
 XP_028410269.1	calcium/calmodulin-dependent protein kinase type II alpha chain-like isoform X3
 XP_028410324.1	uncharacterized protein LOC114532937
 XP_028410337.1	uncharacterized protein LOC114532947
+XP_028410344.1	caspase-3-like
+XP_028410346.1	caspase-3-like
 XP_028410348.1	uncharacterized protein LOC114532959
 XP_028410351.1	uncharacterized protein LOC114532965
 XP_028410367.1	probable serine/threonine-protein kinase SIS8
@@ -17287,6 +17611,7 @@ XP_028410653.1	uncharacterized protein LOC114533341
 XP_028410675.1	probable tyrosine-protein kinase DDB_G0283397
 XP_028410743.1	tyrosine kinase receptor Cad96Ca-like isoform X1
 XP_028410744.1	tyrosine kinase receptor Cad96Ca-like isoform X2
+XP_028410766.1	caspase-9-like
 XP_028410834.1	mitogen-activated protein kinase 14-like
 XP_028410836.1	mitogen-activated protein kinase 14-like
 XP_028410870.1	serine/threonine-protein kinase TBK1-like
@@ -17321,11 +17646,13 @@ XP_028411554.1	uncharacterized protein LOC114534200
 XP_028411563.1	uncharacterized protein LOC114534205
 XP_028411564.1	uncharacterized protein LOC114534206
 XP_028411567.1	uncharacterized protein LOC114534209
+XP_028411570.1	caspase-3-like
 XP_028411584.1	tyrosine-protein kinase receptor Tie-1-like
 XP_028411639.1	TNF receptor-associated factor 3-like
 XP_028411641.1	TNF receptor-associated factor 3-like
 XP_028411642.1	TNF receptor-associated factor 3-like isoform X1
 XP_028411643.1	TNF receptor-associated factor 5-like isoform X2
+XP_028411685.1	caspase-7-like
 XP_028411721.1	calcium/calmodulin-dependent protein kinase type IV-like
 XP_028411768.1	uncharacterized protein LOC114534512
 XP_028411798.1	dual specificity mitogen-activated protein kinase kinase 1-like
@@ -17430,6 +17757,10 @@ XP_028414260.1	serine/threonine kinase SAD-1-like isoform X2
 XP_028414354.1	uncharacterized protein LOC114537513 isoform X1
 XP_028414355.1	uncharacterized protein LOC114537513 isoform X2
 XP_028414356.1	serine/threonine-protein kinase/endoribonuclease IRE1-like isoform X3
+XP_028414454.1	caspase-3-like
+XP_028414455.1	caspase-7-like isoform X1
+XP_028414456.1	caspase-7-like isoform X2
+XP_028414458.1	caspase-7-like
 XP_028414684.1	nuclear factor NF-kappa-B p105 subunit-like
 XP_028414749.1	serine/threonine-protein phosphatase 6 regulatory ankyrin repeat subunit A-like
 XP_028414761.1	uncharacterized protein LOC114537851
@@ -17477,6 +17808,7 @@ XP_028415718.1	serine/threonine-protein kinase pim-2-like
 XP_028415720.1	LOW QUALITY PROTEIN: serine/threonine-protein kinase dyf-5-like
 XP_028415788.1	ankyrin-3-like
 XP_028415808.1	uncharacterized protein LOC114539382
+XP_028415813.1	caspase-8-like
 XP_028415818.1	uncharacterized protein LOC114539391
 XP_028415820.1	insulin receptor-related protein-like
 XP_028415832.1	probable serine/threonine-protein kinase ireA
@@ -17499,6 +17831,8 @@ XP_028416172.1	proto-oncogene tyrosine-protein kinase receptor Ret-like
 XP_028416183.1	fibroblast growth factor receptor 1-like
 XP_028416195.1	2-5A-dependent ribonuclease-like
 XP_028416228.1	serine/threonine-protein phosphatase 6 regulatory ankyrin repeat subunit B-like
+XP_028416246.1	caspase-7-like isoform X1
+XP_028416249.1	caspase-7-like isoform X2
 XP_028416259.1	protein NLRC5-like
 XP_028416278.1	serine/threonine-protein phosphatase 6 regulatory ankyrin repeat subunit A-like
 XP_028416312.1	fibroblast growth factor receptor 2-like
@@ -17542,6 +17876,7 @@ XP_028417235.1	serine/threonine-protein kinase dst4-like, partial
 XP_028417257.1	probable serine/threonine-protein kinase fhkE
 XP_028417296.1	uncharacterized protein LOC114541695
 XP_028417320.1	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+XP_028417351.1	caspase-9-like
 XP_028417368.1	serine/threonine-protein kinase STY46-like
 XP_028417374.1	TNF receptor-associated factor 3-like isoform X1
 XP_028417378.1	TNF receptor-associated factor 3-like isoform X2
@@ -17609,6 +17944,7 @@ XP_028512611.1	TNF receptor-associated factor 6 isoform X1
 XP_028512613.1	TNF receptor-associated factor 1-like
 XP_028512614.1	TNF receptor-associated factor 6
 XP_028512673.1	uncharacterized protein LOC110231741
+XP_028512718.1	caspase-1-like
 XP_028512743.1	fibroblast growth factor receptor 2
 XP_028512770.1	NACHT, LRR and PYD domains-containing protein 5 isoform X2
 XP_028512796.1	NACHT, LRR and PYD domains-containing protein 3-like
@@ -17616,6 +17952,7 @@ XP_028512797.1	NACHT, LRR and PYD domains-containing protein 3-like
 XP_028512859.1	titin
 XP_028512861.1	death-associated protein kinase 3
 XP_028512962.1	ribosomal protein S6 kinase beta-1
+XP_028513116.1	uncharacterized protein LOC110233103 isoform X2
 XP_028513121.1	tyrosine-protein kinase receptor Tie-1
 XP_028513124.1	fibroblast growth factor receptor isoform X1
 XP_028513125.1	fibroblast growth factor receptor isoform X2
@@ -17646,7 +17983,9 @@ XP_028514188.1	mitogen-activated protein kinase 14
 XP_028514201.1	SRSF protein kinase 1
 XP_028514205.1	inactive tyrosine-protein kinase transmembrane receptor ROR1 isoform X1
 XP_028514206.1	inactive tyrosine-protein kinase transmembrane receptor ROR1 isoform X2
+XP_028514208.1	caspase-6-like
 XP_028514216.1	uncharacterized protein LOC110236874, partial
+XP_028514265.1	uncharacterized protein LOC110236563 isoform X1
 XP_028514309.1	uncharacterized protein LOC110236552
 XP_028514330.1	serine/threonine-protein kinase pim-2
 XP_028514362.1	protein kinase C iota type isoform X1
@@ -17747,6 +18086,8 @@ XP_028517234.1	protein NLRC5-like
 XP_028517240.1	NACHT, LRR and PYD domains-containing protein 14
 XP_028517245.1	inactive tyrosine-protein kinase transmembrane receptor ROR1-like
 XP_028517274.1	uncharacterized protein LOC114575849, partial
+XP_028517321.1	uncharacterized protein LOC110247107 isoform X1
+XP_028517322.1	caspase-3 isoform X2
 XP_028517360.1	tripartite motif-containing 13
 XP_028517438.1	kinase suppressor of Ras 1 isoform X1
 XP_028517440.1	kinase suppressor of Ras 1 isoform X3
@@ -17825,6 +18166,8 @@ XP_028519260.1	cell wall protein DAN4 isoform X3
 XP_028519261.1	uncharacterized protein LOC110253388 isoform X4
 XP_028519262.1	cell wall protein DAN4 isoform X5
 XP_028519263.1	cell wall protein DAN4 isoform X8
+XP_028519291.1	LOW QUALITY PROTEIN: mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog, partial
+XP_028519292.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1
 XP_028519301.1	death-associated protein kinase 2 isoform X2
 XP_028519458.1	peroxisome biogenesis factor 10
 XP_028519508.1	uncharacterized protein LOC110254088
@@ -17832,6 +18175,7 @@ XP_028519520.1	protein-tyrosine kinase 2-beta isoform X4
 XP_028519533.1	atrial natriuretic peptide receptor 2
 XP_028519600.1	tumor necrosis factor receptor superfamily member 16 isoform X2
 XP_028519617.1	TNF receptor-associated factor 6
+XP_028519618.1	volume-regulated anion channel subunit LRRC8A-like
 XP_028519633.1	uncharacterized protein LOC110254502 isoform X2
 XP_028519749.1	dual specificity protein kinase Ttk, partial
 XP_028519750.1	E3 ubiquitin-protein ligase COP1
@@ -18097,6 +18441,7 @@ XP_029183745.1	fibroblast growth factor receptor 3-like, partial
 XP_029183754.1	uncharacterized protein LOC114951793
 XP_029183756.1	uncharacterized protein PF11_0207-like
 XP_029183793.1	uncharacterized protein LOC114951853, partial
+XP_029183807.1	caspase-3-like
 XP_029183834.1	NLR family CARD domain-containing protein 3-like
 XP_029183834.2	NLR family CARD domain-containing protein 3-like
 XP_029183841.1	LOW QUALITY PROTEIN: uncharacterized protein LOC114951914
@@ -18537,8 +18882,10 @@ XP_029191246.1	mitotic checkpoint serine/threonine-protein kinase BUB1-like
 XP_029191246.2	mitotic checkpoint serine/threonine-protein kinase BUB1-like
 XP_029191261.1	probable serine/threonine-protein kinase PBL8
 XP_029191262.1	probable serine/threonine-protein kinase PBL28
+XP_029191309.1	caspase-3-like isoform X1
 XP_029191315.1	rho-associated protein kinase let-502-like
 XP_029191315.2	rho-associated protein kinase let-502-like
+XP_029191317.1	caspase-3-like isoform X2
 XP_029191320.1	uncharacterized protein LOC114957912 isoform X1
 XP_029191320.2	uncharacterized protein LOC114957912 isoform X2
 XP_029191321.1	uncharacterized protein LOC114957912 isoform X2
@@ -18673,6 +19020,12 @@ XP_029193983.1	ephrin type-A receptor 3-like isoform X1
 XP_029193984.1	ephrin type-A receptor 3-like isoform X2
 XP_029194081.1	caspase-3-like
 XP_029194081.2	caspase-3-like
+XP_029194147.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog isoform X1
+XP_029194147.2	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog isoform X1
+XP_029194149.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog isoform X2
+XP_029194149.2	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog isoform X2
+XP_029194150.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like
+XP_029194150.2	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like
 XP_029194168.1	E3 ubiquitin-protein ligase TRIM71-like
 XP_029194168.2	E3 ubiquitin-protein ligase TRIM71-like
 XP_029194206.1	LON peptidase N-terminal domain and RING finger protein 2-like
@@ -18701,6 +19054,7 @@ XP_029194631.1	caspase-3-like isoform X3
 XP_029194631.2	caspase-3-like isoform X5
 XP_029194676.1	LOW QUALITY PROTEIN: serine/threonine-protein kinase greatwall-like
 XP_029194676.2	serine/threonine-protein kinase greatwall-like
+XP_029194694.1	caspase-8-like
 XP_029194748.1	uncharacterized protein LOC114960502
 XP_029194749.1	uncharacterized protein LOC114960503
 XP_029194750.1	LOW QUALITY PROTEIN: uncharacterized protein LOC114960504
@@ -18732,6 +19086,8 @@ XP_029195078.1	uncharacterized protein LOC114960803 isoform X1
 XP_029195079.1	uncharacterized protein LOC114960803 isoform X2
 XP_029195110.1	MAP/microtubule affinity-regulating kinase 4-like
 XP_029195110.2	MAP/microtubule affinity-regulating kinase 4-like
+XP_029195131.1	caspase-3-like isoform X1
+XP_029195139.1	caspase-3-like isoform X2
 XP_029195317.1	angiopoietin-1 receptor-like
 XP_029195357.1	tyrosine-protein kinase receptor Tie-1-like
 XP_029195387.1	MAPK/MAK/MRK overlapping kinase-like
@@ -18814,6 +19170,7 @@ XP_029196609.1	caspase-3-like isoform X2
 XP_029196613.1	caspase-2-like isoform X1
 XP_029196614.1	caspase-2-like isoform X2
 XP_029196620.1	caspase-2-like
+XP_029196641.1	caspase-1-like
 XP_029196818.1	mitogen-activated protein kinase kinase kinase 7-like isoform X2
 XP_029196821.1	nucleotide-binding oligomerization domain-containing protein 1-like
 XP_029196823.1	protein kinase C iota type-like
@@ -18988,6 +19345,7 @@ XP_029200250.2	myeloid differentiation primary response protein MyD88-like isofo
 XP_029200251.1	myeloid differentiation primary response protein MyD88-like isoform X2
 XP_029200251.2	myeloid differentiation primary response protein MyD88-like isoform X2
 XP_029200266.1	serine/threonine-protein kinase pim-1-like
+XP_029200267.1	uncharacterized protein LOC114964913
 XP_029200276.2	superoxide dismutase [Mn], mitochondrial-like
 XP_029200409.1	LOW QUALITY PROTEIN: serine/threonine-protein kinase 33-like
 XP_029200485.1	EKC/KEOPS complex subunit TP53RK-like
@@ -19018,6 +19376,18 @@ XP_029201029.1	NLR family CARD domain-containing protein 3-like
 XP_029201035.1	uncharacterized protein LOC114965503, partial
 XP_029201117.1	tyrosine kinase receptor Cad96Ca-like
 XP_029201321.1	cyclin-dependent kinase 6-like
+XP_029201331.1	uncharacterized protein LOC114965773
+XP_029201332.1	uncharacterized protein LOC114965774
+XP_029201332.2	uncharacterized protein LOC114965774
+XP_029201333.1	uncharacterized protein LOC114965776 isoform X1
+XP_029201334.1	uncharacterized protein LOC114965776 isoform X2
+XP_029201335.1	uncharacterized protein LOC114965776 isoform X3
+XP_029201336.1	uncharacterized protein LOC114965776 isoform X4
+XP_029201337.1	uncharacterized protein LOC114965776 isoform X5
+XP_029201338.1	uncharacterized protein LOC114965776 isoform X6
+XP_029201339.1	uncharacterized protein LOC114965778 isoform X1
+XP_029201343.1	uncharacterized protein LOC114965778 isoform X2
+XP_029201344.1	uncharacterized protein LOC114965779
 XP_029201498.1	mitogen-activated protein kinase 14-like
 XP_029201571.1	fibroblast growth factor receptor 1-like
 XP_029201598.1	uncharacterized protein LOC114966039
@@ -19028,6 +19398,8 @@ XP_029201604.1	serine/threonine-protein kinase TBK1-like isoform X2
 XP_029201604.2	serine/threonine-protein kinase TBK1-like isoform X2
 XP_029201605.1	serine/threonine-protein kinase TBK1-like isoform X3
 XP_029201605.2	serine/threonine-protein kinase TBK1-like isoform X3
+XP_029201651.1	caspase-3-like
+XP_029201651.2	caspase-3-like isoform X1
 XP_029201722.1	serine/threonine-protein kinase PLK4-like
 XP_029201722.2	serine/threonine-protein kinase PLK4-like
 XP_029201746.1	serine/threonine-protein kinase 3-like isoform X1
@@ -19533,6 +19905,8 @@ XP_029209366.1	uncharacterized protein LOC114973111 isoform X1
 XP_029209367.1	uncharacterized protein LOC114973111 isoform X2
 XP_029209370.1	uncharacterized protein LOC114973111 isoform X3
 XP_029209371.1	uncharacterized protein LOC114973113
+XP_029209375.1	caspase-3-like
+XP_029209378.1	LOW QUALITY PROTEIN: volume-regulated anion channel subunit LRRC8A-like
 XP_029209481.1	protein NLRC5-like
 XP_029209498.1	uncharacterized protein LOC114973267
 XP_029209507.1	protein NLRC3-like isoform X1
@@ -19616,6 +19990,7 @@ XP_029210690.2	homeodomain-interacting protein kinase 2-like
 XP_029210799.1	uncharacterized protein LOC114974795
 XP_029210808.1	uncharacterized protein LOC114974804
 XP_029210823.1	tyrosine kinase receptor Cad96Ca-like
+XP_029210824.1	uncharacterized protein LOC114974816
 XP_029210879.1	dual specificity tyrosine-phosphorylation-regulated kinase 4-like
 XP_029210916.1	tyrosine-protein kinase receptor Tie-1-like
 XP_029210929.1	nucleotide-binding oligomerization domain-containing protein 2-like
@@ -19881,6 +20256,7 @@ XP_031552033.1	serine/threonine-protein kinase STY13-like
 XP_031552046.1	serine/threonine-protein kinase H1-like
 XP_031552077.1	cyclin-dependent kinase 5 homolog, partial
 XP_031552081.1	uncharacterized protein LOC116289332
+XP_031552131.1	uncharacterized protein LOC116289374
 XP_031552170.1	calcium/calmodulin-dependent protein kinase type II delta chain-like isoform X1
 XP_031552171.1	calcium/calmodulin-dependent protein kinase type II delta chain-like isoform X2
 XP_031552173.1	calcium/calmodulin-dependent protein kinase type II alpha chain-like isoform X3
@@ -19894,6 +20270,7 @@ XP_031552393.1	uncharacterized protein LOC116289587, partial
 XP_031552444.1	uncharacterized protein LOC116289637
 XP_031552448.1	telomerase protein component 1-like
 XP_031552458.1	protein kinase 4-like
+XP_031552464.1	caspase-3-like
 XP_031552484.1	mitogen-activated protein kinase 1-like
 XP_031552498.1	E3 ubiquitin-protein ligase NRDP1-like
 XP_031552541.1	uncharacterized protein LOC116289738
@@ -19938,6 +20315,8 @@ XP_031553462.1	probable serine/threonine-protein kinase DDB_G0280717
 XP_031553520.1	RAF proto-oncogene serine/threonine-protein kinase-like
 XP_031553572.1	sequestosome-1-like
 XP_031553600.1	maternal embryonic leucine zipper kinase-like
+XP_031553672.1	cotranscriptional regulator FAM172A-like, partial
+XP_031553730.1	caspase-2-like
 XP_031553750.1	uncharacterized protein LOC116290786 isoform X1
 XP_031553753.1	guanylate cyclase 32E-like
 XP_031553758.1	mitogen-activated protein kinase 4-like
@@ -20125,8 +20504,12 @@ XP_031558438.1	tripartite motif-containing protein 2-like
 XP_031558453.1	serine/threonine-protein kinase VRK1-like
 XP_031558463.1	baculoviral IAP repeat-containing protein 6-like isoform X1
 XP_031558464.1	baculoviral IAP repeat-containing protein 6-like isoform X2
+XP_031558471.1	caspase-14-like isoform X1
+XP_031558472.1	caspase-14-like isoform X2
+XP_031558473.1	caspase-14-like isoform X3
 XP_031558556.1	uncharacterized protein LOC116294996
 XP_031558573.1	inactive tyrosine-protein kinase 7-like
+XP_031558653.1	uncharacterized protein LOC116295078
 XP_031558669.1	uncharacterized protein LOC116295097 isoform X1
 XP_031558672.1	uncharacterized protein LOC116295097 isoform X2
 XP_031558673.1	angiopoietin-1 receptor-like isoform X3
@@ -20399,6 +20782,7 @@ XP_031566534.1	B-cell lymphoma 3 protein-like
 XP_031566552.1	protein kinase C delta type-like
 XP_031566607.1	serine/threonine-protein kinase TBK1-like
 XP_031566731.1	TNF receptor-associated factor 4-like
+XP_031566755.1	caspase-12-like
 XP_031566838.1	PTI1-like tyrosine-protein kinase At3g15890 isoform X1
 XP_031566855.1	serine/threonine-protein kinase PAK 2-like
 XP_031566864.1	NACHT, LRR and PYD domains-containing protein 12-like
@@ -20421,6 +20805,7 @@ XP_031567282.1	uncharacterized protein LOC116302193 isoform X3
 XP_031567283.1	uncharacterized protein LOC116302193 isoform X4
 XP_031567289.1	uncharacterized protein LOC116302196
 XP_031567310.1	uncharacterized protein LOC116302217
+XP_031567320.1	caspase-14-like
 XP_031567328.1	fibroblast growth factor receptor 2-like
 XP_031567344.1	uncharacterized protein LOC116302251
 XP_031567387.1	uncharacterized protein LOC116302283 isoform X1
@@ -20499,6 +20884,7 @@ XP_031569381.1	nucleotide-binding oligomerization domain-containing protein 1-li
 XP_031569419.1	bone morphogenetic protein receptor type-1B-like
 XP_031569424.1	caspase-3-like isoform X1
 XP_031569425.1	caspase-3-like isoform X2
+XP_031569426.1	caspase-3-like isoform X3
 XP_031569429.1	telomerase protein component 1-like
 XP_031569502.1	protein NLRC3-like
 XP_031569514.1	leucine-rich repeat serine/threonine-protein kinase 2-like isoform X1
@@ -20578,6 +20964,7 @@ XP_031571617.1	MAP kinase-activated protein kinase 2-like
 XP_031571636.1	uncharacterized protein LOC116305803
 XP_031571638.1	NACHT, LRR and PYD domains-containing protein 6-like
 XP_031571651.1	ribosomal protein S6 kinase alpha-3-like
+XP_031571668.1	caspase-3-like
 XP_031571669.1	leucine-rich repeat serine/threonine-protein kinase 2-like
 XP_031571884.1	serine/threonine-protein kinase LATS1-like isoform X1
 XP_031571892.1	serine/threonine-protein kinase LATS1-like isoform X2
@@ -20630,6 +21017,8 @@ XP_031573583.1	NACHT, LRR and PYD domains-containing protein 4-like
 XP_031573603.1	mitochondrial ubiquitin ligase activator of NFKB 1-like
 XP_031573614.1	probable CTD kinase subunit alpha homolog
 XP_031573626.1	tight junction protein ZO-1-like isoform X6
+XP_031573653.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like
+XP_031573654.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog
 XP_031573673.1	CBL-interacting protein kinase 21-like
 XP_031573681.1	serine/threonine-protein kinase pim-1-like
 XP_031573697.1	serine/threonine-protein kinase pim-1-like
@@ -20963,6 +21352,7 @@ XP_032226163.1	NACHT domain- and WD repeat-containing protein 1
 XP_032226163.2	NACHT domain- and WD repeat-containing protein 1
 XP_032226222.1	helicase-like transcription factor isoform X1
 XP_032226223.1	helicase-like transcription factor isoform X2
+XP_032226266.1	volume-regulated anion channel subunit LRRC8A isoform X2
 XP_032226288.1	NACHT, LRR and PYD domains-containing protein 3-like isoform X1
 XP_032226289.1	NACHT, LRR and PYD domains-containing protein 3-like isoform X2
 XP_032226291.1	NACHT, LRR and PYD domains-containing protein 3-like isoform X1
@@ -20985,6 +21375,7 @@ XP_032226423.1	LOW QUALITY PROTEIN: uncharacterized protein LOC116609772
 XP_032226553.1	uncharacterized protein LOC5502411
 XP_032226599.1	serine/threonine-protein kinase VRK1
 XP_032226611.1	uncharacterized protein LOC116609895
+XP_032226627.1	caspase-3
 XP_032226651.1	leucine-rich repeat serine/threonine-protein kinase 2-like isoform X1
 XP_032226651.2	leucine-rich repeat serine/threonine-protein kinase 2 isoform X1
 XP_032226652.1	leucine-rich repeat serine/threonine-protein kinase 2-like isoform X2
@@ -21138,6 +21529,15 @@ XP_032231764.1	E3 ubiquitin-protein ligase DZIP3-like
 XP_032231787.1	uncharacterized protein LOC116614665
 XP_032231787.2	uncharacterized protein LOC116614665
 XP_032231956.1	uncharacterized protein LOC116614736
+XP_032232074.1	uncharacterized protein LOC116614781 isoform X1
+XP_032232074.2	uncharacterized protein LOC116614781 isoform X3
+XP_032232075.1	uncharacterized protein LOC116614781 isoform X2
+XP_032232075.2	uncharacterized protein LOC116614781 isoform X4
+XP_032232076.1	uncharacterized protein LOC116614781 isoform X3
+XP_032232076.2	uncharacterized protein LOC116614781 isoform X5
+XP_032232077.1	uncharacterized protein LOC116614781 isoform X4
+XP_032232077.2	uncharacterized protein LOC116614781 isoform X6
+XP_032232078.1	uncharacterized protein LOC116614781 isoform X5
 XP_032232098.1	nuclear receptor-binding protein isoform X1
 XP_032232100.1	nuclear receptor-binding protein isoform X3
 XP_032232101.1	nuclear receptor-binding protein isoform X4
@@ -21166,6 +21566,10 @@ XP_032232626.1	uncharacterized protein LOC116615087
 XP_032232629.1	LOW QUALITY PROTEIN: uncharacterized protein LOC5507990
 XP_032232629.2	uncharacterized protein LOC5507990
 XP_032232631.1	platelet-derived growth factor receptor alpha
+XP_032232760.1	uncharacterized protein LOC116615357 isoform X1
+XP_032232760.2	caspase-10 isoform X1
+XP_032232761.1	caspase-7-like isoform X2
+XP_032232761.2	caspase-3 isoform X3
 XP_032232901.1	mitochondrial E3 ubiquitin protein ligase 1
 XP_032232901.2	mitochondrial E3 ubiquitin protein ligase 1
 XP_032233003.1	protein Mdm4 isoform X1
@@ -21191,6 +21595,11 @@ XP_032233620.1	hemicentin-2 isoform X2
 XP_032233621.1	uncharacterized protein LOC5508939
 XP_032233621.2	uncharacterized protein LOC5508939
 XP_032233667.1	serine/threonine-protein kinase Nek2 isoform X2
+XP_032233673.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 isoform X1
+XP_032233675.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 isoform X2
+XP_032233676.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 isoform X3
+XP_032233677.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 isoform X4
+XP_032233681.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1
 XP_032233730.1	tumor necrosis factor receptor superfamily member 16 isoform X1
 XP_032233730.2	tumor necrosis factor receptor superfamily member 16 isoform X1
 XP_032233731.1	tumor necrosis factor receptor superfamily member 16 isoform X2
@@ -21396,6 +21805,8 @@ XP_032239899.2	microtubule-associated serine/threonine-protein kinase 3 isoform 
 XP_032239936.1	serine/threonine-protein kinase PAK 1-like isoform X1
 XP_032239937.1	protein kinase 3-like isoform X2
 XP_032239938.1	mitogen-activated protein kinase kinase kinase 2-like
+XP_032239949.1	caspase-3
+XP_032239949.2	caspase-3
 XP_032240060.1	E3 ubiquitin-protein ligase MYLIP-like
 XP_032240060.2	E3 ubiquitin-protein ligase MYLIP
 XP_032240169.1	uncharacterized protein LOC116619461
@@ -21624,8 +22035,11 @@ XP_044164000.1	uncharacterized protein LOC114961314 isoform X5
 XP_044164001.1	LOW QUALITY PROTEIN: uncharacterized protein LOC114961318
 XP_044164092.1	uncharacterized protein LOC114968384 isoform X2
 XP_044164093.1	uncharacterized protein LOC114968387
+XP_044164254.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like
 XP_044164286.1	muscle, skeletal receptor tyrosine protein kinase-like
 XP_044164302.1	LOW QUALITY PROTEIN: serine/threonine-protein kinase MAK-like
+XP_044164333.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog isoform X1
+XP_044164334.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog isoform X2
 XP_044164393.1	LOW QUALITY PROTEIN: uncharacterized protein LOC114976727
 XP_044164423.1	LOW QUALITY PROTEIN: uncharacterized protein LOC114976718
 XP_044164428.1	uncharacterized protein LOC122948536
@@ -21945,6 +22359,9 @@ XP_044170421.1	uncharacterized protein LOC114959683
 XP_044170452.1	LOW QUALITY PROTEIN: uncharacterized protein LOC122947404
 XP_044170453.1	uncharacterized protein LOC114951019
 XP_044170455.1	uncharacterized protein LOC114956939
+XP_044170486.1	LOW QUALITY PROTEIN: volume-regulated anion channel subunit LRRC8A-like
+XP_044170487.1	volume-regulated anion channel subunit LRRC8A-like
+XP_044170489.1	LOW QUALITY PROTEIN: volume-regulated anion channel subunit LRRC8A-like
 XP_044170506.1	uncharacterized protein LOC122954519 isoform X1
 XP_044170507.1	uncharacterized protein LOC122954519 isoform X2
 XP_044170546.1	LOW QUALITY PROTEIN: uncharacterized protein LOC114974646
@@ -21959,6 +22376,8 @@ XP_044170667.1	NLR family CARD domain-containing protein 3-like isoform X4
 XP_044170696.1	tyrosine kinase receptor Cad96Ca-like
 XP_044170708.1	NACHT, LRR and PYD domains-containing protein 13-like
 XP_044170788.1	serine/threonine-protein kinase Chk2-like
+XP_044170820.1	caspase-8-like isoform X1
+XP_044170821.1	caspase-3-like isoform X2
 XP_044170898.1	LOW QUALITY PROTEIN: NLR family CARD domain-containing protein 3-like
 XP_044171015.1	tyrosine kinase receptor Cad96Ca-like
 XP_044171051.1	tyrosine kinase receptor Cad96Ca-like
@@ -22021,6 +22440,7 @@ XP_044171832.1	tyrosine kinase receptor Cad96Ca-like
 XP_044171927.1	NLR family CARD domain-containing protein 3-like
 XP_044171929.1	TNF receptor-associated factor 1-like
 XP_044171955.1	malignant fibrous histiocytoma-amplified sequence 1 homolog, partial
+XP_044171969.1	LOW QUALITY PROTEIN: caspase-like
 XP_044172040.1	LOW QUALITY PROTEIN: uncharacterized protein LOC114952325
 XP_044172064.1	vascular endothelial growth factor receptor 1-like, partial
 XP_044172080.1	dual specificity protein kinase shkC-like
@@ -22073,6 +22493,12 @@ XP_044173672.1	serine/threonine-protein kinase 36-like isoform X1
 XP_044173673.1	serine/threonine-protein kinase 36-like isoform X2
 XP_044173674.1	serine/threonine-protein kinase 36-like isoform X3
 XP_044173675.1	serine/threonine-protein kinase 36-like isoform X4
+XP_044173677.1	caspase-3-like isoform X1
+XP_044173678.1	caspase-3-like isoform X2
+XP_044173680.1	caspase-3-like isoform X1
+XP_044173681.1	caspase-3-like isoform X2
+XP_044173682.1	caspase-3-like isoform X1
+XP_044173683.1	caspase-3-like isoform X2
 XP_044173685.1	LIM domain kinase 1-like isoform X2
 XP_044173703.1	ribosomal protein S6 kinase beta-1-like isoform X1
 XP_044173704.1	ribosomal protein S6 kinase beta-1-like isoform X2
@@ -22099,6 +22525,7 @@ XP_044174808.1	uncharacterized protein LOC114976864 isoform X2
 XP_044174814.1	uncharacterized protein LOC114971625 isoform X2
 XP_044174841.1	caspase-3-like isoform X3
 XP_044174842.1	caspase-3-like isoform X4
+XP_044174844.1	caspase-7-like
 XP_044174866.1	TNF receptor-associated factor 5-like isoform X1
 XP_044174890.1	TNF receptor-associated factor 2-like isoform X1
 XP_044174891.1	TNF receptor-associated factor 2-like isoform X2
@@ -22324,6 +22751,7 @@ XP_044178392.1	uncharacterized protein LOC114949826 isoform X2
 XP_044178393.1	uncharacterized protein LOC114949826 isoform X3
 XP_044178394.1	uncharacterized protein LOC114949826 isoform X4
 XP_044178401.1	NLR family CARD domain-containing protein 3-like
+XP_044178405.1	uncharacterized protein LOC122960334 isoform X2
 XP_044178437.1	tyrosine kinase receptor Cad96Ca-like
 XP_044178510.1	protein NLRC3-like isoform X1
 XP_044178511.1	protein NLRC3-like isoform X2
@@ -22353,12 +22781,18 @@ XP_044178950.1	myeloid differentiation primary response protein MyD88-like isofo
 XP_044178951.1	myeloid differentiation primary response protein MyD88-like isoform X3
 XP_044178979.1	uncharacterized protein LOC114961139 isoform X1
 XP_044178983.1	uncharacterized protein LOC114961139 isoform X2
+XP_044178985.1	uncharacterized protein LOC114965773
+XP_044178986.1	uncharacterized protein LOC114965778
 XP_044178988.1	uncharacterized protein LOC114961139 isoform X3
+XP_044178990.1	uncharacterized protein LOC114974816
+XP_044178991.1	uncharacterized protein LOC122960642
 XP_044179006.1	ribosomal protein S6 kinase beta-2-like isoform X1
 XP_044179007.1	probable serine/threonine-protein kinase DDB_G0288795 isoform X2
 XP_044179017.1	caspase-2-like
 XP_044179050.1	nucleotide-binding oligomerization domain-containing protein 1-like
 XP_044179053.1	nucleotide-binding oligomerization domain-containing protein 2-like
+XP_044179064.1	LOW QUALITY PROTEIN: caspase-7-like
+XP_044179065.1	caspase-8-like
 XP_044179082.1	nucleotide-binding oligomerization domain-containing protein 2-like
 XP_044179101.1	uncharacterized protein LOC114952170 isoform X1
 XP_044179102.1	uncharacterized protein LOC114952170 isoform X2
@@ -22520,6 +22954,9 @@ XP_044182322.1	angiopoietin-1 receptor-like isoform X2
 XP_044182323.1	angiopoietin-1 receptor-like
 XP_044182328.1	angiopoietin-1 receptor-like
 XP_044182404.1	serine/threonine-protein kinase STE11-like
+XP_044182407.1	caspase-3-like isoform X1
+XP_044182408.1	caspase-3-like isoform X2
+XP_044182409.1	caspase-3-like isoform X2
 XP_044182456.1	uncharacterized protein LOC122963174 isoform X4
 XP_044182522.1	angiopoietin-1 receptor-like isoform X1
 XP_044182525.1	angiopoietin-1 receptor-like isoform X2
@@ -22544,6 +22981,7 @@ XP_044182852.1	protein kinase byr2-like
 XP_044182856.1	mitogen-activated protein kinase kinase kinase 14-like
 XP_044183011.1	serine/threonine-protein kinase ULK3-like isoform X1
 XP_044183013.1	serine/threonine-protein kinase ULK3-like isoform X2
+XP_044183064.1	caspase-3-like
 XP_044183091.1	probable serine/threonine-protein kinase DDB_G0268078
 XP_044183176.1	protein toll-like
 XP_044183177.1	protein toll-like
@@ -22651,6 +23089,7 @@ XP_044185069.1	helicase-like transcription factor
 XP_044185219.1	N-terminal kinase-like protein isoform X2
 XP_044185241.1	uncharacterized protein LOC114975705
 XP_044185263.1	TNF receptor-associated factor 5-like
+XP_046839020.1	LOW QUALITY PROTEIN: mucosa-associated lymphoid tissue lymphoma translocation protein 1-like
 XP_046839149.1	cyclin-G-associated kinase-like isoform X1
 XP_046839155.1	cyclin-G-associated kinase-like isoform X2
 XP_046839189.1	uncharacterized protein LOC124433460
@@ -22675,9 +23114,19 @@ XP_046839718.1	dual serine/threonine and tyrosine protein kinase-like isoform X2
 XP_046839724.1	uncharacterized protein LOC124433912
 XP_046839734.1	serine/threonine-protein kinase unc-51-like isoform X1
 XP_046839736.1	serine/threonine-protein kinase unc-51-like isoform X2
+XP_046839814.1	caspase-3-like
+XP_046839815.1	caspase-3-like
 XP_046839889.1	TNF receptor-associated factor 6-like
 XP_046839927.1	TNF receptor-associated factor 3-like
 XP_046839940.1	LOW QUALITY PROTEIN: serine/threonine-protein kinase WNK3-like
+XP_046839944.1	serine-aspartate repeat-containing protein F-like isoform X1
+XP_046839945.1	serine-aspartate repeat-containing protein F-like isoform X2
+XP_046839946.1	serine-aspartate repeat-containing protein F-like isoform X3
+XP_046839949.1	uncharacterized protein LOC124434113 isoform X1
+XP_046839951.1	uncharacterized protein LOC124434113 isoform X3
+XP_046839952.1	uncharacterized protein LOC124434113 isoform X4
+XP_046839953.1	caspase-7-like isoform X5
+XP_046839958.1	caspase-3-like
 XP_046839981.1	5'-AMP-activated protein kinase catalytic subunit alpha-2-like
 XP_046840039.1	serine/threonine-protein kinase pim-1-like
 XP_046840160.1	LOW QUALITY PROTEIN: beta-adrenergic receptor kinase 2-like
@@ -23468,6 +23917,7 @@ XP_046855920.1	probable serine/threonine-protein kinase ireA
 XP_046855921.1	serine/threonine-protein kinase/endoribonuclease IRE2-like
 XP_046855922.1	TNF receptor-associated factor 2-like
 XP_046855924.1	serine/threonine-protein kinase/endoribonuclease IRE1-like
+XP_046855929.1	LOW QUALITY PROTEIN: caspase-7-like
 XP_046855932.1	serine/threonine-protein kinase shk1/pak1-like
 XP_046855933.1	uncharacterized protein LOC124449034
 XP_046855943.1	uncharacterized protein LOC124449044
@@ -23622,6 +24072,7 @@ XP_046858881.1	bone morphogenetic protein receptor type-1B-like isoform X1
 XP_046858883.1	bone morphogenetic protein receptor type-1B-like isoform X2
 XP_046858884.1	caspase-3-like
 XP_046858886.1	caspase-7-like
+XP_046858887.1	caspase-7-like
 XP_046858995.1	RAC-alpha serine/threonine-protein kinase-like
 XP_046859008.1	LOW QUALITY PROTEIN: eIF-2-alpha kinase GCN2-like
 XP_046859010.1	uncharacterized protein DDB_G0283357-like
@@ -23699,7 +24150,10 @@ XP_046860737.1	LOW QUALITY PROTEIN: extracellular signal-regulated kinase 2-like
 XP_046860755.1	E3 ubiquitin-protein ligase Mdm2-like
 XP_046860757.1	LOW QUALITY PROTEIN: TNF receptor-associated factor 5-like
 XP_046860851.1	E3 ubiquitin-protein ligase RNF213-like
+XP_046861013.1	caspase-7-like isoform X1
+XP_046861015.1	caspase-7-like isoform X3
 XP_046861016.1	serine/threonine-protein kinase/endoribonuclease IRE1-like
+XP_046861017.1	caspase-7-like isoform X4
 XP_046861096.1	serine/threonine-protein kinase BRSK2-like isoform X1
 XP_046861097.1	serine/threonine-protein kinase BRSK2-like isoform X2
 XP_046861219.1	serine/threonine-protein kinase Nek4-like
@@ -23799,6 +24253,7 @@ XP_046863780.1	serine/threonine-protein kinase/endoribonuclease IRE1-like
 XP_046863828.1	apoptotic protease-activating factor 1-like isoform X1
 XP_046863829.1	uncharacterized WD repeat-containing protein alr2800-like isoform X2
 XP_046864231.1	LOW QUALITY PROTEIN: ephrin type-A receptor 4a-like
+XP_046864264.1	uncharacterized protein LOC124458257
 XP_046864315.1	serine/threonine-protein kinase Kist-like
 XP_046864465.1	uncharacterized protein LOC124458193
 XP_046864486.1	TNF receptor-associated factor 6-like isoform X1
@@ -23810,6 +24265,7 @@ XP_046864660.1	mitogen-activated protein kinase kinase kinase 4-like
 XP_046864893.1	kinase suppressor of Ras 1-like
 XP_046864971.1	PAS domain-containing serine/threonine-protein kinase-like isoform X1
 XP_046864972.1	PAS domain-containing serine/threonine-protein kinase-like isoform X2
+XP_046864991.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog
 XP_046864994.1	death-associated protein kinase 2-like isoform X1
 XP_046864995.1	myosin light chain kinase, smooth muscle-like isoform X2
 XP_046865046.1	LOW QUALITY PROTEIN: dual specificity protein kinase CLK2-like
@@ -23832,6 +24288,8 @@ XP_047272176.1	calcium/calmodulin-dependent protein kinase type II subunit delta
 XP_047272177.1	calcium/calmodulin-dependent protein kinase type II subunit delta isoform X2
 XP_047272178.1	calcium/calmodulin-dependent protein kinase type II subunit delta isoform X3
 XP_047272179.1	calcium/calmodulin-dependent protein kinase type II subunit delta isoform X6
+XP_047272200.1	caspase-6 isoform X1
+XP_047272201.1	caspase-6 isoform X2
 XP_047272284.1	E3 ubiquitin-protein ligase LNX isoform X2
 XP_047272301.1	netrin receptor UNC5C isoform X2
 XP_047272338.1	cyclin-dependent kinase-like 2 isoform X1
@@ -24223,6 +24681,7 @@ XP_047287757.1	ribosomal protein S6 kinase-like 1 isoform X13
 XP_047287797.1	cyclin-dependent kinase-like 1 isoform X3
 XP_047287937.1	serine/threonine-protein kinase MRCK beta isoform X5
 XP_047287938.1	serine/threonine-protein kinase MRCK beta isoform X6
+XP_047287990.1	caspase-9 isoform X2
 XP_047288313.1	serine/threonine-protein kinase MRCK alpha isoform X12
 XP_047288320.1	serine/threonine-protein kinase MRCK alpha isoform X13
 XP_047288321.1	serine/threonine-protein kinase MRCK alpha isoform X14
@@ -24506,6 +24965,7 @@ XP_047301730.1	tyrosine-protein kinase ZAP-70 isoform X1
 XP_047301731.1	tyrosine-protein kinase ZAP-70 isoform X2
 XP_047301732.1	tyrosine-protein kinase ZAP-70 isoform X3
 XP_047301917.1	caspase-8 isoform X5
+XP_047301972.1	caspase-10 isoform X2
 XP_047302047.1	mitogen-activated protein kinase kinase kinase kinase 3 isoform X1
 XP_047302048.1	mitogen-activated protein kinase kinase kinase kinase 3 isoform X2
 XP_047302097.1	serine/threonine-protein kinase 16 isoform X2
@@ -24884,12 +25344,19 @@ XP_048583503.1	kinase suppressor of Ras 2 isoform X1
 XP_048583504.1	kinase suppressor of Ras 2 isoform X2
 XP_048583505.1	kinase suppressor of Ras 2 isoform X3
 XP_048583583.1	atrial natriuretic peptide receptor 1
+XP_048583592.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 isoform X1
+XP_048583593.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 isoform X2
+XP_048583594.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 isoform X3
+XP_048583597.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog
 XP_048583751.1	cyclin-dependent kinase 7 isoform X1
 XP_048583752.1	cyclin-dependent kinase 7 isoform X2
 XP_048583768.1	helicase-like transcription factor isoform X1
 XP_048583769.1	helicase-like transcription factor isoform X2
 XP_048583816.1	tyrosine-protein kinase CSK isoform X2
 XP_048583830.1	uncharacterized protein LOC5503135 isoform X2
+XP_048583894.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1
+XP_048583918.1	uncharacterized protein LOC116614781 isoform X1
+XP_048583923.1	uncharacterized protein LOC116614781 isoform X2
 XP_048584023.1	uncharacterized protein LOC5505963 isoform X1
 XP_048584131.1	TNF receptor-associated factor 4
 XP_048584257.1	atrial natriuretic peptide receptor 1 isoform X1
@@ -25048,6 +25515,7 @@ XP_048590257.1	ankyrin-3
 XP_048590327.1	uncharacterized protein LOC5505780
 XP_048590348.1	uncharacterized protein LOC125573687
 XP_048590349.1	uncharacterized protein LOC5502719
+XP_048590362.1	caspase-8 isoform X2
 XP_048590413.1	PAS domain-containing serine/threonine-protein kinase isoform X1
 XP_048590414.1	PAS domain-containing serine/threonine-protein kinase isoform X2
 XP_048590415.1	PAS domain-containing serine/threonine-protein kinase isoform X3
@@ -25201,6 +25669,7 @@ XP_058941585.1	uncharacterized protein LOC131769878
 XP_058941590.1	lymphokine-activated killer T-cell-originated protein kinase-like
 XP_058941636.1	uncharacterized protein LOC131769921
 XP_058941639.1	uncharacterized protein LOC131769923
+XP_058941713.1	caspase-3-like
 XP_058941719.1	TNF receptor-associated factor 5-like
 XP_058941767.1	serine/threonine-protein kinase Nek1-like
 XP_058941779.1	uncharacterized protein LOC131770079
@@ -25208,6 +25677,7 @@ XP_058941780.1	uncharacterized protein LOC131770081
 XP_058941780.2	uncharacterized protein
 XP_058941781.1	uncharacterized protein LOC131770083
 XP_058941782.1	fibroblast growth factor receptor 3-like
+XP_058941785.1	uncharacterized protein LOC131770089
 XP_058941793.1	serine/threonine-protein kinase ULK4-like
 XP_058941793.2	serine/threonine-protein kinase ULK4
 XP_058941809.1	serine/threonine-protein kinase VRK1-like
@@ -25283,6 +25753,14 @@ XP_058943103.2	uncharacterized protein
 XP_058943108.1	uncharacterized protein LOC131771348
 XP_058943118.1	uncharacterized protein LOC131771355
 XP_058943119.1	serine/threonine-protein kinase Nek10-like
+XP_058943150.1	uncharacterized protein LOC131771390 isoform X1
+XP_058943150.2	uncharacterized protein
+XP_058943151.1	uncharacterized protein LOC131771390 isoform X2
+XP_058943151.2	uncharacterized protein
+XP_058943152.1	uncharacterized protein LOC131771391 isoform X1
+XP_058943153.1	uncharacterized protein LOC131771391 isoform X2
+XP_058943162.1	uncharacterized protein LOC131771396
+XP_058943162.2	uncharacterized protein
 XP_058943168.1	MAP kinase-interacting serine/threonine-protein kinase 1-like
 XP_058943168.2	MAP kinase-interacting serine/threonine-protein kinase 1
 XP_058943188.1	uncharacterized protein LOC131771416
@@ -25306,6 +25784,7 @@ XP_058943534.2	uncharacterized protein
 XP_058943537.1	probable serine/threonine-protein kinase drkD isoform X1
 XP_058943581.1	cyclin-dependent kinase 6-like
 XP_058943609.1	probable serine/threonine-protein kinase drkD isoform X2
+XP_058943628.1	caspase A-like
 XP_058943649.1	uncharacterized protein LOC131771795
 XP_058943666.1	NACHT, LRR and PYD domains-containing protein 12-like, partial
 XP_058943680.1	uncharacterized protein LOC131771835 isoform X1
@@ -25364,6 +25843,7 @@ XP_058944682.1	disks large homolog 5-like
 XP_058944682.2	disks large homolog 5
 XP_058944715.1	ankyrin-3-like
 XP_058944724.1	protein NLRC5-like
+XP_058944884.1	caspase-7-like
 XP_058944931.1	uncharacterized protein LOC131772987 isoform X1
 XP_058944946.1	titin-like isoform X2
 XP_058945169.1	TNF receptor-associated factor 6-like isoform X1
@@ -25515,6 +25995,9 @@ XP_058947573.1	MAP/microtubule affinity-regulating kinase 3-like isoform X7
 XP_058947579.1	MAP/microtubule affinity-regulating kinase 3-like isoform X8
 XP_058947583.1	MAP/microtubule affinity-regulating kinase 3-like isoform X9
 XP_058947617.1	inactive tyrosine-protein kinase 7-like
+XP_058947633.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1
+XP_058947634.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog
+XP_058947634.2	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog
 XP_058947653.1	E3 ubiquitin-protein ligase TRIM71 isoform X1
 XP_058947654.1	E3 ubiquitin-protein ligase TRIM71 isoform X2
 XP_058947655.1	uncharacterized protein LOC131775556 isoform X1
@@ -25770,6 +26253,10 @@ XP_058951086.1	epithelial discoidin domain-containing receptor 1-like
 XP_058951086.2	discoidin domain-containing receptor 2-like
 XP_058951106.1	cyclin-dependent kinase 9-like isoform X1
 XP_058951107.1	cyclin-dependent kinase 9-like isoform X2
+XP_058951211.1	caspase-3-like isoform X1
+XP_058951211.2	caspase-3 isoform X1
+XP_058951212.1	caspase-3-like isoform X2
+XP_058951212.2	caspase-3 isoform X2
 XP_058951225.1	cell division cycle 7-related protein kinase-like
 XP_058951225.2	cell division cycle 7-related protein kinase
 XP_058951264.1	serine/threonine-protein kinase Pink1, mitochondrial-like
@@ -25901,12 +26388,21 @@ XP_058953711.1	unconventional myosin-XVIIIa-like isoform X2
 XP_058953711.2	myosin heavy chain, clone 203-like isoform X1
 XP_058953722.1	uveal autoantigen with coiled-coil domains and ankyrin repeats-like
 XP_058953724.1	uncharacterized protein LOC131781086
+XP_058953793.1	caspase-7-like
 XP_058953796.1	NACHT, LRR and PYD domains-containing protein 12-like
 XP_058953797.1	NLR family CARD domain-containing protein 3-like
 XP_058953802.2	wee1-like protein kinase 1-A
 XP_058953850.1	serine/threonine-protein kinase 33-like
 XP_058954064.1	TNF receptor-associated factor 6-like
 XP_058954064.2	TNF receptor-associated factor 6-like
+XP_058954149.1	caspase-3-like isoform X1
+XP_058954149.2	caspase-3 isoform X1
+XP_058954150.1	caspase-3-like isoform X2
+XP_058954150.2	caspase-3 isoform X2
+XP_058954170.1	caspase-3-like isoform X1
+XP_058954170.2	caspase-3-like isoform X1
+XP_058954171.1	caspase-3-like isoform X2
+XP_058954171.2	caspase-3-like isoform X2
 XP_058954196.1	serine/threonine-protein kinase TBK1-like
 XP_058954304.1	nucleotide-binding oligomerization domain-containing protein 1-like
 XP_058954342.1	fibroblast growth factor receptor 4 isoform X2
@@ -26108,6 +26604,7 @@ XP_058957328.2	calcium/calmodulin-dependent protein kinase type 1
 XP_058957413.1	uncharacterized protein LOC131784606
 XP_058957415.1	fibroblast growth factor receptor 2-like
 XP_058957437.1	TNF receptor-associated factor 3-like
+XP_058957439.1	uncharacterized protein LOC131784637
 XP_058957478.1	ephrin type-B receptor 1-B-like
 XP_058957478.2	ephrin type-B receptor 1-B
 XP_058957546.1	TNF receptor-associated factor 5-like
@@ -26305,6 +26802,7 @@ XP_058961075.1	tyrosine-protein kinase SYK-like isoform X3
 XP_058961075.2	tyrosine-protein kinase SYK-like isoform X3
 XP_058961138.1	mitogen-activated protein kinase kinase kinase 1-like
 XP_058961138.2	LOW QUALITY PROTEIN: mitogen-activated protein kinase kinase kinase 1
+XP_058961151.1	uncharacterized protein LOC131788107
 XP_058961168.1	tropomyosin alpha-1 chain-like
 XP_058961187.1	protein NLRC3-like, partial
 XP_058961331.2	E3 ubiquitin-protein ligase MYLIP
@@ -26451,7 +26949,17 @@ XP_058963814.1	mitogen-activated protein kinase 7-like
 XP_058963814.2	mitogen-activated protein kinase 7
 XP_058963834.1	uncharacterized protein LOC131790621
 XP_058963834.2	uncharacterized protein
+XP_058963853.1	caspase-3-like
+XP_058963853.2	caspase-3-like
+XP_058963865.1	caspase-6-like isoform X1
+XP_058963865.2	caspase-6-like isoform X1
+XP_058963866.1	caspase-3-like isoform X2
+XP_058963866.2	caspase-3-like isoform X2
 XP_058963898.1	uncharacterized protein
+XP_058963915.1	caspase-3-like
+XP_058963915.2	caspase-3-like
+XP_058963917.1	caspase-3-like
+XP_058963917.2	caspase-3-like
 XP_058963924.1	LIM domain kinase 1-like isoform X1
 XP_058963924.2	LIM domain kinase 1-like
 XP_058963925.1	LIM domain kinase 1-like isoform X2
@@ -26537,6 +27045,7 @@ XP_058965202.2	uncharacterized protein
 XP_058965241.1	TNF receptor-associated factor 5-like
 XP_058965285.1	uncharacterized protein LOC131791935, partial
 XP_058965315.1	TNF receptor-associated factor 4-like
+XP_058965317.1	caspase-3-like, partial
 XP_058965319.1	uncharacterized protein LOC131791973
 XP_058965338.1	uncharacterized protein LOC131791994
 XP_058965338.2	uncharacterized protein
@@ -26904,6 +27413,8 @@ XP_058972073.1	nucleotide-binding oligomerization domain-containing protein 2-li
 XP_058972073.2	protein NLRC3-like
 XP_058972087.1	inhibitor of nuclear factor kappa-B kinase subunit alpha-like
 XP_058972087.2	inhibitor of nuclear factor kappa-B kinase subunit alpha isoform X2
+XP_058972124.1	caspase-2-like
+XP_058972124.2	uncharacterized protein
 XP_058972142.1	tyrosine kinase receptor Cad96Ca-like, partial
 XP_058972164.1	uncharacterized protein LOC131798527
 XP_058972164.2	uncharacterized protein
@@ -28028,6 +28539,7 @@ XP_066028200.1	uncharacterized protein
 XP_066028201.1	uncharacterized protein
 XP_066028202.1	uncharacterized protein
 XP_066028258.1	NACHT, LRR and PYD domains-containing protein 3-like
+XP_066028284.1	uncharacterized protein
 XP_066028306.1	NACHT, LRR and PYD domains-containing protein 3-like
 XP_066028316.1	LOW QUALITY PROTEIN: nucleotide-binding oligomerization domain-containing protein 2-like
 XP_066028319.1	ephrin type-A receptor 4-like isoform X1
@@ -28068,6 +28580,8 @@ XP_066029176.1	uncharacterized protein
 XP_066029177.1	uncharacterized protein
 XP_066029178.1	uncharacterized protein
 XP_066029182.1	THO complex subunit 1-like
+XP_066029281.1	uncharacterized protein
+XP_066029289.1	uncharacterized protein
 XP_066029335.1	uncharacterized protein
 XP_066029394.1	fibroblast growth factor receptor 2 isoform X1
 XP_066029400.1	fibroblast growth factor receptor 2 isoform X2
@@ -28093,6 +28607,7 @@ XP_066029630.1	uncharacterized protein
 XP_066029650.1	uncharacterized protein
 XP_066029678.1	cylicin-2-like isoform X1
 XP_066029685.1	uncharacterized protein
+XP_066029745.1	uncharacterized protein
 XP_066029748.1	trichohyalin-like
 XP_066029749.1	paramyosin isoform X1
 XP_066029751.1	uncharacterized protein
@@ -28435,6 +28950,8 @@ XP_067020542.1	uveal autoantigen with coiled-coil domains and ankyrin repeats-li
 XP_067020543.1	uveal autoantigen with coiled-coil domains and ankyrin repeats-like isoform X4
 XP_067020545.1	uncharacterized protein
 XP_067020741.1	serine/threonine-protein kinase DCLK1-like
+XP_067020796.1	uncharacterized protein
+XP_067020800.1	uncharacterized protein
 XP_067020814.1	myosin light chain kinase, smooth muscle-like isoform X1
 XP_067020815.1	uncharacterized protein
 XP_067020816.1	myosin light chain kinase, smooth muscle-like isoform X3
@@ -28486,6 +29003,15 @@ XP_067021860.1	toll-like receptor 1
 XP_067021902.1	uncharacterized protein
 XP_067021912.1	serine/threonine-protein kinase pim-1-like
 XP_067022043.1	serine/threonine-protein kinase pim-1-like
+XP_067022074.1	uncharacterized protein
+XP_067022078.1	uncharacterized protein
+XP_067022079.1	uncharacterized protein
+XP_067022080.1	uncharacterized protein
+XP_067022081.1	uncharacterized protein
+XP_067022083.1	uncharacterized protein
+XP_067022084.1	uncharacterized protein
+XP_067022085.1	uncharacterized protein
+XP_067022087.1	uncharacterized protein
 XP_067022095.1	superoxide dismutase [Mn], mitochondrial-like
 XP_067022128.1	contactin-3-like
 XP_067022146.1	serine/threonine-protein kinase OSR1-like
@@ -28534,6 +29060,7 @@ XP_067022695.1	myeloid differentiation primary response protein MyD88-like isofo
 XP_067022696.1	myeloid differentiation primary response protein MyD88-like isoform X4
 XP_067022698.1	myeloid differentiation primary response protein MyD88-like isoform X1
 XP_067022699.1	myeloid differentiation primary response protein MyD88-like isoform X2
+XP_067022808.1	uncharacterized protein
 XP_067022945.1	serine/threonine-protein kinase dst1-like
 XP_067022978.1	uncharacterized protein
 XP_067022979.1	NACHT, LRR and PYD domains-containing protein 9-like
@@ -28623,6 +29150,10 @@ XP_067024309.1	uncharacterized protein
 XP_067024338.1	uncharacterized protein
 XP_067024407.1	uncharacterized protein
 XP_067024408.1	uncharacterized protein
+XP_067024518.1	caspase-3-like isoform X1
+XP_067024519.1	caspase-3-like isoform X2
+XP_067024520.1	caspase-3-like isoform X3
+XP_067024521.1	caspase-3-like isoform X4
 XP_067024547.1	tyrosine kinase receptor Cad96Ca-like
 XP_067024556.1	serine/threonine-protein kinase PAK 1-like
 XP_067024675.1	mitotic checkpoint serine/threonine-protein kinase BUB1-like
@@ -28712,11 +29243,13 @@ XP_067026413.1	uncharacterized protein
 XP_067026419.1	uncharacterized protein
 XP_067026421.1	uncharacterized protein
 XP_067026451.1	uncharacterized protein
+XP_067026582.1	cell death protein 3-like
 XP_067026624.1	uncharacterized protein
 XP_067026903.1	uncharacterized protein
 XP_067026904.1	uncharacterized protein
 XP_067026950.1	TNF receptor-associated factor 4-like
 XP_067026966.1	TNF receptor-associated factor 4-like
+XP_067026975.1	volume-regulated anion channel subunit LRRC8A-like
 XP_067026977.1	TNF receptor-associated factor 4-like
 XP_067027153.1	serine/threonine-protein kinase PLK1-like isoform X1
 XP_067027154.1	serine/threonine-protein kinase PLK1-like isoform X2
@@ -29023,6 +29556,10 @@ XP_067033240.1	fibroblast growth factor receptor 2-like
 XP_067033257.1	extracellular signal-regulated kinase 2-like isoform X1
 XP_067033258.1	extracellular signal-regulated kinase 2-like isoform X2
 XP_067033320.1	LIM domain kinase 1-like
+XP_067033322.1	caspase-3-like isoform X1
+XP_067033323.1	caspase-3-like isoform X2
+XP_067033325.1	caspase-3-like isoform X1
+XP_067033326.1	caspase-3-like isoform X2
 XP_067033509.1	kinase suppressor of Ras 1-like isoform X1
 XP_067033510.1	kinase suppressor of Ras 1-like isoform X2
 XP_067033511.1	kinase suppressor of Ras 1-like isoform X3
@@ -29624,6 +30161,11 @@ XP_067051239.1	probable serine/threonine-protein kinase drkA
 XP_067051254.1	bone morphogenetic protein receptor type-1B-like
 XP_067051334.1	serine/threonine-protein kinase mos-like
 XP_067051369.1	tyrosine kinase receptor Cad96Ca-like isoform X1
+XP_067051375.1	caspase-3-like
+XP_067051376.1	caspase-8-like isoform X1
+XP_067051377.1	caspase-3-like isoform X2
+XP_067051378.1	uncharacterized protein
+XP_067051379.1	caspase-9-like isoform X2
 XP_067051471.1	caspase-3-like
 XP_067051524.1	NACHT, LRR and PYD domains-containing protein 12-like
 XP_067051525.1	NACHT, LRR and PYD domains-containing protein 12-like
@@ -29659,6 +30201,7 @@ XP_067052294.1	fibroblast growth factor receptor 2-like isoform X2
 XP_067052354.1	fibroblast growth factor receptor 2-like isoform X3
 XP_067052466.1	fibroblast growth factor receptor homolog 1-like isoform X4
 XP_067052498.1	uncharacterized protein
+XP_067052629.1	caspase-3-like
 XP_067052700.1	tyrosine kinase receptor Cad96Ca-like isoform X3
 XP_067052744.1	tyrosine-protein kinase receptor Tie-1-like isoform X1
 XP_067052745.1	serine/threonine-protein kinase Nek5-like
@@ -29737,6 +30280,9 @@ XP_067055041.1	calcium/calmodulin-dependent protein kinase type II delta chain-l
 XP_067055043.1	calcium/calmodulin-dependent protein kinase type II alpha chain-like
 XP_067055050.1	E3 ubiquitin-protein ligase rnf168-like
 XP_067055075.1	protein NLRC5-like
+XP_067055296.1	uncharacterized protein
+XP_067055298.1	uncharacterized protein
+XP_067055299.1	uncharacterized protein
 XP_067055300.1	caspase-3-like isoform X1
 XP_067055301.1	caspase-3-like isoform X2
 XP_067055302.1	caspase-3-like isoform X3
@@ -29816,6 +30362,9 @@ XP_067056855.1	fibroblast growth factor receptor 3-like isoform X4
 XP_067056866.1	fibroblast growth factor receptor 3-like isoform X5
 XP_067056874.1	tyrosine kinase receptor Cad96Ca-like isoform X6
 XP_067056942.1	uncharacterized protein
+XP_067056993.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog isoform X1
+XP_067056995.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1 homolog isoform X2
+XP_067056997.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like
 XP_067057024.1	fibroblast growth factor receptor 3-like isoform X1
 XP_067057035.1	serine/threonine-protein kinase Kist-like
 XP_067057057.1	fibroblast growth factor receptor 3-like isoform X2
@@ -30256,6 +30805,7 @@ XP_068680840.1	serine/threonine-protein kinase par-1-like isoform X1
 XP_068680841.1	serine/threonine-protein kinase par-1-like isoform X2
 XP_068681055.1	fibroblast growth factor receptor-like
 XP_068681100.1	uncharacterized protein
+XP_068681135.1	caspase-3-like
 XP_068681163.1	E3 ubiquitin-protein ligase RNFT1-like
 XP_068681206.1	ribosomal protein S6 kinase-related protein-like isoform X1
 XP_068681207.1	ribosomal protein S6 kinase-related protein-like isoform X2
@@ -30879,6 +31429,7 @@ XP_068691330.1	proto-oncogene tyrosine-protein kinase receptor Ret-like
 XP_068691343.1	uncharacterized protein PF3D7_1120000-like isoform X9
 XP_068691345.1	uncharacterized protein
 XP_068691357.1	aurora kinase-like
+XP_068691408.1	caspase-6-like
 XP_068691439.1	TNF receptor-associated factor 6-like
 XP_068691440.1	TNF receptor-associated factor 6-like
 XP_068691441.1	TNF receptor-associated factor 3-like
@@ -30943,6 +31494,9 @@ XP_068693788.1	fibroblast growth factor receptor 1-like isoform X2
 XP_068693798.1	tyrosine-protein kinase RYK-like
 XP_068693803.1	cyclin-dependent kinase 10-like
 XP_068693843.1	uncharacterized protein
+XP_068693888.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like isoform X1
+XP_068693891.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like isoform X2
+XP_068693892.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like
 XP_068693978.1	NLR family CARD domain-containing protein 3-like
 XP_068693981.1	uncharacterized protein
 XP_068693982.1	uncharacterized protein
@@ -31183,6 +31737,10 @@ XP_068700180.1	NLR family CARD domain-containing protein 3-like isoform X2
 XP_068700182.1	NLR family CARD domain-containing protein 4-like
 XP_068700204.1	tumor necrosis factor receptor superfamily member 16-like
 XP_068700241.1	caspase-3-like
+XP_068700282.1	caspase-3-like isoform X1
+XP_068700283.1	caspase-3-like isoform X2
+XP_068700284.1	caspase-1-like isoform X1
+XP_068700285.1	uncharacterized protein
 XP_068700371.1	D-inositol 3-phosphate glycosyltransferase-like
 XP_068700393.1	probable serine/threonine-protein kinase roco4
 XP_068700397.1	cyclin-dependent kinase 11B-like
@@ -31433,6 +31991,7 @@ XP_068707088.1	ankyrin-3-like isoform X1
 XP_068707089.1	ankyrin-3-like isoform X2
 XP_068707096.1	disks large homolog 5-like
 XP_068707166.1	uncharacterized protein
+XP_068707182.1	caspase-7-like
 XP_068707217.1	uncharacterized protein
 XP_068707218.1	uncharacterized protein
 XP_068707219.1	uncharacterized protein
@@ -31614,6 +32173,7 @@ XP_068713501.1	tyrosine kinase receptor Cad96Ca-like
 XP_068713530.1	nucleotide-binding oligomerization domain-containing protein 2-like
 XP_068713571.1	serine/threonine-protein kinase Nek2-like
 XP_068713583.1	NLR family CARD domain-containing protein 4-like
+XP_068713590.1	caspase-3-like
 XP_068713609.1	tyrosine kinase receptor Cad96Ca-like
 XP_068713621.1	E3 ubiquitin-protein ligase RNF113A-like
 XP_068713671.1	uncharacterized protein
@@ -31646,6 +32206,7 @@ XP_068714634.1	tumor necrosis factor receptor superfamily member 16-like isoform
 XP_068714639.1	tumor necrosis factor receptor superfamily member 16-like isoform X5
 XP_068714640.1	uncharacterized protein
 XP_068714641.1	uncharacterized protein
+XP_068714701.1	caspase-3-like
 XP_068714719.1	uncharacterized protein
 XP_068714720.1	serine/threonine-protein kinase TBK1-like
 XP_068715036.1	fibronectin type III domain-containing protein-like isoform X1
@@ -31664,6 +32225,7 @@ XP_068715321.1	myeloid differentiation primary response protein MyD88-like isofo
 XP_068715322.1	myeloid differentiation primary response protein MyD88-like isoform X2
 XP_068715323.1	myeloid differentiation primary response protein MyD88-like isoform X3
 XP_068715324.1	nuclear receptor-binding protein-like
+XP_068715349.1	uncharacterized protein
 XP_068715352.1	superoxide dismutase [Mn], mitochondrial-like
 XP_068715514.1	probable serine/threonine-protein kinase DDB_G0267514
 XP_068715548.1	serine/threonine-protein kinase Nek10-like
@@ -32724,6 +33286,10 @@ XP_068740700.1	cyclin-dependent kinase 6-like
 XP_068740780.1	tyrosine kinase receptor Cad96Ca-like
 XP_068740815.1	tyrosine-protein kinase RYK-like
 XP_068740879.1	mitogen-activated protein kinase 4-like
+XP_068740895.1	uncharacterized protein
+XP_068740933.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like isoform X1
+XP_068740935.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like isoform X2
+XP_068740945.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like, partial
 XP_068741050.1	uncharacterized protein
 XP_068741130.1	leucine-rich repeat serine/threonine-protein kinase 1-like isoform X1
 XP_068741132.1	leucine-rich repeat serine/threonine-protein kinase 1-like isoform X2
@@ -32881,6 +33447,7 @@ XP_068746952.1	eukaryotic translation initiation factor 2-alpha kinase 3-like is
 XP_068747204.1	serine/threonine-protein kinase PLK4-like
 XP_068747284.1	uncharacterized protein
 XP_068747288.1	uncharacterized protein
+XP_068747326.1	caspase-3-like
 XP_068747375.1	uncharacterized protein
 XP_068747378.1	serine/threonine-protein kinase tousled-like 2
 XP_068747389.1	TNF receptor-associated factor 6-like
@@ -33002,6 +33569,7 @@ XP_068749888.1	G protein-coupled receptor kinase 3-like isoform X2
 XP_068749915.1	serine/threonine-protein kinase TAO1-like
 XP_068749953.1	uncharacterized protein
 XP_068749971.1	LIM domain kinase 1-like
+XP_068749982.1	caspase-3-like
 XP_068750020.1	serine/threonine-protein kinase 36-like isoform X1
 XP_068750021.1	serine/threonine-protein kinase 36-like isoform X2
 XP_068750075.1	E3 ubiquitin-protein ligase MIB1-like
@@ -33187,6 +33755,10 @@ XP_068753552.1	phosphoinositide 3-kinase regulatory subunit 4-like
 XP_068753616.1	cyclin-dependent kinase 11B-like
 XP_068753648.1	uncharacterized protein
 XP_068753679.1	casein kinase I
+XP_068753757.1	caspase-3-like isoform X1
+XP_068753758.1	caspase-3-like isoform X2
+XP_068753759.1	caspase-1-like isoform X1
+XP_068753760.1	uncharacterized protein
 XP_068753828.1	caspase-3-like isoform X1
 XP_068753829.1	caspase-3-like isoform X2
 XP_068753835.1	tumor necrosis factor receptor superfamily member 16-like
@@ -33339,6 +33911,8 @@ XP_068758597.1	serine/threonine-protein kinase Nek2-like
 XP_068758608.1	TNF receptor-associated factor 4-like
 XP_068758636.1	uncharacterized protein
 XP_068758724.1	toll-like receptor 2
+XP_068758730.1	caspase-3-like
+XP_068758731.1	caspase-3-like
 XP_068758768.1	uncharacterized protein
 XP_068758769.1	serine/threonine-protein kinase TBK1-like
 XP_068758814.1	E3 ubiquitin-protein ligase RNF113A-like
@@ -33442,6 +34016,7 @@ XP_068760765.1	TNF receptor-associated factor 6-like
 XP_068760967.1	protein NLRC3-like
 XP_068760970.1	NLR family CARD domain-containing protein 3-like isoform X1
 XP_068760971.1	NLR family CARD domain-containing protein 3-like isoform X2
+XP_068761079.1	caspase-8-like
 XP_068761086.1	NLR family CARD domain-containing protein 3-like isoform X1
 XP_068761087.1	NLR family CARD domain-containing protein 3-like isoform X2
 XP_068761103.1	uncharacterized protein
@@ -33515,6 +34090,7 @@ XP_073227709.1	uncharacterized protein
 XP_073227784.1	cyclin-G-associated kinase-like
 XP_073227802.1	serine/threonine-protein kinase PLK1-like
 XP_073227838.1	NLR family CARD domain-containing protein 4-like
+XP_073227866.1	caspase-2-like
 XP_073227876.1	toll-like receptor 6
 XP_073227953.1	uncharacterized protein
 XP_073228016.1	uncharacterized protein
@@ -33524,6 +34100,7 @@ XP_073228022.1	NACHT, LRR and PYD domains-containing protein 4-like
 XP_073228023.1	uncharacterized protein
 XP_073228024.1	uncharacterized protein
 XP_073228027.1	NACHT, LRR and PYD domains-containing protein 14-like
+XP_073228125.1	uncharacterized protein
 XP_073228128.1	leucine-rich repeat serine/threonine-protein kinase 1-like
 XP_073228129.1	fibroblast growth factor receptor 4-like
 XP_073228148.1	muscle, skeletal receptor tyrosine-protein kinase-like isoform X1
@@ -33554,6 +34131,7 @@ XP_073228837.1	uncharacterized protein
 XP_073228840.1	cyclin-dependent kinase 17-like
 XP_073228851.1	cyclin-dependent kinase 20-like isoform X2
 XP_073228880.1	E3 ubiquitin-protein ligase RNF113A-like
+XP_073228958.1	caspase-3-like
 XP_073229081.1	uncharacterized protein
 XP_073229127.1	SRSF protein kinase 3-like
 XP_073229152.1	uncharacterized protein
@@ -33569,6 +34147,7 @@ XP_073229366.1	TNF receptor-associated factor 6-like
 XP_073229399.1	fibroblast growth factor receptor 2-like
 XP_073229424.1	uncharacterized protein
 XP_073229449.1	uncharacterized protein
+XP_073229494.1	uncharacterized protein
 XP_073229617.1	serine/threonine-protein kinase pim-1-like isoform X1
 XP_073229618.1	serine/threonine-protein kinase pim-1-like isoform X2
 XP_073229679.1	uncharacterized protein
@@ -33753,6 +34332,7 @@ XP_073232141.1	netrin receptor UNC5B-b-like
 XP_073232170.1	atrial natriuretic peptide receptor 1-like
 XP_073232218.1	uncharacterized protein
 XP_073232250.1	uncharacterized protein
+XP_073232287.1	caspase-7-like
 XP_073232389.1	serine/threonine-protein kinase PDIK1L-like
 XP_073232572.1	uncharacterized protein
 XP_073232653.1	TNF receptor-associated factor 4-like
@@ -33855,6 +34435,7 @@ XP_073234470.1	uncharacterized protein
 XP_073234471.1	uncharacterized protein
 XP_073234472.1	serine/threonine-protein kinase PLK1-like isoform X1
 XP_073234473.1	serine/threonine-protein kinase PLK1-like isoform X2
+XP_073234528.1	mucosa-associated lymphoid tissue lymphoma translocation protein 1-like isoform X2
 XP_073234535.1	atrial natriuretic peptide receptor 1-like
 XP_073234620.1	TPR repeat-containing protein DDB_G0287407-like isoform X1
 XP_073234621.1	TPR repeat-containing protein DDB_G0287407-like isoform X2
@@ -33896,6 +34477,7 @@ XP_073235404.1	TNF receptor-associated factor 6-like
 XP_073235496.1	uncharacterized protein
 XP_073235504.1	fibroblast growth factor receptor 1-like
 XP_073235506.1	fibroblast growth factor receptor 1-like
+XP_073235593.1	caspase-8-like
 XP_073235605.1	uncharacterized protein
 XP_073235725.1	TNF receptor-associated factor 6-like
 XP_073235743.1	uncharacterized protein
@@ -33948,6 +34530,8 @@ XP_073236870.1	uncharacterized protein
 XP_073236871.1	uncharacterized protein
 XP_073236986.1	uncharacterized protein
 XP_073237048.1	cyclin-dependent kinase 4-like
+XP_073237052.1	uncharacterized protein
+XP_073237053.1	uncharacterized protein
 XP_073237138.1	activin receptor type-2A-like
 XP_073237141.1	cyclin-dependent kinase 2-like
 XP_073237142.1	bone morphogenetic protein receptor type-2-like
@@ -33983,6 +34567,7 @@ XP_073237929.1	uncharacterized protein
 XP_073237939.1	uncharacterized protein
 XP_073237948.1	uncharacterized protein
 XP_073237958.1	uncharacterized protein
+XP_073238070.1	uncharacterized protein
 XP_073238224.1	fibroblast growth factor receptor 1-like
 XP_073238226.1	fibroblast growth factor receptor 4-like
 XP_073238228.1	fibroblast growth factor receptor 2-like
@@ -34102,6 +34687,7 @@ XP_073242225.1	fibroblast growth factor receptor 2-like
 XP_073242230.1	fibroblast growth factor receptor 2-like
 XP_073242275.1	uncharacterized protein
 XP_073242295.1	uncharacterized protein
+XP_073242306.1	caspase-8-like
 XP_073242312.1	tyrosine-protein kinase CSK-like
 XP_073242320.1	proto-oncogene tyrosine-protein kinase receptor Ret-like
 XP_073242357.1	testis-specific serine/threonine-protein kinase 3-like
@@ -34440,6 +35026,7 @@ XP_073250253.1	uncharacterized protein
 XP_073250254.1	uncharacterized protein
 XP_073250255.1	uncharacterized protein
 XP_073250257.1	uncharacterized protein
+XP_073250291.1	uncharacterized protein
 XP_073250302.1	uncharacterized protein
 XP_073250303.1	uncharacterized protein
 XP_073250314.1	ephrin type-A receptor 4-like isoform X1
@@ -34478,6 +35065,7 @@ XP_073251415.1	E3 ubiquitin-protein ligase MIB2-like isoform X2
 XP_073251549.1	muscle, skeletal receptor tyrosine-protein kinase-like
 XP_073251566.1	uncharacterized protein
 XP_073251567.1	uncharacterized protein
+XP_073251584.1	uncharacterized protein
 XP_073251592.1	TNF receptor-associated factor 3-like
 XP_073251642.1	uncharacterized protein
 XP_073251644.1	uncharacterized protein
@@ -34501,11 +35089,13 @@ XP_073251937.1	uncharacterized protein
 XP_073251960.1	uncharacterized protein
 XP_073251962.1	uncharacterized protein
 XP_073251963.1	uncharacterized protein
+XP_073252019.1	caspase-14-like
 XP_073252080.1	disks large homolog 5-like isoform X2
 XP_073252086.1	uncharacterized protein
 XP_073252088.1	uncharacterized protein
 XP_073252099.1	fibroblast growth factor receptor 3-like
 XP_073252145.1	uncharacterized protein
+XP_073252169.1	uncharacterized protein
 XP_073252246.1	uncharacterized protein
 XP_073252286.1	THO complex subunit 1-like
 XP_073252309.1	uncharacterized protein
@@ -34879,6 +35469,7 @@ XP_073258440.1	E3 ubiquitin-protein ligase RNF34-like
 XP_073258457.1	ribosomal protein S6 kinase beta-1-like isoform X2
 XP_073258458.1	ribosomal protein S6 kinase beta-1-like isoform X3
 XP_073258460.1	ribosomal protein S6 kinase beta-1-like isoform X4
+XP_073258501.1	caspase-7-like
 XP_073258531.1	kinase suppressor of Ras 1-like isoform X1
 XP_073258532.1	kinase suppressor of Ras 1-like isoform X2
 XP_073258590.1	serine/threonine-protein kinase TAO1-like isoform X1
@@ -34905,6 +35496,8 @@ XP_073259355.1	uncharacterized protein
 XP_073259399.1	uncharacterized protein
 XP_073259400.1	tyrosine-protein kinase Fes/Fps-like
 XP_073259401.1	uncharacterized protein
+XP_073259403.1	uncharacterized protein
+XP_073259404.1	uncharacterized protein
 XP_073259411.1	cAMP-dependent protein kinase catalytic subunit alpha isoform X2
 XP_073259422.1	tyrosine-protein kinase SYK-like
 XP_073259496.1	uncharacterized protein

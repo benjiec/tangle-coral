@@ -30,7 +30,6 @@ rm card_00619.faa card_16739.faa
 
 docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/card.faa /work/card /tmp --cluster-reassign 1
 tangle-py ~/git/tangle/tangle/scripts/create-domain-cluster-tsv.py --domain CARD card_cluster.tsv domain_cluster.tsv
-cp card_rep_seq.fasta card.rep.faa
 rm card_*
 
 heap-py ~/git/tangle/heap/scripts/hmmscan.py \
@@ -41,14 +40,17 @@ heap-py ~/git/tangle/heap/scripts/hmmscan.py \
 awk -F'\t' 'NR==1 || ($16 + 0) >= 25' domain_profile_all.tsv > domain_profile.tsv
 rm domain_profile_all.tsv
 
-docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/card.rep.faa -out /app/card.rep.msa
-~/iqtree-3.1.3-macOS/bin/iqtree3 -s card.rep.msa -B 1000 --alrt 1000
+docker run --rm -v .:/work ghcr.io/soedinglab/mmseqs2 easy-cluster /work/card.faa /work/card /tmp --cluster-reassign 1 --min-seq-id 0.8 --cov-mode 0 -c 0.8 --cluster-mode 0
+docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/card_rep_seq.fasta -out /app/card.msa
+~/iqtree-3.1.3-macOS/bin/iqtree3 -s card.msa -B 1000 --alrt 1000
 
 tangle-py ~/git/tangle/tangle/scripts/domain_tree.py \
-    card.rep.msa.iqtree \
+    card.msa.iqtree \
+    --cluster-tsv card_cluster.tsv \
     --domain-type CARD \
     --output-dir . --output-prefix domain_tree
-mv card.rep.msa.iqtree domain_tree.iqtree
-mv card.rep.msa.treefile domain_tree.treefile
-rm card.rep.*
+mv card.msa.iqtree domain_tree.iqtree
+mv card.msa.treefile domain_tree.treefile
+rm card.msa*
+rm card_*
 
