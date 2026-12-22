@@ -238,7 +238,13 @@ placeholder proteins or introduce new controlled values for missing steps.
 
 Specifics:
 
-BIR domain clades - consult which human references are in which clade, and how
-to split up the coral BIR domains into type I and type II.
+BIR domain tree clades - consult which human references, and specifically which
+domain that corresponds to type I and which domain that corresponds to type II,
+are in which subtree/clade. Use that to infer the type of BIR domain in a coral
+protein. The best way to do this may be to put together subtree view of the BIR
+domain tree, then see which subtrees contain sequence clusters in question. If
+those sequence clusters are on subtrees with specific human references, then
+the sequences in the sequence clusters likely are related to the human
+references.
 
 
