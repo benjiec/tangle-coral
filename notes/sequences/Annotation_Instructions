@@ -25,15 +25,8 @@ Annotation Values (if controlled vocabularies are required).
 
   1. "Codex Curated Name"
   2. "Codex Annotation"
-  3. "Receptor Signaling Role": "Adaptor/Bridge", "Receptor", "Inhibitor",
-      "Effector", or empty if uncertain. Separate supported roles with commas.
-  4. "Immune Pathway to Respond To": "Pathogen", "RNA/DNA", "Signaling
-     Molecule", "Env Stress", "Internal Stress", "Chemical", "Other", or
-     empty if uncertain. Separate supported inputs with commas.
-  5. "Involved in NFkB signaling": "Yes", "No", or empty if uncertain
-  6. "Involved in p38/JNK signaling": "Yes", "No", or empty if uncertain
-  7. "Involved in Apoptosis": "Yes", "No", or empty if uncertain
-  8. "Codex Citation": leave any citation that supports the annotation.
+  3. "Codex Citation": leave any citation that supports the annotation.
+  (There were other annotation type rows from before, please remove them)
 
 Only one member from each sequence cluster needs to be populated. If a sequence
 cluster already has a member in the table, unless explicitly asked to review
@@ -42,31 +35,6 @@ representative when non-human. If human, choose a representative non-human
 member when available and retain characterized human members as comparators.
 Identify the actual evidence-bearing accession when it differs from the
 selected member.
-
-How to record pathway evidence
-
-Assess identity, signaling role, stimulus, downstream outcome and each proposed
-interaction separately. Uncertainty about one does not erase evidence for
-another. For example, if recruitment is well supported but the receptor is
-unknown, record Adaptor/Bridge and describe the unresolved upstream link.
-
-* Receptor Signaling Role describes the protein's contribution. Use Receptor
-  for sensing an input, Adaptor/Bridge for recruitment or assembly, Inhibitor
-  for supported negative regulation and Effector for executing a response.
-  Describe additional mechanisms such as ubiquitin editing in Codex Annotation.
-* Immune Pathway to Respond To describes the initiating stimulus category.
-  Put named pathways and immediate upstream proteins in Codex Annotation.
-  Distinguish a direct input from participation downstream. A shared adaptor
-  does not inherit every stimulus associated with its possible receptors.
-* For comma-separated values, each value must independently meet the confidence
-  criterion. Put competing possibilities that fall below it in the narrative.
-* Assess NFkB, p38/JNK and apoptosis separately. Yes requires evidence for
-  participation, including inhibition when supported. Explain direction in
-  the narrative. No requires evidence against participation in the relevant
-  context. Omit the row when evidence is missing or contradictory.
-* Use Codex Citation for traceable sources. Give accessions, table names,
-  motif coordinates, profile IDs or tree node IDs as appropriate. Distinguish
-  evidence from a coral protein, another anthozoan and a human reference.
 
 Write Codex Annotation so a reader can recover the proposed pathway step.
 Cover the following points in concise prose where relevant.
@@ -83,19 +51,9 @@ Cover the following points in concise prose where relevant.
    for a cluster with no specific immune evidence.
 
 Once you have determined an annotation for a sequence cluster, run through each
-of the following paragraphs below to make sure the annotation meets these
-standards. Revise otherwise.
-
-
-Logistics:
-
-Please put supporting files and deliverables or the annotation in
-annotation_runs/<yyyymmdd>/ directory. Please inspect previous runs for
-approaches used, references cited, etc.
-
-Do not consult local files on this computer outside of this directory
-(sequences/) and its subdirectories. Some earlier runs referred to files
-outside of the sequences directory, and those references should be ignored.
+of the following acceptance criteria below to make sure the annotation meets
+these standards. Revise otherwise. Consult
+sequence_cluster_annotation_manual.tsv for annotation examples.
 
 
 Acceptance criteria for annotations:
@@ -249,4 +207,17 @@ references.
 
 The above can be done for DD, DED, and CARD domain trees as well, to see if
 there are clades of domains with well known human references.
+
+
+Logistics:
+
+Please put supporting files and deliverables or the annotation in
+annotation_runs/<yyyymmdd>/ directory. Please inspect previous runs for
+approaches used, references cited, etc.
+
+Do not consult local files on this computer outside of this directory
+(sequences/) and its subdirectories. Some earlier runs referred to files
+outside of the sequences directory, and those references should be ignored.
+
+
 

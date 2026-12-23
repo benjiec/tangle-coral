@@ -1,6 +1,6 @@
 Cluster Member	Annotation Type	Annotation Value
-XP_032221863.1	Receptor Signaling Role	Adaptor/Bridge
-XP_032221863.1	Involved in NFkB signaling	Yes
 XP_032221863.1	Human Curated Name	TRAF6
-XP_032221863.1	Immune System Role	Pro-inflammatory
-CAB4024026.1	Human Curated Name	BIRC2-like
+XP_028413742.1	Human Curated Name	BIR-RING IAP-like protein with type 1 and type 2 BIR domains
+XP_028413742.1	Human Annotation	Likely interfaces with caspase via IBM motif recognition using type 2 BIR domains. RING domain clusters with that of NP_001158.2 and is distinct from that on coral TRAF6 proteins, suggesting it can ubiquitinate the caspase for proteasomal degradation or inactivation. Presence of type 1 BIR domain suggests possible interface with TRAF2/3 like proteins.
+XP_032225383.2	Human Curated Name	BIR-RING IAP-like protein with type 2 BIR domains
+XP_032225383.2	Human Annotation	Likely interfaces with caspase via IBM motif recognition using type 2 BIR domains. RING domain clusters with that of NP_001158.2 and is distinct from that on coral TRAF6 proteins, suggesting it can ubiquitinate the caspase for proteasomal degradation or inactivation. Does not have a type 1 BIR domain.
