@@ -22,7 +22,7 @@ cat \
   ../nfkb/sequences_all.faa \
   ../sod2/sequences_all.faa > sequences_all.faa
 
-tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py sequences_all.faa sequences_all_unique.faa
+tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py --by-accession-only sequences_all.faa sequences_all_unique.faa
 tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py sequences_all_unique.faa > sequences.tsv
 
 sieve-py ~/git/tangle/sieve/scripts/motifs.py sequences_all_unique.faa sequence_motifs.tsv --pfam-tsv protein_pfam.tsv
