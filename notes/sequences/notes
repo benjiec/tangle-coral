@@ -40,6 +40,10 @@ cut -f 1 sequences.tsv | \
 cut -f 1 sequences.tsv | \
   grep -v sequence_accession | tangle-py ~/git/tangle/tangle/scripts/detected-emit.py - ~/git/tangle/play/assets/protein_ko_assigned.tsv > protein_ko_assigned.tsv
 
+# architecture strings
+
+tangle-py ~/git/tangle/tangle/scripts/create-architecture-strings.py sequences.tsv protein_pfam.tsv Pfam-A.clans.tsv sequence_strings.tsv
+
 # assigned names
 
 cut -f 1 sequences.tsv | \
