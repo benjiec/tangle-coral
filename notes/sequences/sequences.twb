@@ -2545,7 +2545,87 @@
       <column-instance column='[architecture_string]' derivation='None' name='[none:architecture_string:nk]' pivot='key' type='nominal' />
       <column-instance column='[target_accession]' derivation='None' name='[none:target_accession:nk]' pivot='key' type='nominal' />
       <column-instance column='[target_model]' derivation='None' name='[none:target_model:nk]' pivot='key' type='nominal' />
-      <group caption='Death TIR' name='[Death TIR]' name-style='unqualified' user:ui-builder='filter-group'>
+      <group caption='DD CARD' name='[DD CARD]' name-style='unqualified' user:ui-builder='filter-group'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-manual-selection='true' user:ui-manual-selection-all-when-empty='true' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-CARD-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-CARD-Death-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;CARD_2-CARD_2-Death-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;CARD_2-CARD-Death-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;CARD_2-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;CARD_2-Death-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;CARD_2-Death-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;CARD_2-Death-Peptidase_C14-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;CARD-CARD-Death-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;CARD-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;CARD-Death-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;CARD-Death-TRADD_like_N-CARD&quot;' />
+        </groupfilter>
+      </group>
+      <group caption='DD DED' name='[DD DED]' name-style='unqualified' user:ui-builder='filter-group'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-manual-selection='true' user:ui-manual-selection-all-when-empty='true' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-DED-Death-Pkinase&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-DED-TRADD_like_N-Death-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;DED-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;DED-Death-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;DED-Death-COR_A-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;DED-Death-PK_Tyr_Ser_Thr&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;DED-Death-Pkinase&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;DED-Death-Pkinase-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;DED-DED-ZU5-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;DED-TRADD_like_N-Death-[T]&quot;' />
+        </groupfilter>
+      </group>
+      <group caption='DD TRADD' name='[DD TRADD]' name-style='unqualified' user:ui-builder='filter-group'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-manual-selection='true' user:ui-manual-selection-all-when-empty='true' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-TRADD_like_N-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-TRADD_like_N-Death-TIR&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-TRADD_N-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;CARD-Death-TRADD_like_N-CARD&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;DED-TRADD_like_N-Death-[T]&quot;' />
+        </groupfilter>
+      </group>
+      <group caption='DD Adaptor' name='[Death Receptor Adaptors]' name-style='unqualified' user:ui-builder='filter-group'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-manual-selection='true' user:ui-manual-selection-all-when-empty='true' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death-Death-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death-Death-OTU-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death-Death-TIR_2&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death-OTU-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death-OTU-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death-Pkinase-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death-TIR&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death-TIR_2&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death-TIR_2-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death[xN]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death[xN]-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death[xN]-Pkinase&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-PK_Tyr_Ser_Thr-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-PK_Tyr_Ser_Thr-Death-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-PK_Tyr_Ser_Thr-Death-TIR_2-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-PK_Tyr_Ser_Thr-Pkinase-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Pkinase-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-TRADD_like_N-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-TRADD_like_N-Death-TIR&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-TRADD_N-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death-Death&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death-Death-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death-Death-TIR_2-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death-Pkinase-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death-TIR&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death-TIR_2&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death-TIR_2-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death-TIR_2-TIR_2-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death-TIR-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death-TIR-Death-TIR_2&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death-TIR-Death-TIR_2-Death-TIR_2-[T]&quot;' />
+          <groupfilter function='member' level='[architecture_string]' member='&quot;Death[xN]&quot;' />
+        </groupfilter>
+      </group>
+      <group caption='DD TIR' name='[Death TIR]' name-style='unqualified' user:ui-builder='filter-group'>
         <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-manual-selection='true' user:ui-manual-selection-all-when-empty='true' user:ui-marker='enumerate'>
           <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death-Death-TIR_2&quot;' />
           <groupfilter function='member' level='[architecture_string]' member='&quot;[L]-Death-TIR&quot;' />
@@ -35570,7 +35650,7 @@
       </viewpoint>
       <simple-id uuid='{08C5873F-E04D-48F5-898F-369158D84C48}' />
     </window>
-    <window class='worksheet' name='Highly Conserved Sequence Clusters'>
+    <window class='worksheet' maximized='true' name='Highly Conserved Sequence Clusters'>
       <cards>
         <edge name='left'>
           <strip size='160'>
@@ -35611,7 +35691,7 @@
       </viewpoint>
       <simple-id uuid='{B44E3231-4752-4071-987D-C81CBF97F233}' />
     </window>
-    <window class='worksheet' maximized='true' name='Domain Tree'>
+    <window class='worksheet' name='Domain Tree'>
       <cards>
         <edge name='left'>
           <strip size='160'>
