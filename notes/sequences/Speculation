@@ -1,111 +1,39 @@
+CAH3017800 - DED-PK-Caspase, some just DED-PK
+SLIM PVEM[SN]Y across 5 genus
+May also be similar to XP_022799607
 
+XP_066027626 - L-Death
+SLIM conservation across 6 genus
 
+XP_027043735
+SLIM conservation across 5 genus
 
+XP_032229980
+XP_044172113 - are these two similar
 
-Cluster XP_058960502
-Architecture: DD
-There is a SLIM of the pattern P[AST]ERI[FY] that appear to be conserved across
-several coral species. Unusually conserved sequence surrounding a potential
-TRAF6 motif across nine other species.
+XP_048580644 Malt1-paracaspase
+SLIM conservation across 9 genus
 
+CAH3017384 - L-Death-T
+SLIM conservation across 5 genus
 
-Cluser XP_028405064.1
-RIP1-leading DD profile combined with a STE-leading kinase profile. Functional
-identity remains unresolved.
+XP_058965386
+Lots of SLIMs
 
-
-Cluster XP_027043735
-Architecture: DD
-There is a conserved SLIM across several species
-
-
-Cluster XP_058960490
-Architecture: DD
-There is a SLIM of the pattern PLEVxE that appear to be conserved across several coral species
-This SLIM scored atypical on our AF screen
-
-
-Cluster XP_068760236
-Architecture: DD
-There is a SLIM of the pattern PDExTF that appear to be conserved across several coral species
-This SLIM scored Medium, True, Atypical with our AF screen
-
-
-Cluster XP_058965386
-Architecture DD
-SLIM motifs not very conserved across species
-
+XP_020899322
+FADD like DED-DD-Ste-like kinase
+Can this be like RIPK?
+Has SLIMs
 
 Cluster XP_032227307
 Architecture DD-DD-Tetratricopeptide repeat
-Scaffolds whatever TR finds with TRAF6 and whatever death domain recruits
-Bridge/Adaptor
 There are some conservation among the potential TRAF6 motifs
+May put whatever TR finds into a scaffold with TRAF6 and upstream DD partner
 
-
-Cluster XP_044174410
-Architecture PK-Ig domain-PK-DD
-That architecture (PK – Ig – PK – DD) looks like an intracellular dual-kinase
-immune/stress scaffold—conceptually combining a dual-kinase signaling module
-(like human JAKs or RSK/SPEG kinases) with a Death-domain (DD) signalosome
-adaptor.
-TODO: confirm DeepTHHMM
-
-
-Cluster XP_022786301.1
+Cluster KAK3750360.1
 Architecture AnkR-Zu5-UPA-DD
-Has many human members with K09259 and K04984 as KEGG KO IDs
-Some human members match to K04984 which detects chemical irritants, electrophiles/oxidative stress, temperature, and mechanical cues
-Many coral members map to K06867, which just says uncharacterized protein
-K04984 should have transmembrane helices
-Coral DDs scored 50+ on Death_Ank, the best of the Death profiles
-TODO: all members of this cluster should be sent to DeepTMHMM
-
-
-Cluster XP_067047121.1
-Architecture ATPase/NBD-TPR-ZU5-DD
-Seems conserved across coral species
-Coral NLR: NOD-like receptor-like innate immune sensor
-Combines human NLR and PIDD1 into single protein
-Acropora version described in literature
-Have TRAF6 binder upstream of ZU5
-SLIM conservation: not high, 60% of genome for a few consensus
-
-
-Cluster KAK2553203
-Architecture DD-OTU_like cysteine protease-DD_short
-
-That architecture looks like a Death-domain–recruited deubiquitinase
-(DUB)—essentially an innate immune “brake” or ubiquitin-editing enzyme designed
-to plug straight into the same signalosomes you’ve been looking at.  In the
-context of your coral dataset (especially alongside TRAF6 signaling), the
-closest functional parallel in mammals is A20 (TNFAIP3) or other OTU-family
-regulators that dial down NF-κB and cell-death pathways by stripping ubiquitin
-chains off activated complexes.
-
-OTU (Ovarian Tumor) domains are a major class of cysteine-protease
-deubiquitinases (DUBs). Rather than acting as general protein-shredding
-proteases, they cleave isopeptide bonds to remove ubiquitin (or sometimes
-ubiquitin-like modifiers) from target proteins. Depending on the subfamily, an
-OTU domain can specifically trim K63-linked chains (turning off immune
-signaling scaffolds) or K48-linked chains (stabilizing a protein by rescuing it
-from proteasomal degradation).
-
-TRAF6 works by building K63-linked polyubiquitin chains to activate NF-κB/MAPK
-and recruit downstream kinases. Pairing a DD with an OTU DUB (and especially if
-it also carries TRAF6 SLiMs) creates a direct feedback regulator: the DD (and
-any TRAF6 motif) pulls the protease directly onto the activated
-TRAF6/signalosome complex, where the OTU domain immediately edits or erases the
-ubiquitin signal—preventing runaway inflammation or inappropriate cell death.
-
-
-Cluster XP_022799607
-Architecture DED-PK-Caspase
-DED scored on high DED_caspase and DED_FADD
-If SLIM binding to TRAF6 is confirmed then this may be a switch - short term
-NFkB, long term caspase Overall archtecture is highly conserved, but the SLIM
-site is 20AA from an AA. May be ok.
-
+Human members match to K04984 which detects chemical irritants, oxidative
+stress, temperature, and mechanical cues, so can be the start of signaling
 
 Cluster XP_048581338
 Architecture Caspase recruit-PDZ-PDZ-PDZ-Guanylate kinase-ZU5
@@ -114,10 +42,9 @@ CARMA / CARD11-like immune scaffolds (CARD fused to a MAGUK core), whose
 signature job is recruiting TRAF6 to activate NF-κB right at the plasma
 membrane.  ZO-1 (TJP1)–like junctional MAGUKs, which classically carry
 PDZ–PDZ–PDZ–SH3–GuK–ZU5 to organize cell-surface receptors and the
-cytoskeleton.
-SLIM: may be? there are some conservation among some sequences but not across all
+cytoskeleton. TRAF6 SLIMs appear conserved.
 
+OTU domains - deubiquitinases - remove ubuquitin from target proteins so can
+trim K63 chains to turn off immune signaling or K48 chains to stablize a
+protein. E.g. KAK2553203. May also have a SLIM.
 
-Cluster XP_058970169
-Malt1-like paracaspase
-SLIM conservation: across a few but not all species

@@ -42,7 +42,7 @@ cut -f 1 sequences.tsv | \
 
 # architecture strings
 
-tangle-py ~/git/tangle/tangle/scripts/create-architecture-strings.py sequences.tsv protein_pfam.tsv Pfam-A.clans.tsv sequence_strings.tsv
+tangle-py ~/git/tangle/tangle/scripts/create-architecture-strings.py sequences.tsv protein_pfam.tsv Pfam-A.clans.tsv sequence_architecture.tsv
 
 # assigned names
 
@@ -126,16 +126,4 @@ tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py dth*.3line > sequence_deeptm.ts
 # 500 sequences per file
 
 tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py --csv results_*.csv > sequence_deeploc.tsv
-
-
-# More specific analysis
-
-# Conserved motifs
-
-python3 traf6_conserved.py \
-  --fraction 0.6 \
-  --min-genomes 8 \
-  --death-domains-only \
-  > traf6_conserved_death_60.tsv
-
 
