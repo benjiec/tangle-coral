@@ -112,8 +112,8 @@ tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py \
   ../ded/domain_tree_members.tsv \
   ../dd/domain_tree_members.tsv \
   ../card/domain_tree_members.tsv \
-  ../traf/domain_tree_nodes.tsv \
-  ../tir/domain_tree_nodes.tsv \
+  ../traf/domain_tree_members.tsv \
+  ../tir/domain_tree_members.tsv \
   ../birc2/domain_tree_members.tsv \
   > domain_tree_members.tsv
 
