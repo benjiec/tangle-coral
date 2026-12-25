@@ -24,7 +24,7 @@ docker run --platform linux/amd64 --rm -v .:/app pegi3s/muscle -in /app/tir_rep_
 tangle-py ~/git/tangle/tangle/scripts/domain_tree.py \
     tir.msa.iqtree \
     --cluster-tsv tir_cluster.tsv \
-    --domain-type DD \
+    --domain-type TIR \
     --output-dir . --output-prefix domain_tree
 mv tir.msa.iqtree domain_tree.iqtree
 mv tir.msa.treefile domain_tree.treefile
