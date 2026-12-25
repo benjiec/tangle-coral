@@ -131,3 +131,10 @@ tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py dth*.3line > sequence_deeptm.ts
 
 tangle-py ~/git/tangle/tangle/scripts/cat-tsv.py --csv results_*.csv > sequence_deeploc.tsv
 
+
+# Analysis
+
+# Enumerate architectures
+cut -f 2 sequence_architecture.tsv | sort | uniq | grep TIR | grep LRR
+
+
