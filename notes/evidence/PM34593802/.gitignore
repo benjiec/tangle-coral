@@ -1,0 +1,4 @@
+*_counts.tsv
+*.sam
+*.sam.gz
+*_counts.tsv.gz

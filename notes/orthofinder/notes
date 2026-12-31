@@ -15,3 +15,18 @@ To resume stopped run, and using -t 1 to reduce memory usage
 docker run --rm --platform linux/amd64 --user "$(id -u):$(id -g)" \
   -v "$PWD/results:/output" \
   orthofinder:3.2 -fg /output/run2/Results_Dec25 -A mafft -t 1 -a 1
+
+# export results to two tall TSV tables
+
+tangle-py ~/git/tangle/tangle/scripts/orthofinder-export.py \
+  results/run2/Results_Dec25 results-tall
+
+# keep groups we care about
+
+cut -f 1 ../sequences/sequences.tsv | grep -v '^sequence_accession$' |
+  tangle-py ~/git/tangle/tangle/scripts/orthofinder-find-groups.py \
+    results-tall/gene_tree_members.tsv - |
+  tangle-py ~/git/tangle/tangle/scripts/orthofinder-emit.py \
+    results-tall - results-filtered
+
+
