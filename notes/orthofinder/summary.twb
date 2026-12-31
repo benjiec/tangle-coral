@@ -1,0 +1,837 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0512.1636                               -->
+<workbook original-version='18.1' source-build='2026.1.2 (20261.26.0512.1636)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='gene_tree_members' inline='true' name='federated.06gsovi0yzvm0n1fg95rq04r7mp0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='gene_tree_members' name='textscan.1hdcto018txgri14l4ip60g0p6p0'>
+            <connection class='textscan' directory='/Users/benjie/git/tangle/coral/notes/orthofinder/results-filtered' filename='gene_tree_members.tsv' password='' server='' />
+          </named-connection>
+          <named-connection caption='sequences' name='textscan.0swre0t1hnb1ut120c1v71n4ep4d'>
+            <connection class='textscan' directory='/Users/benjie/git/tangle/coral/notes/sequences' filename='sequences.tsv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='textscan.1hdcto018txgri14l4ip60g0p6p0' name='gene_tree_members.tsv' table='[gene_tree_members#tsv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+              <column datatype='string' name='Orthogroup' ordinal='0' />
+              <column datatype='string' name='Gene Tree Node' ordinal='1' />
+              <column datatype='string' name='Parent Gene Tree Node' ordinal='2' />
+              <column datatype='string' name='Protein Accession' ordinal='3' />
+              <column datatype='string' name='Genome Accession' ordinal='4' />
+              <column datatype='string' name='Protein Parent Node' ordinal='5' />
+              <column datatype='integer' name='Is Duplication' ordinal='6' />
+              <column datatype='string' name='HOG' ordinal='7' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0swre0t1hnb1ut120c1v71n4ep4d' name='sequences.tsv' table='[sequences#tsv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+              <column datatype='string' name='sequence_accession' ordinal='0' />
+              <column datatype='string' name='sequence_database' ordinal='1' />
+              <column datatype='string' name='sequence_type' ordinal='2' />
+              <column datatype='string' name='sequence_source' ordinal='3' />
+              <column datatype='integer' name='sequence_length' ordinal='4' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0swre0t1hnb1ut120c1v71n4ep4d' name='sequence_assigned_names.tsv' table='[sequence_assigned_names#tsv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+              <column datatype='string' name='accession_id' ordinal='0' />
+              <column datatype='string' name='protein_name' ordinal='1' />
+            </columns>
+          </relation>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[gene_tree_members.tsv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;\\t&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[sequences.tsv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;\\t&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[sequence_assigned_names.tsv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;\\t&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Orthogroup</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Orthogroup]</local-name>
+            <parent-name>[gene_tree_members.tsv]</parent-name>
+            <remote-alias>Orthogroup</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[gene_tree_members.tsv_FE9B2D27150F49F19A4EA04674CA279F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gene Tree Node</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Gene Tree Node]</local-name>
+            <parent-name>[gene_tree_members.tsv]</parent-name>
+            <remote-alias>Gene Tree Node</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[gene_tree_members.tsv_FE9B2D27150F49F19A4EA04674CA279F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Parent Gene Tree Node</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Parent Gene Tree Node]</local-name>
+            <parent-name>[gene_tree_members.tsv]</parent-name>
+            <remote-alias>Parent Gene Tree Node</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[gene_tree_members.tsv_FE9B2D27150F49F19A4EA04674CA279F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Protein Accession</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Protein Accession]</local-name>
+            <parent-name>[gene_tree_members.tsv]</parent-name>
+            <remote-alias>Protein Accession</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[gene_tree_members.tsv_FE9B2D27150F49F19A4EA04674CA279F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Genome Accession</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Genome Accession]</local-name>
+            <parent-name>[gene_tree_members.tsv]</parent-name>
+            <remote-alias>Genome Accession</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[gene_tree_members.tsv_FE9B2D27150F49F19A4EA04674CA279F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Protein Parent Node</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Protein Parent Node]</local-name>
+            <parent-name>[gene_tree_members.tsv]</parent-name>
+            <remote-alias>Protein Parent Node</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[gene_tree_members.tsv_FE9B2D27150F49F19A4EA04674CA279F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Is Duplication</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Is Duplication]</local-name>
+            <parent-name>[gene_tree_members.tsv]</parent-name>
+            <remote-alias>Is Duplication</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[gene_tree_members.tsv_FE9B2D27150F49F19A4EA04674CA279F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>HOG</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[HOG]</local-name>
+            <parent-name>[gene_tree_members.tsv]</parent-name>
+            <remote-alias>HOG</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[gene_tree_members.tsv_FE9B2D27150F49F19A4EA04674CA279F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sequence_accession</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sequence_accession]</local-name>
+            <parent-name>[sequences.tsv]</parent-name>
+            <remote-alias>sequence_accession</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[sequences.tsv_A540BA74474E4B6BBF8C593932BDA96E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sequence_database</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sequence_database]</local-name>
+            <parent-name>[sequences.tsv]</parent-name>
+            <remote-alias>sequence_database</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[sequences.tsv_A540BA74474E4B6BBF8C593932BDA96E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sequence_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sequence_type]</local-name>
+            <parent-name>[sequences.tsv]</parent-name>
+            <remote-alias>sequence_type</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[sequences.tsv_A540BA74474E4B6BBF8C593932BDA96E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sequence_source</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sequence_source]</local-name>
+            <parent-name>[sequences.tsv]</parent-name>
+            <remote-alias>sequence_source</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[sequences.tsv_A540BA74474E4B6BBF8C593932BDA96E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sequence_length</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[sequence_length]</local-name>
+            <parent-name>[sequences.tsv]</parent-name>
+            <remote-alias>sequence_length</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sequences.tsv_A540BA74474E4B6BBF8C593932BDA96E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>accession_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[accession_id]</local-name>
+            <parent-name>[sequence_assigned_names.tsv]</parent-name>
+            <remote-alias>accession_id</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[sequence_assigned_names.tsv_15667E475DFE4400A68ED54650D69292]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>protein_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[protein_name]</local-name>
+            <parent-name>[sequence_assigned_names.tsv]</parent-name>
+            <remote-alias>protein_name</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[sequence_assigned_names.tsv_15667E475DFE4400A68ED54650D69292]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column aggregation='Sum' datatype='integer' name='[Is Duplication]' role='dimension' type='ordinal' />
+      <column caption='gene_tree_members.tsv' datatype='table' name='[__tableau_internal_object_id__].[gene_tree_members.tsv_FE9B2D27150F49F19A4EA04674CA279F]' role='measure' type='quantitative' />
+      <column caption='sequence_assigned_names.tsv' datatype='table' name='[__tableau_internal_object_id__].[sequence_assigned_names.tsv_15667E475DFE4400A68ED54650D69292]' role='measure' type='quantitative' />
+      <column caption='sequences.tsv' datatype='table' name='[__tableau_internal_object_id__].[sequences.tsv_A540BA74474E4B6BBF8C593932BDA96E]' role='measure' type='quantitative' />
+      <column caption='Accession Id' datatype='string' name='[accession_id]' role='dimension' type='nominal' />
+      <column caption='Protein Name' datatype='string' name='[protein_name]' role='dimension' type='nominal' />
+      <column caption='Sequence Accession' datatype='string' name='[sequence_accession]' role='dimension' type='nominal' />
+      <column caption='Sequence Database' datatype='string' name='[sequence_database]' role='dimension' type='nominal' />
+      <column caption='Sequence Length' datatype='integer' name='[sequence_length]' role='measure' type='quantitative' />
+      <column caption='Sequence Source' datatype='string' name='[sequence_source]' role='dimension' type='nominal' />
+      <column caption='Sequence Type' datatype='string' name='[sequence_type]' role='dimension' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='gene_tree_members.tsv' id='gene_tree_members.tsv_FE9B2D27150F49F19A4EA04674CA279F'>
+            <properties context=''>
+              <relation connection='textscan.1hdcto018txgri14l4ip60g0p6p0' name='gene_tree_members.tsv' table='[gene_tree_members#tsv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+                  <column datatype='string' name='Orthogroup' ordinal='0' />
+                  <column datatype='string' name='Gene Tree Node' ordinal='1' />
+                  <column datatype='string' name='Parent Gene Tree Node' ordinal='2' />
+                  <column datatype='string' name='Protein Accession' ordinal='3' />
+                  <column datatype='string' name='Genome Accession' ordinal='4' />
+                  <column datatype='string' name='Protein Parent Node' ordinal='5' />
+                  <column datatype='integer' name='Is Duplication' ordinal='6' />
+                  <column datatype='string' name='HOG' ordinal='7' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+          <object caption='sequence_assigned_names.tsv' id='sequence_assigned_names.tsv_15667E475DFE4400A68ED54650D69292'>
+            <properties context=''>
+              <relation connection='textscan.0swre0t1hnb1ut120c1v71n4ep4d' name='sequence_assigned_names.tsv' table='[sequence_assigned_names#tsv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+                  <column datatype='string' name='accession_id' ordinal='0' />
+                  <column datatype='string' name='protein_name' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+          <object caption='sequences.tsv' id='sequences.tsv_A540BA74474E4B6BBF8C593932BDA96E'>
+            <properties context=''>
+              <relation connection='textscan.0swre0t1hnb1ut120c1v71n4ep4d' name='sequences.tsv' table='[sequences#tsv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator='&#9;'>
+                  <column datatype='string' name='sequence_accession' ordinal='0' />
+                  <column datatype='string' name='sequence_database' ordinal='1' />
+                  <column datatype='string' name='sequence_type' ordinal='2' />
+                  <column datatype='string' name='sequence_source' ordinal='3' />
+                  <column datatype='integer' name='sequence_length' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op='='>
+              <expression op='[sequence_accession]' />
+              <expression op='[accession_id]' />
+            </expression>
+            <first-end-point object-id='sequences.tsv_A540BA74474E4B6BBF8C593932BDA96E' />
+            <second-end-point object-id='sequence_assigned_names.tsv_15667E475DFE4400A68ED54650D69292' />
+          </relationship>
+          <relationship>
+            <expression op='AND'>
+              <expression op='='>
+                <expression op='[Protein Accession]' />
+                <expression op='[sequence_accession]' />
+              </expression>
+              <expression op='='>
+                <expression op='[Genome Accession]' />
+                <expression op='[sequence_database]' />
+              </expression>
+            </expression>
+            <first-end-point object-id='gene_tree_members.tsv_FE9B2D27150F49F19A4EA04674CA279F' />
+            <second-end-point object-id='sequences.tsv_A540BA74474E4B6BBF8C593932BDA96E' />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Summary'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='gene_tree_members' name='federated.06gsovi0yzvm0n1fg95rq04r7mp0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.06gsovi0yzvm0n1fg95rq04r7mp0'>
+            <column datatype='string' name='[Gene Tree Node]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Genome Accession]' role='dimension' type='nominal' />
+            <column aggregation='Sum' datatype='integer' name='[Is Duplication]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Orthogroup]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Protein Accession]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Protein Parent Node]' role='dimension' type='nominal' />
+            <column-instance column='[Gene Tree Node]' derivation='CountD' name='[ctd:Gene Tree Node:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Protein Accession]' derivation='CountD' name='[ctd:Protein Accession:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Protein Parent Node]' derivation='CountD' name='[ctd:Protein Parent Node:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[sequence_accession]' derivation='CountD' name='[ctd:sequence_accession:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Genome Accession]' derivation='None' name='[none:Genome Accession:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Is Duplication]' derivation='None' name='[none:Is Duplication:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Orthogroup]' derivation='None' name='[none:Orthogroup:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Protein Accession]' derivation='None' name='[none:Protein Accession:nk]' pivot='key' type='nominal' />
+            <column-instance column='[protein_name]' derivation='None' name='[none:protein_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[sequence_accession]' derivation='None' name='[none:sequence_accession:nk]' pivot='key' type='nominal' />
+            <column-instance column='[sequence_database]' derivation='None' name='[none:sequence_database:nk]' pivot='key' type='nominal' />
+            <column caption='Protein Name' datatype='string' name='[protein_name]' role='dimension' type='nominal' />
+            <column caption='Sequence Accession' datatype='string' name='[sequence_accession]' role='dimension' type='nominal' />
+            <column caption='Sequence Database' datatype='string' name='[sequence_database]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:Orthogroup:nk]' direction='DESC' using='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[ctd:sequence_accession:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[ctd:Protein Accession:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:Genome Accession:nk]' />
+              <lod column='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:Protein Accession:nk]' />
+            </encodings>
+          </pane>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[ctd:Protein Parent Node:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[ctd:Gene Tree Node:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:Is Duplication:ok]' />
+            </encodings>
+          </pane>
+          <pane id='5' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[ctd:sequence_accession:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:sequence_database:nk]' />
+              <lod column='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:sequence_accession:nk]' />
+              <lod column='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:protein_name:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.06gsovi0yzvm0n1fg95rq04r7mp0].[ctd:Protein Accession:qk] + ([federated.06gsovi0yzvm0n1fg95rq04r7mp0].[ctd:Protein Parent Node:qk] + ([federated.06gsovi0yzvm0n1fg95rq04r7mp0].[ctd:Gene Tree Node:qk] + [federated.06gsovi0yzvm0n1fg95rq04r7mp0].[ctd:sequence_accession:qk])))</rows>
+        <cols>[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:Orthogroup:nk]</cols>
+      </table>
+      <simple-id uuid='{D7B1ECB5-5615-4F44-9E5B-EE3C4D73AAF0}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='Summary'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='2' param='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:Genome Accession:nk]' type='color' />
+            <card pane-specification-id='4' param='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:Is Duplication:ok]' type='color' />
+            <card pane-specification-id='5' param='[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:sequence_database:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:Gene Tree Node:nk]</field>
+            <field>[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:Genome Accession:nk]</field>
+            <field>[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:Is Duplication:ok]</field>
+            <field>[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:Orthogroup:nk]</field>
+            <field>[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:Protein Accession:nk]</field>
+            <field>[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:protein_name:nk]</field>
+            <field>[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:sequence_accession:nk]</field>
+            <field>[federated.06gsovi0yzvm0n1fg95rq04r7mp0].[none:sequence_database:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{6BB4C34C-130F-4699-9B4A-10F7BD8DD259}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='384' name='Summary' width='384'>
+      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
+      AABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
