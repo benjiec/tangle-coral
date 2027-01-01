@@ -193,6 +193,10 @@ multiple plausible candidates and identified proteins with an unresolved
 connection. Keep this synthesis in the dated run directory. Do not create
 placeholder proteins or introduce new controlled values for missing steps.
 
+Domain clades can complement Orthofinder clades. They can tell which part of
+the protein may have changed while other domains and interface partners may be
+conserved.
+
 
 Specifics:
 
