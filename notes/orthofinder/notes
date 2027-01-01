@@ -3,7 +3,15 @@ docker build --platform linux/amd64 -t orthofinder:3.2 .
 
 docker run --rm --platform linux/amd64 orthofinder:3.2 --version
 
+
+
 mkdir -p results
+
+tangle-py ~/git/tangle/tangle/scripts/create-gene-clusters.py \
+  --accessions-file ../genomes.txt --output-dir proteomes 
+
+mv proteomes/gene_clusters.tsv ../sequences
+
 
 docker run --rm --platform linux/amd64 --user "$(id -u):$(id -g)" \
   -v "$PWD/proteomes:/input:ro" \

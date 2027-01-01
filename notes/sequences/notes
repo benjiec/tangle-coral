@@ -22,6 +22,9 @@ cat \
   ../nfkb/sequences_all.faa \
   ../sod2/sequences_all.faa > sequences_all.faa
 
+cut -f 1 ../orthofinder/gene_clusters.tsv | tangle-py ~/git/tangle/tangle/scripts/fasta-emit.py sequences_all.faa - > sequences_all.faa.gene
+mv sequences_all.faa.gene sequences_all.faa
+
 tangle-py ~/git/tangle/tangle/scripts/fasta-unique-sequences.py --by-accession-only sequences_all.faa sequences_all_unique.faa
 tangle-py ~/git/tangle/tangle/scripts/manifest-emit.py sequences_all_unique.faa > sequences.tsv
 
