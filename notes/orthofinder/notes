@@ -1,28 +1,31 @@
 
-docker build --platform linux/amd64 -t orthofinder:3.2 .
+# building orthofinder docker
 
+docker build --platform linux/amd64 -t orthofinder:3.2 .
 docker run --rm --platform linux/amd64 orthofinder:3.2 --version
 
 
-
-mkdir -p results
+# organizing proteins by gene and produce representative proteins for each gene
 
 tangle-py ~/git/tangle/tangle/scripts/create-gene-clusters.py \
   --accessions-file ../genomes.txt --output-dir proteomes 
-
 mv proteomes/gene_clusters.tsv ../sequences
 
 
+# running orthofinder
+
+mkdir -p results
 docker run --rm --platform linux/amd64 --user "$(id -u):$(id -g)" \
   -v "$PWD/proteomes:/input:ro" \
   -v "$PWD/results:/output" \
   orthofinder:3.2 -f /input -o /output/run2 -A mafft
 
-To resume stopped run, and using -t 1 to reduce memory usage
+# to resume stopped run, and using -t 1 to reduce memory usage
 
 docker run --rm --platform linux/amd64 --user "$(id -u):$(id -g)" \
   -v "$PWD/results:/output" \
   orthofinder:3.2 -fg /output/run2/Results_Dec25 -A mafft -t 1 -a 1
+
 
 # export results to two tall TSV tables
 
@@ -38,3 +41,9 @@ cut -f 1 ../sequences/sequences.tsv | grep -v '^sequence_accession$' |
     results-tall - results-filtered
 
 
+# map sequence clusters
+
+tangle-py ~/git/tangle/tangle/scripts/orthofinder-map-clusters.py \
+  --orthofinder-results results-filtered \
+  --sequence-cluster-tsv ../sequences/sequence_cluster.tsv \
+  cluster_map.tsv
