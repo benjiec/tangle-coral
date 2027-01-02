@@ -46,4 +46,5 @@ cut -f 1 ../sequences/sequences.tsv | grep -v '^sequence_accession$' |
 tangle-py ~/git/tangle/tangle/scripts/orthofinder-map-clusters.py \
   --orthofinder-results results-filtered \
   --sequence-cluster-tsv ../sequences/sequence_cluster.tsv \
-  cluster_map.tsv
+  cluster_map.tsv --split --dominant-clade
+
